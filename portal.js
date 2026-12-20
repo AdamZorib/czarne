@@ -1,0 +1,407 @@
+'use strict';
+(() => {
+const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
+const {places,rows,dates,updated}=window.KRONIKI;
+const base='https://adamzorib.github.io/';
+const esc=v=>String(v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const icon=id=>'<svg class="icon" aria-hidden="true"><use href="#i-'+id+'"/></svg>';
+const nameOf=i=>places[i].name;
+const url=(i,id='',story=false)=>base+places[i].id+'/'+(story?'opowiesc.html':'')+(id?'#'+encodeURIComponent(id):'');
+const types={'':'Wszystkie zbiory',w:'Miejscowości',p:'Indeks osób',k:'Kroniki',o:'Opowieści',d:'Dokumenty i zdjęcia',z:'Bibliografia',t:'Kalendarium'};
+const oneType={w:'Miejscowość',p:'Indeks osób',k:'Kronika',o:'Opowieść',d:'Czytelnia',z:'Bibliografia',t:'Kalendarium'};
+const menu=$('#menu'),burger=$('#burger'),modal=$('#modal');
+function nav(open=false){
+ menu.classList.toggle('open',open);
+ burger.setAttribute('aria-expanded',open);
+ burger.innerHTML=icon(open?'close':'menu');
+}
+burger.onclick=()=>nav(!menu.classList.contains('open'));
+document.addEventListener('click',e=>{if(!e.target.closest('#burger'))nav(false)});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&menu.classList.contains('open')){nav();burger.focus()}
+ if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){
+  e.preventDefault();search();$('#term').select();
+ }
+});
+const options=places.map((v,i)=>'<option value="'+i+'">'+esc(v.name)+'</option>').join('');
+$('#mapSelect').innerHTML=options;
+$('#findPlace').innerHTML=$('#timePlace').innerHTML='<option value="">Cała gmina</option>'+options;
+$('#findType').innerHTML=Object.entries(types).map(([v,s])=>'<option value="'+v+'">'+s+'</option>').join('');
+// Zapisane elementy są powiązane z kotwicami dokumentów.
+const storageKey='ziemia-czarne.zapisane.1';
+let saved=new Set(),persistent=true,toastTimer,mode='',returnFocus;
+try{saved=new Set(JSON.parse(localStorage.getItem(storageKey)||'[]'))}catch{persistent=false}
+const fold=s=>String(s).toLowerCase().replace(/ł/g,'l').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s\u00a0]+/g,' ').trim();
+const german=s=>fold(s.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue'));
+const variants=new Map(places.map(p=>[german(p.de),fold(p.de)]));
+function locate(s,term,at=0){
+ let j=s.indexOf(term,at);
+ // Łoża bez polskich znaków nie powinna pasować do „położona” ani „założona”.
+ if(term==='loza')while(j>=0&&(/[a-z]/.test(s.charAt(j-1))||/[a-z]/.test(s.charAt(j+4))))j=s.indexOf(term,j+1);
+ return j;
+}
+const data=rows.concat(dates.map(([,i,t,desc,a])=>[i,'t',a,t,desc])).map(([i,type,anchor,title,s],seq)=>{
+ const key=type==='w'?'w-'+i:[type,places[i].id,anchor,(type==='p'||type==='t')?title:'',type==='t'?s.slice(0,40):''].join('|');
+ return {i,type,title,s,seq,key,link:url(i,anchor,type==='o'),ft:fold(title),fc:fold(s),aliases:fold(places[i].name+' '+places[i].de+' '+german(places[i].de))};
+});
+const lookup=new Map(data.map(r=>[r.key,r]));
+saved=new Set([...saved].filter(k=>lookup.has(k)));
+function notify(msg){
+ const tag=$('#toast');tag.textContent=msg;clearTimeout(toastTimer);
+ toastTimer=setTimeout(()=>{tag.textContent=''},2400);
+}
+function paintSaved(){
+ $('#badge').hidden=!saved.size;$('#badge').textContent=saved.size;
+ $('#savedButton').setAttribute('aria-label','Zapisane elementy, liczba '+saved.size);
+ for(const btn of $$('[data-fav]')){
+   const key=btn.dataset.fav, item=lookup.get(key);
+   const phrase=(saved.has(key)?'Usuń z zapisanych. ':'Zapisz. ')+(item?.title||'');
+   btn.setAttribute('aria-pressed',saved.has(key));btn.title=phrase;btn.setAttribute('aria-label',phrase);
+ }
+}
+function toggleSaved(btn){
+ const k=btn.dataset.fav;
+ if(saved.has(k))saved.delete(k);else saved.add(k);
+ try{localStorage.setItem(storageKey,JSON.stringify([...saved]));persistent=true}catch{persistent=false}
+ paintSaved();
+ const msg=saved.has(k)?(persistent?'Dodano do zapisanych':'Zapisano na czas tej sesji'):'Usunięto z zapisanych';
+ if(!modal.open)notify(msg);
+ else if(mode==='saved'){
+   const n=$$('#results .heart').indexOf(btn);
+   savedList();
+   const target=$$('#results .heart')[n]||$$('#results .heart').at(-1)||$('#close');
+   target.focus({preventScroll:true});
+ }else $('#hitcount').textContent=msg+' · '+countText();
+}
+paintSaved();
+function openModal(label,what){
+ mode=what;$('#dialogTitle').textContent=label;
+ $('#searchBox').hidden=what!=='search';
+ $('#moreHits').hidden=true;
+ $('#results').innerHTML='';
+ if(!modal.open){
+  returnFocus=menu.contains(document.activeElement)&&burger.offsetWidth?burger:document.activeElement;
+  modal.showModal();
+ }
+ $('#scroll').scrollTop=0;
+ if(what==='search')$('#term').focus({preventScroll:true});else $('#close').focus({preventScroll:true});
+}
+function clearLink(){
+ if(location.hash.startsWith('#szukaj'))history.replaceState(null,'',location.href.split('#')[0]);
+}
+function dismiss(){clearLink();modal.close()}
+$('#close').onclick=dismiss;
+modal.addEventListener('cancel',clearLink);
+modal.addEventListener('click',e=>{
+ if(e.target!==modal)return;
+ const b=modal.getBoundingClientRect();
+ if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dismiss();
+});
+modal.addEventListener('close',()=>{
+ if(modal.open)return;
+ clearLink();
+ mode='';returnFocus?.focus?.({preventScroll:true})});
+// Jedna wyszukiwarka dla obu formatów kronik, kalendarza i katalogu.
+let found=[],shown=0,terms=[];
+function fragment(s,limit){
+ const x=fold(s);const starts=terms.map(t=>locate(x,t)).filter(n=>n>=0);
+ const start=Math.max(0,(starts.length?Math.min(...starts):0)-70);
+ const from=start?Math.max(0,s.lastIndexOf(' ',start)+1):0;
+ let str=s.slice(from,from+limit);
+ if(s.length>from+limit && str.lastIndexOf(' ')>limit*.63)str=str.slice(0,str.lastIndexOf(' '));
+ return (from?'… ':'')+str+(s.length>from+str.length?'…':'');
+}
+function mark(s){
+ if(!terms.length)return esc(s);
+ const plain=fold(s);
+ if(plain.length!==s.length)return esc(s);
+ let ranges=[];
+ for(const t of terms){
+  let j=0;
+  while((j=locate(plain,t,j))!==-1){ranges.push([j,j+t.length]);j+=t.length}
+ }
+ ranges.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);
+ let r='',p=0;
+ for(const [a,b] of ranges){
+  if(a<p)continue;
+  r+=esc(s.slice(p,a))+'<mark>'+esc(s.slice(a,b))+'</mark>';p=b;
+ }
+ return r+esc(s.slice(p));
+}
+function result(r){
+ const h=r.type==='t'?r.title+' · '+places[r.i].name:r.title;
+ const label=r.type==='w'?oneType.w:places[r.i].name+' · '+oneType[r.type];
+ return '<article class="hit"><a href="'+esc(r.link)+'"><span class="eyebrow">'+esc(label)+'</span><h3>'+mark(h)+' '+icon('ext')+'</h3><p>'+mark(fragment(r.s,215))+'</p></a><button type="button" class="heart" data-fav="'+esc(r.key)+'">'+icon('save')+'</button></article>'
+}
+function countText(){
+ const n=new Set(found.map(r=>r.i)).size;
+ return 'Wyniki '+found.length+' · '+n+(n===1?' miejscowość':' miejscowości');
+}
+function showMore(){
+ const n=shown;
+ shown+=20;
+ $('#results').insertAdjacentHTML('beforeend',found.slice(n,shown).map(result).join(''));
+ $('#moreHits').hidden=shown>=found.length;
+ paintSaved();
+ if(n)$('#results').children[n]?.querySelector('a').focus({preventScroll:true});
+}
+$('#moreHits').onclick=showMore;
+function savedList(){
+ terms=[];found=[...saved].reverse().map(k=>lookup.get(k)).filter(Boolean);shown=0;
+ $('#dialogTitle').textContent='Zapisane ('+found.length+')';
+ $('#results').innerHTML=found.length?'<div class="status">'+(persistent?'Zakładki w tej przeglądarce':'Zakładki na czas tej sesji')+'</div>':'<div class="empty"><h3>Tu trafią Twoje zakładki</h3><p>Przy miejscowości lub wyniku wyszukiwania wybierz ikonę zakładki. Wrócisz tu do dokumentu, nazwiska lub rozdziału.</p><button class="outline" data-archive="d">Przejrzyj dokumenty</button></div>';
+ showMore();
+}
+$('#savedButton').onclick=()=>{openModal('Zapisane','saved');savedList()};
+function refresh(){
+ const q=fold($('#term').value),place=$('#findPlace').value,kind=$('#findType').value;
+ terms=[...new Set(q.split(/\s+/).filter(Boolean).map(t=>variants.get(t)||t))].slice(0,16);
+ const scored=[];
+ for(const r of data){
+  if(place!==''&&r.i!==+place || kind&&r.type!==kind)continue;
+  let points=0,ok=true;
+  for(const t of terms){
+   if(locate(r.ft,t)>=0)points+=10;
+   else if(locate(r.fc,t)>=0)points+=4;
+   else if(r.aliases.includes(t))points+=1;
+   else {ok=false;break}
+  }
+  if(!ok)continue;
+  if(q){
+   if(locate(r.ft,terms.join(' '))>=0)points+=13;
+   if(r.type==='p'&&terms.some(t=>locate(r.ft,t)>=0))points+=12;
+   if(r.type==='w'&&terms.every(t=>r.aliases.includes(t)))points+=42;
+   if(locate(r.fc,terms.join(' '))>=0)points+=3;
+   points+=({w:3,p:4,k:3,o:1,d:2,t:2,z:0})[r.type];
+  }else if(!kind && r.type==='w')points=1;
+  scored.push({r,points});
+ }
+ scored.sort((a,b)=>b.points-a.points||a.r.seq-b.r.seq);
+ found=scored.map(a=>a.r);shown=0;
+ $('#hitcount').textContent=countText();
+ if(canShare){
+   const h=searchHash();
+   if(location.hash!==h)history.replaceState(null,'',h);
+ }
+ $('#results').innerHTML=found.length?'':'<div class="empty"><h3>Brak wyników</h3><p>Spróbuj krótszej nazwy, innej pisowni albo zmień zakres wyszukiwania. Polskie znaki są opcjonalne.</p><button class="outline" data-archive="">Wyczyść filtry i zapytanie</button></div>';
+ $('#scroll').scrollTop=0;
+ showMore();
+}
+function search(q='',kind='',place=''){
+ openModal(kind==='d'?'Archiwum kronik':'Szukaj w kronikach','search');
+ $('#term').value=q;$('#findType').value=kind;$('#findPlace').value=place;refresh();
+}
+$('#term').oninput=refresh;
+$('#term').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();$('#results a')?.focus()}};
+$('#findType').onchange=()=>{$('#dialogTitle').textContent='Szukaj w kronikach';refresh()};
+$('#findPlace').onchange=refresh;
+$('#heroSearch').onsubmit=e=>{e.preventDefault();search($('#query').value)};
+$$('[data-q]').forEach(b=>b.onclick=()=>{search(b.dataset.q)});
+document.addEventListener('click',e=>{
+ const item=e.target.closest('[data-fav]');
+ if(item)toggleSaved(item);
+ const btn=e.target.closest('[data-archive]');
+ if(btn)search('',btn.dataset.archive);
+});
+// Podzielenie się wynikami nie wymaga konta. Zapytanie jest we fragmencie URL.
+const share=$('#share');
+const canShare=/^https?:$/.test(location.protocol);
+share.hidden=!canShare;
+function searchHash(){
+ const args=new URLSearchParams(), query=$('#term').value.trim(),kind=$('#findType').value,i=$('#findPlace').value;
+ if(query)args.set('q',query);
+ if(kind)args.set('typ',kind);
+ if(i!=='')args.set('wies',places[+i].id);
+ return '#szukaj'+(args.size?'?'+args.toString():'');
+}
+function openLink(){
+ if(!/^#szukaj(?:[?]|$)/.test(location.hash))return;
+ const args=new URLSearchParams(location.hash.split('?')[1]||'');
+ const i=places.findIndex(x=>x.id===args.get('wies')),kind=args.get('typ');
+ search((args.get('q')||'').slice(0,160),Object.keys(types).includes(kind)?kind:'',i<0?'':String(i));
+}
+share.onclick=async()=>{
+ const link=location.href.split('#')[0]+searchHash();
+ try{await navigator.clipboard.writeText(link);share.textContent='Skopiowano';setTimeout(()=>{share.textContent='Kopiuj link'},2000)}
+ catch{window.prompt('Skopiuj odnośnik do wyników',link)}
+};
+const mobile=matchMedia('(max-width:580px)');
+function hint(){ $('#findType').querySelector('[value=d]').textContent=mobile.matches?'Czytelnia':types.d; $('#query').placeholder=innerWidth<360?'Szukaj w kronikach':mobile.matches?'Nazwisko lub temat…':'Nazwisko, miejscowość lub temat…' }
+hint();window.addEventListener('resize',hint);
+// Wspólne kalendarium
+const periods=[['Cała historia',0,3000],['Do 1771',0,1771],['1772–1918',1772,1918],['1919–1944',1919,1944],['1945–1989',1945,1989],['Od 1990',1990,3000]];
+$('#epochs').innerHTML=periods.map(([s],i)=>'<button data-epoch="'+i+'">'+s+'</button>').join('');
+let epoch=0,page=0,filtered=[];
+function eventRow([,i,when,what,target]){
+ return '<a class="event" href="'+url(i,target)+'"><h3>'+esc(when)+'</h3><b>'+nameOf(i)+'</b><p>'+esc(what)+'</p>'+icon('arrow')+'</a>';
+}
+function nextEvents(){
+ const start=page*7;
+ $('#events').insertAdjacentHTML('beforeend',filtered.slice(start,start+7).map(eventRow).join(''));
+ $('#moreTime').hidden=++page*7>=filtered.length;
+ $('#timeCount').textContent='Wyświetlono '+Math.min(filtered.length,page*7)+' z '+filtered.length+' wpisów';
+ if(start)$('#events').children[start]?.focus({preventScroll:true});
+}
+function timeline(){
+ page=0;
+ const [,min,max]=periods[epoch],v=$('#timePlace').value;
+ filtered=dates.filter(([year,i])=>year>=min&&year<=max&&(v===''||i===+v));
+ if($('#sort').value==='-1')filtered.reverse();
+ $('#events').innerHTML=filtered.length?'':'<p class="empty">Dla tej miejscowości brak wpisów w wybranym okresie. Wybierz inny zakres lat.</p>';
+ $$('[data-epoch]').forEach((el,i)=>el.setAttribute('aria-pressed',epoch===i));
+ nextEvents();
+}
+$$('[data-epoch]').forEach((el,i)=>el.onclick=()=>{epoch=i;timeline()});
+$('#sort').onchange=$('#timePlace').onchange=timeline;
+$('#moreTime').onclick=nextEvents;timeline();
+const queue=dates.filter(([year,,,desc])=>year<2025&&desc.length>52&&desc.length<202);
+const dateInPoland=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Warsaw'}).format(new Date());
+let daily=Math.floor(Date.parse(dateInPoland)/86400000)%queue.length;
+function fact(){
+ const [,i,when,desc,dest]=queue[daily];
+ $('#fact').innerHTML='<b>'+places[i].name+' · '+esc(when)+'</b><p>'+esc(desc)+'</p><a class="textlink" href="'+url(i,dest)+'">Zobacz w kronice '+icon('ext')+'</a>';
+}
+$('#shuffle').onclick=()=>{let start=queue[daily][1],max=queue.length;do{daily=(daily+1)%queue.length}while(queue[daily][1]===start && --max);fact()};
+fact();
+
+// Mapa z dwóch historycznych arkuszy
+const frame=$('#mapframe'),surface=$('#surface'),choose=$('#mapSelect');
+let current=0,lang='name',scale=1,tx=0,ty=0;
+$('#pins').innerHTML=places.map((v,i)=>'<button data-id="'+v.id+'" data-index="'+i+'" class="pin" style="left:'+(100*v.x/1260)+'%;top:'+(100*v.y/859)+'%"><span>'+v.name+'</span></button>').join('');
+const pinNodes=$$('.pin');
+function applyMap(){
+ tx=Math.min(0,Math.max(frame.clientWidth*(1-scale),tx));
+ ty=Math.min(0,Math.max(frame.clientHeight*(1-scale),ty));
+ surface.style.transform='translate('+tx+'px,'+ty+'px) scale('+scale+')';
+ surface.style.setProperty('--scale',1/scale);
+ frame.classList.toggle('magnified',scale>1);
+ $('[data-zoom="in"]').disabled=scale>=5;
+ $('[data-zoom="out"]').disabled=scale<=1;
+ if(scale>1&&$('#paper').getAttribute('src').endsWith('male.webp'))$('#paper').src='assets/arkusze.webp';
+}
+function zoom(value,x=frame.clientWidth/2,y=frame.clientHeight/2){
+ const n=Math.max(1,Math.min(value,5));
+ tx=x-(x-tx)*n/scale;ty=y-(y-ty)*n/scale;scale=n;applyMap();
+}
+function centerPlace(){
+ const p=places[current];
+ tx=frame.clientWidth*(.5-scale*p.x/1260);
+ ty=frame.clientHeight*(.5-scale*p.y/859);applyMap();
+}
+function pick(i,center=false){
+ current=i;choose.value=String(i);
+ pinNodes.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ const p=places[i];
+ $('#place').innerHTML='<img src="assets/'+p.id+'.webp" alt=""><h3>'+esc(p[lang])+'</h3><em>'+esc(lang==='name'?p.de:p.name)+'</em><p>'+esc(p.intro)+'</p><a class="solid" href="'+url(i)+'">Otwórz kronikę '+icon('arrow')+'</a><a class="textlink" href="'+url(i,'',true)+'">'+icon('book')+' Czytaj opowieść</a>';
+ if(center)centerPlace();
+}
+function setLang(key){
+ lang=key;
+ pinNodes.forEach((b,j)=>{b.firstChild.textContent=places[j][lang];b.setAttribute('aria-label',places[j].name+' · '+places[j].de)});
+ choose.innerHTML=places.map((p,i)=>'<option value="'+i+'">'+esc(p[lang])+'</option>').join('');
+ $$('[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+ pick(current);
+}
+choose.onchange=()=>pick(+choose.value,true);
+$$('[data-lang]').forEach(b=>b.onclick=()=>setLang(b.dataset.lang));
+setLang('name');
+function changeZoom(sign){
+ if(sign===0){zoom(1);return}
+ const p=places[current];
+ if(sign>0 && scale===1){
+  scale=1.6;centerPlace();
+ }else{
+  const x=tx+p.x/1260*frame.clientWidth*scale, y=ty+p.y/859*frame.clientHeight*scale;
+  const visible=x>0&&x<frame.clientWidth&&y>0&&y<frame.clientHeight;
+  zoom(scale*(sign===1?1.6:1/1.6),visible?x:undefined,visible?y:undefined);
+ }
+}
+$$('[data-zoom]').forEach(b=>b.onclick=()=>changeZoom({in:1,out:-1,reset:0}[b.dataset.zoom]));
+let down,afterDrag=0;
+frame.addEventListener('pointerdown',e=>{
+ if(scale<=1||!e.isPrimary||e.button!==0)return;
+ down={id:e.pointerId,x:e.clientX,y:e.clientY,a:tx,b:ty,drag:false};
+});
+frame.addEventListener('pointermove',e=>{
+ if(!down||e.pointerId!==down.id||!e.buttons)return;
+ const x=e.clientX-down.x,y=e.clientY-down.y;
+ if(!down.drag&&Math.hypot(x,y)<5)return;
+ if(!down.drag){frame.setPointerCapture(e.pointerId);frame.classList.add('dragging');down.drag=true}
+ tx=down.a+x;ty=down.b+y;applyMap();
+});
+function endDrag(e){
+ if(!down||e.pointerId!==down.id)return;
+ if(down.drag)afterDrag=performance.now()+120;
+ frame.classList.remove('dragging');down=null;
+}
+['pointerup','pointercancel','lostpointercapture','pointerleave'].forEach(ev=>frame.addEventListener(ev,endDrag));
+pinNodes.forEach((btn,i)=>{
+ btn.onclick=()=>{if(performance.now()>afterDrag)pick(i)};
+ btn.onfocus=()=>{if(scale>1&&btn.matches(':focus-visible')){
+   const r=btn.getBoundingClientRect(),b=frame.getBoundingClientRect();
+   if(r.left<b.left||r.right>b.right||r.top<b.top||r.bottom>b.bottom){frame.scrollLeft=0;frame.scrollTop=0;pick(i,true)}
+ }};
+});
+frame.ondblclick=e=>{
+ if(e.target.closest('button'))return;
+ const b=frame.getBoundingClientRect();zoom(scale>=5?1:scale*1.65,e.clientX-b.left,e.clientY-b.top)
+};
+frame.onkeydown=e=>{
+ if(e.key==='+'||e.key==='=')changeZoom(1);
+ else if(e.key==='-')changeZoom(-1);
+ else if(e.key==='0')changeZoom(0);
+ else if(e.key.startsWith('Arrow')&&scale>1){
+   tx+=({ArrowLeft:55,ArrowRight:-55})[e.key]||0;
+   ty+=({ArrowUp:55,ArrowDown:-55})[e.key]||0;applyMap()
+ }else return;
+ e.preventDefault();
+};
+window.addEventListener('resize',()=>{if(!$('#mapa').hidden)centerPlace()});
+function displayView(which,scroll=true){
+ const map=which==='map';
+ $('#mapa').hidden=!map;$('#villages').hidden=map;
+ $$('[data-view]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.view===which));
+ if(map)applyMap();
+ if(scroll)$('#kroniki').scrollIntoView({block:'start'});
+}
+function hashChanged(){
+ const h=location.hash;
+ if(h==='#mapa'||h==='#kroniki')displayView(h==='#mapa'?'map':'cards');
+}
+function route(which){
+ const hash=which==='map'?'#mapa':'#kroniki';
+ if(location.hash!==hash)history.pushState(null,'',hash);
+ displayView(which);
+}
+$$('[data-view]').forEach(b=>b.onclick=()=>route(b.dataset.view));
+$$('a[href="#mapa"],a[href="#kroniki"]').forEach(a=>a.onclick=e=>{
+ e.preventDefault();route(a.hash==='#mapa'?'map':'cards');
+ if(a.matches('.skip'))$('#villages a')?.focus({preventScroll:true});
+});
+window.addEventListener('hashchange',hashChanged);hashChanged();
+window.addEventListener('hashchange',openLink);openLink();
+window.addEventListener('load',()=>{if(location.hash==='#mapa')hashChanged()});
+const date=updated.split('-').reverse().join('.');
+function info(heading,inside){
+ openModal(heading,'info');
+ $('#results').innerHTML='<div class="explain">'+inside+'</div>';
+}
+const countType=k=>rows.filter(r=>r[1]===k).length;
+$$('[data-about]').forEach(b=>b.onclick=()=>info('O projekcie',
+ '<p><b>Ziemia Czarne</b> to wspólny przewodnik po jedenastu kronikach Adama Birosza. Łączy historie wsi i osad gminy Czarne w powiecie człuchowskim. To niezależny projekt lokalny opracowany z pomocą AI.</p>'+
+ '<p>W <a href="https://czarne.pl/solectwa.html">wykazie gminy</a> jest dziesięć sołectw. Wyczechy i Łoża tworzą jedno sołectwo, a każda z tych miejscowości ma własną kronikę. Miasto Czarne leży na mapie pod nazwą Hammerstein. Nie ma jeszcze osobnej karty w tej kolekcji.</p>'+
+ '<h3>Jak szukać?</h3><p>Wpisz nazwisko, dawną nazwę lub rok. Możesz pominąć polskie znaki i użyć pisowni „Baerenhuette”. Skrót Ctrl + K lub ⌘ + K otwiera wyszukiwarkę. Wybierz rodzaj wyniku i miejscowość, żeby zawęzić poszukiwania. Na stronie internetowej przyciskiem „Kopiuj link” udostępnisz cały wynik wraz z filtrami. Zakładki pozostają w tej przeglądarce.</p>'+
+ '<p>Indeks z '+date+' obejmuje '+dates.length+' wpisów kalendarium, '+countType('p')+' wpisów w indeksach osób, '+countType('d')+' materiałów w czytelniach oraz '+countType('z')+' pozycji bibliograficznych. Źródła i nazwiska mogą się powtarzać. Wyszukiwarka obejmuje treść rozdziałów, opisy skanów i bibliografię. Nie odczytuje liter z obrazów.</p>'+
+ '<h3>Skąd pochodzą informacje?</h3><p>Wyniki prowadzą do odpowiednich części kronik, gdzie znajdziesz numerowane przypisy. Przy poszukiwaniach genealogicznych sprawdź nazwę powiatu i datę dokumentu. Zbieżność nazwisk sama w sobie nie dowodzi pokrewieństwa.</p>'+
+ '<p>Oś czasu łączy kalendaria miejscowości. Daty mogą oznaczać wydanie źródła lub datę znaną z późniejszego przekazu. „Ciekawostka dnia” pochodzi z tych kalendariów i zmienia się o północy czasu polskiego. „Ostatnie odkrycia” to wybór redakcyjny z bieżącego wydania.</p>'+
+ '<div><button class="outline" data-archive="z">Przeglądaj bibliografię</button></div>'));
+
+const credits=[[1, "Dawid Ożan", "https://commons.wikimedia.org/wiki/File:Church_in_Bi%C5%84cze_(view_from_north_-_west).jpg", ""], [4, "MOs810", "https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Krzemieniewo,_gm._Czarne)_(Christ_the_King_church_in_Krzemieniewo)_(7).JPG", "4.0"], [8, "MOs810", "https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Sierpowo,_pomorskie)_(Saints_Jude_Thaddeus_church_in_Sierpowo)_(2).JPG", "4.0"], [6, "Andrzej Remus", "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_w_Nadziejewie.JPG", "3.0/pl"], [7, "Andrzej Remus", "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_w_Raciniewie.JPG", "3.0/pl"], [10, "JakubEdit", "https://commons.wikimedia.org/wiki/File:Obrazzwyczechff.jpg", "4.0"]];
+const mapSource='http://maps.mapywig.org/m/German_maps/series/025K_TK25/';
+$$('[data-cover]').forEach(b=>b.onclick=()=>info('Ilustracje i licencje',
+ '<img src="assets/panorama.webp" alt="Panorama, ilustracja AI"><p>Panorama to współczesna ilustracja AI inspirowana krajobrazem Pomorza. Postać, kościół, rzeka i układ zabudowy są wyobrażone. Ilustracja nie odtwarza konkretnego widoku Czarnego.</p>'+
+ '<h3>Okładki miejscowości</h3><p>Miniatury pochodzą z jedenastu kronik Adama Birosza. Ich autor wykorzystał AI. W portalu zmniejszono rozdzielczość i dopasowano kadry. Przy części okładek za wzór posłużyły fotografie albo widokówka. Źródła i licencje przedstawiamy za opisami kronik.</p><ul>'+
+ credits.map(([i,by,link,lic])=>'<li>'+nameOf(i)+' · '+by+' · <a href="'+esc(link)+'">materiał źródłowy</a> · '+(lic?'<a href="https://creativecommons.org/licenses/by-sa/'+lic+'/">CC BY-SA '+lic.replace('/pl',' PL')+'</a> (także ilustracja)':'fotografia w domenie publicznej')+'</li>').join('')+
+ '</ul><h3>Mapa</h3><p>Archiwum Map WIG, seria Meßtischblatt 1∶25 000. Po lewej <a href="'+mapSource+'2367_Hammerstein_1935_300dpi_AMPG.jpg">2367 Hammerstein</a>, AMPG, z poprawkami z 1935 roku. Po prawej <a href="'+mapSource+'2368_(976)_Ruthenberg_1934_IfL.jpg">2368 Ruthenberg</a>, wydanie 1934 z uzupełnieniami z 1935 r., Leibniz-Institut für Länderkunde w Lipsku. Zestawiono i dopasowano wycinki dwóch skanów. Kolor papieru i czytelność obu arkuszy różnią się. Współczesne etykiety są orientacyjne.</p>'+
+ '<h3>Dokumenty</h3><p>Fragmenty w dziale odkryć prowadzą do reprodukcji w kronikach. Są to wydanie przywilejów Paula Panskego z 1921 roku, <i>Thorner Ostdeutsche Zeitung</i> z 24 lipca 1887 roku oraz rozkład jazdy z 1899 roku. Oryginały są opisane przy skanach.</p>'));
+})();

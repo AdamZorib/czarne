@@ -1,0 +1,85 @@
+#!/usr/bin/env python3
+"""Kontrola plików portalu. Opcjonalnie sprawdza kotwice w kopiach 22 stron."""
+from pathlib import Path
+from urllib.parse import unquote, urlsplit
+from collections import Counter
+import argparse, datetime, json, re
+from lxml import html
+from indeks import ROOT, PAGES, PLACES, NAMES, read_page
+
+
+def check(ok, label):
+    if not ok:
+        raise ValueError(f'Niepoprawne dane lub brak pliku. {label}')
+
+
+def verify(cache=None):
+    raw = (ROOT / 'indeks.js').read_text(encoding='utf-8').strip()
+    check(raw.startswith('window.KRONIKI=') and raw.endswith(';'), 'indeks.js')
+    data = json.loads(raw.split('=', 1)[1][:-1])
+    datetime.date.fromisoformat(data['updated'])
+    page = html.fromstring((ROOT / 'index.html').read_text(encoding='utf-8'))
+    ids = page.xpath('//*[@id]/@id')
+    check(len(set(ids)) == len(ids), 'powtórzone identyfikatory HTML')
+    places = data['places']
+    check([v['id'] for v in places] == PLACES, 'lista miejscowości')
+    check([v['name'] for v in places] == NAMES, 'pisownia miejscowości')
+    targets = {}
+    if cache:
+        for i, slug in enumerate(PLACES):
+            for book in (False, True):
+                doc = read_page((slug, book, cache))
+                targets[i, book] = set(doc.xpath('//*[@id]/@id'))
+
+    def anchor(i, book, key):
+        check(i in range(len(places)), i)
+        if cache and key:
+            check(key in targets[i, book], f'{PLACES[i]} #{key}')
+
+    dates = data['dates']
+    check(len(dates) > 0 and [d[0] for d in dates] == sorted(d[0] for d in dates), 'kolejność lat')
+    for year, i, title, caption, key in dates:
+        check(title and caption and key and str(year) in title, (year, title))
+        anchor(i, False, key)
+    rows = data['rows']
+    seen = set()
+    for i, tag, key, title, desc in rows:
+        check(tag in ('w', 'd', 'o', 'k', 'z', 'p') and title and desc and (key or tag == 'w'), title)
+        record = (i, tag, key, title if tag == 'p' else '')
+        check(record not in seen, f'powtórzona zakładka {record}')
+        seen.add(record)
+        anchor(i, tag == 'o', key)
+    files = ['.nojekyll', 'assets/arkusze.webp', 'assets/udostepnij.jpg']
+    css = (ROOT / 'portal.css').read_text(encoding='utf-8')
+    files.extend(re.findall(r'url\((assets/[^)]+)\)', css))
+    links = set(page.xpath('//a/@href'))
+    for i, village in enumerate(places):
+        slug = village['id']
+        check(0 < village['x'] < 1260 and 0 < village['y'] < 859, 'mapa ' + slug)
+        check(Counter(r[1] for r in rows if r[0] == i) == village['counts'], 'liczniki ' + slug)
+        for end in ('', 'opowiesc.html', '#czytelnia'):
+            check(PAGES + slug + '/' + end in links, slug + '/' + end)
+        check(page.xpath('//*[@data-fav=$k]', k=f'w-{i}'), 'zakładka ' + slug)
+        files.append('assets/' + slug + '.webp')
+    for dest in page.xpath('//@href | //@src'):
+        ref = urlsplit(dest)
+        if dest.startswith(PAGES) and dest in links:
+            slug, subpage = ref.path.strip('/').split('/')[0], ref.path.endswith('/opowiesc.html')
+            anchor(PLACES.index(slug), subpage, unquote(ref.fragment))
+        elif not ref.scheme and not ref.netloc:
+            if ref.path:
+                files.append(ref.path)
+            elif ref.fragment:
+                check(unquote(ref.fragment) in ids, dest)
+    for name in set(files):
+        path = ROOT / name
+        check(path.is_file() and path.stat().st_size, name)
+    print(f"OK • {data['updated']} • {len(places)} miejscowości • {len(rows)} wpisów • {len(dates)} dat")
+    if cache:
+        print(f'Sprawdzono odnośniki w kopiach {len(targets)} stron.')
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--cache', type=Path, help='Katalog kopii slug.html oraz slug-o.html')
+    verify(parser.parse_args().cache)

@@ -1,0 +1,137 @@
+#!/usr/bin/env python3
+"""Pobieranie i sprawdzanie lokalnego indeksu 11 kronik. Python 3.10+ oraz lxml."""
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor
+from urllib.request import urlopen, Request
+from urllib.parse import unquote
+from collections import Counter
+import argparse, json, re, datetime
+from lxml import html
+ROOT = Path(__file__).resolve().parents[1]
+PAGES = 'https://adamzorib.github.io/'
+PLACES = 'biernatka bincze domislaw kijno krzemieniewo loza nadziejewo raciniewo sierpowo sokole wyczechy'.split()
+NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Raciniewo Sierpowo Sokole Wyczechy'.split()
+# Pozycje rozpoznane na złożonych arkuszach, w pikselach podglądu 1260 x 859
+PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107)]
+
+def read_page(job):
+    slug, story, cache = job
+    if cache:
+        raw = (cache / (slug + ('-o' if story else '') + '.html')).read_bytes()
+    else:
+        address = PAGES + slug + '/' + ('opowiesc.html' if story else '')
+        with urlopen(Request(address, headers={'User-Agent':'ZiemiaCzarne/1.0'}), timeout=55) as resp:
+            raw = resp.read()
+    root = html.fromstring(raw.decode('utf-8-sig'),parser=html.HTMLParser(huge_tree=True))
+    for el in root.xpath('//script|//style|//sup|//noscript'):
+        el.drop_tree()
+    return root
+
+def clean(el):
+    return ' '.join(el.text_content().split()) if el is not None else ''
+
+def first(el, path):
+    return clean(next(iter(el.xpath(path)), None))
+
+def build(cache):
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        pages = list(pool.map(read_page, [(k,s,cache) for k in PLACES for s in (False,True)]))
+    rows, dates, places = [], [], []
+    for i,slug in enumerate(PLACES):
+        page, book = pages[2*i:2*i+2]
+        ids = [{el.get('id') for el in doc.xpath('//*[@id]')} for doc in (page,book)]
+        def anchor(value, story=False):
+            ident=unquote((value or '').lstrip('#'))
+            if ident and ident not in ids[int(story)]:
+                raise ValueError(f'Nieznany cel {slug} {story} {ident}')
+            return ident
+        def add(kind,link,title,content):
+            a=anchor(link,kind=='o')
+            rows.append([i,kind,a,title,content])
+        name=NAMES[i]
+        old=first(page,'//*[@class="former"]').replace('Dawniej ','').strip()
+        chapter=first(book,'//*[@class="former"]')
+        intro=first(page,'//*[@class="intro"]/p')
+        if not old or not chapter or first(page,'//h1')!=name: raise ValueError(slug)
+        x,y=PINS[i]
+        place=dict(id=slug,name=name,de=old,x=x,y=y,story=chapter,intro=intro)
+        places.append(place)
+        add('w','',name+' · '+old,intro)
+        for art in page.xpath('//article[@id]'):
+            hd=first(art,'.//h2')
+            keys={art.get('id'):[hd,[]]}
+            current=art.get('id')
+            for el in art.xpath('.//h3[@id]|.//p[not(ancestor::figure)]|.//blockquote[not(p)]|.//li[not(ancestor::figure)]|.//tr[td]'):
+                if el.tag=='h3':
+                    current=el.get('id')
+                    keys[current]=[clean(el),[]]
+                else:
+                    t=clean(el) if el.tag!='tr' else ' · '.join(clean(v) for v in el)
+                    if t: keys[current][1].append(t)
+            for key, (title,pars) in keys.items():
+                if not pars:
+                    # Niektóre fragmenty kroniki składają się wyłącznie ze skanów.
+                    node=art.xpath('.//h3[@id=$k]',k=key)
+                    if node:
+                        for el in node[0].itersiblings():
+                            if el.tag=='h3':break
+                            if el.tag=='figure':pars.append(first(el,'.//figcaption/strong'))
+                add('k',key,title,' '.join(pars))
+        for el in page.xpath('//*[@id="indeks"]//div[@class="people"]/a|//*[@id="osoby"]/following-sibling::ul[@class="idx"][1]/li'):
+            n=first(el,'.//b')
+            detail=first(el,'.//span')
+            link=el.get('href') or next(iter(el.xpath('.//a/@href')),"#osoby")
+            if not detail:detail=clean(el)[len(n):].strip(' –')
+            add('p',link,n,detail)
+        for el in page.xpath('//figure[@id][figcaption]'):
+            t=first(el,'./figcaption/strong')
+            add('d',el.get('id'),t,first(el,'./figcaption')[len(t):].strip())
+        for el in page.xpath('//*[@id="zrodla"]//li[starts-with(@id,"ref-")]'):
+            t=first(el,'.//a')
+            add('z', el.get('id'),t,first(el,'.//label')+' · '+first(el,'.//p'))
+        for el in book.xpath('//main//section[@id]'):
+            title=first(el,'.//h2')
+            add('o',el.get('id'),title,' '.join(clean(p) for p in el.xpath('./p[not(@class="dalej")]')))
+        for el in page.xpath('//*[@id="kalendarium"]//div[@class="cal"]/div|//*[@id="kalendarium"]//tr[td]'):
+            when = first(el,'./a|./th')
+            desc = first(el,'./span|./td')
+            target = el.xpath('./a/@href')
+            yr = int(re.search(r'(?:1[3-9]|20)\d\d',when)[0])
+            dest=anchor(target[0] if target else 'kalendarium')
+            dates.append([yr,i,when,desc,dest])
+        counts=Counter(r[1] for r in rows if r[0]==i)
+        n=sum(d[1]==i for d in dates)
+        if any(not counts[t] for t in 'kpdoz') or n<10:
+            raise ValueError(f'Brak części danych dla {slug} {counts} {n}')
+        if counts['d']!=len(page.xpath('//figure')):raise ValueError('Niespójna czytelnia '+slug)
+        place['counts']=dict(counts)
+        print(f'{name:14} {n:3} dat, {counts["d"]:3} ilustracji, {counts["z"]:3} źródeł')
+    months='I II III IV V VI VII VIII IX X XI XII'.split()
+    def date_key(item):
+        year,_,when,_,_=item
+        match=re.match(r'^(?:(\d{1,2})(?:–\d{1,2})? )?([IVX]+)\b',when)
+        if match and match[2] in months:
+            return year,months.index(match[2])+1,int(match[1] or 0)
+        return year,0,0
+    dates.sort(key=date_key)
+    print('Razem',len(dates),dict(Counter(r[1] for r in rows)))
+    return dict(places=places,rows=rows,dates=dates)
+
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--cache',type=Path,help='Lokalny katalog kopii slug.html oraz slug-o.html')
+    parser.add_argument('--data',default=datetime.date.today().isoformat())
+    parser.add_argument('--kontrola',action='store_true',help='Odczytaj i sprawdź, bez zapisu')
+    args=parser.parse_args()
+    data=build(args.cache)
+    if not args.kontrola:
+        data['updated']=datetime.date.fromisoformat(args.data).isoformat()
+        dest=ROOT/'indeks.js'
+        text='window.KRONIKI='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n'
+        if dest.exists():
+            old=json.loads(dest.read_text(encoding='utf-8').split('=',1)[1].strip()[:-1])
+            if len(data['rows'])<len(old['rows'])*0.9:raise ValueError('Duży ubytek danych. Sprawdź format kronik.')
+        temp=dest.with_suffix('.tmp')
+        temp.write_text(text,encoding='utf-8')
+        temp.replace(dest)
+

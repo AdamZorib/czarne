@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziemia Czarne — portal historyczny gminy Czarne</title>
+<meta name="description" content="Historie 11 miejscowości gminy Czarne na Pomorzu. Przeszukaj kroniki, opowieści, nazwiska i źródła. Zobacz przedwojenną mapę i wspólną oś czasu.">
+<meta name="theme-color" content="#faf7ef">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Ziemia Czarne">
+<meta property="og:title" content="Ziemia Czarne — jedenaście miejscowości, wspólna historia">
+<meta property="og:description" content="Zajrzyj do rodzinnych historii i dawnych dokumentów. Wybierz miejscowość na mapie lub wyszukaj nazwisko w jedenastu kronikach.">
+<meta property="og:image" content="https://adamzorib.github.io/czarne/assets/udostepnij.jpg">
+<meta property="og:image:alt" content="Ilustracja inspirowana dawnym krajobrazem Pomorza">
+<meta property="og:url" content="https://adamzorib.github.io/czarne/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://adamzorib.github.io/czarne/">
+<link rel="icon" type="image/svg+xml" href="assets/znak.svg">
+<link rel="preload" href="assets/panorama.webp" as="image">
+<link rel="stylesheet" href="portal.css">
+<script src="indeks.js" defer></script>
+<script src="portal.js" defer></script>
+<noscript><style>.js,button,.toolset,#czas,#dzis,#menu{display:none!important}.grid{display:grid!important}</style></noscript>
+</head>
+<body id="start">
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="icons" aria-hidden="true">
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></symbol>
+<symbol id="i-save" viewBox="0 0 24 24"><path d="M5 4c0-1 .6-1.6 1.6-1.6h10.8C18.4 2.4 19 3 19 4v17l-7-4.8L5 21Z"/></symbol>
+<symbol id="i-find" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16 16 5.2 5.2"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="m2 5 7-2 6 2 7-2v16l-7 2-6-2-7 2zM9 3v16m6-14v16"/></symbol>
+<symbol id="i-grid" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M5 2h10l4 4v16H5zM14 2v5h5m-11 5h8m-8 4h6"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-ext" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3M5 10l7-7 7 7"/></symbol>
+<symbol id="i-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="i-compass" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m17 7-3 7-7 3 3-7Z"/></symbol>
+</svg>
+<a class="skip" href="#kroniki">Przejdź do kronik</a>
+<header class="top">
+<div class="wrap top-in">
+<a class="brand" href="#start"><img src="assets/znak.svg" alt="" width="58" height="50">Ziemia Czarne</a>
+<nav id="menu" aria-label="Nawigacja główna">
+<a href="#kroniki">Kroniki</a>
+<a href="#mapa">Mapa</a>
+<a href="#czas">Oś czasu</a>
+<button type="button" data-archive="d">Archiwum</button>
+<a href="#odkrycia">Odkrycia</a>
+<button type="button" data-about>O projekcie</button>
+</nav>
+<div class="actions">
+<button type="button" id="savedButton" aria-label="Zapisane elementy"><svg class="icon"><use href="#i-save"/></svg><span>Zapisane</span><b hidden id="badge">0</b></button>
+<button type="button" id="burger" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg class="icon"><use href="#i-menu"/></svg></button>
+</div></div></header>
+<main>
+<section class="hero" aria-labelledby="title">
+<img class="heroart" src="assets/panorama.webp" alt="Malarska panorama wsi na Pomorzu, wyobrażenie stworzone z pomocą AI" fetchpriority="high">
+<div class="wrap"><div class="intro">
+<div class="eyebrow"><span class="orn"></span>Portal historyczny gminy Czarne</div>
+<h1 id="title">Ziemia Czarne</h1>
+<p>Poznaj dzieje 11 miejscowości na dawnych mapach, w&nbsp;dokumentach i&nbsp;opowieściach o&nbsp;ich mieszkańcach.</p>
+<form role="search" class="search js" id="heroSearch">
+<svg class="icon"><use href="#i-find"/></svg>
+<input type="search" id="query" name="q" placeholder="Nazwisko, miejscowość lub temat…" aria-label="Szukaj we wszystkich kronikach" autocomplete="off" maxlength="160">
+<button class="solid">Szukaj</button></form>
+<div class="hints js"><span>Odkrywaj</span><button data-q="PGR">PGR</button><button data-q="Huta szkła">Huta szkła</button><button data-q="Kolej">Kolej</button><button data-q="1945">Rok 1945</button></div>
+<noscript>Wybierz kronikę poniżej. Włącz JavaScript, aby przeszukiwać zbiory.</noscript>
+</div></div>
+<button class="imageInfo" type="button" aria-label="O ilustracji tytułowej" title="O ilustracji tytułowej" data-cover>i</button>
+</section>
+<section class="wrap collection" id="kroniki">
+<div class="section-head"><h2>Kroniki miejscowości</h2>
+<div class="switch js" aria-label="Widok kronik" role="group">
+<button aria-pressed="true" data-view="cards"><svg class="icon"><use href="#i-grid"/></svg>Kafelki</button>
+<button aria-pressed="false" data-view="map"><svg class="icon"><use href="#i-map"/></svg>Mapa</button></div></div>
+<div class="grid" id="villages">
+<article class="card">
+<a class="primary" href="https://adamzorib.github.io/biernatka/"><div class="art"><img src="assets/biernatka.webp" width="960" height="384" alt="" loading="eager"></div>
+<div class="cardlabel"><h3>Biernatka</h3><span lang="de">Bärenhütte</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-0" aria-label="Zapisz miejscowość Biernatka" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="https://adamzorib.github.io/biernatka/opowiesc.html" aria-label="Biernatka – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/biernatka/#czytelnia" aria-label="Biernatka – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
+<article class="card">
+<a class="primary" href="https://adamzorib.github.io/bincze/"><div class="art"><img src="assets/bincze.webp" width="960" height="384" alt="" loading="eager"></div>
+<div class="cardlabel"><h3>Bińcze</h3><span lang="de">Bärenwalde</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-1" aria-label="Zapisz miejscowość Bińcze" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="https://adamzorib.github.io/bincze/opowiesc.html" aria-label="Bińcze – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/bincze/#czytelnia" aria-label="Bińcze – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
+<article class="card">
+<a class="primary" href="https://adamzorib.github.io/domislaw/"><div class="art"><img src="assets/domislaw.webp" width="960" height="384" alt="" loading="eager"></div>
+<div class="cardlabel"><h3>Domisław</h3><span lang="de">Domslaff</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-2" aria-label="Zapisz miejscowość Domisław" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="https://adamzorib.github.io/domislaw/opowiesc.html" aria-label="Domisław – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/domislaw/#czytelnia" aria-label="Domisław – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
+<article class="card">
+<a class="primary" href="https://adamzorib.github.io/kijno/"><div class="art"><img src="assets/kijno.webp" width="960" height="384" alt="" loading="eager"></div>
+<div class="cardlabel"><h3>Kijno</h3><span lang="de">Marienhof</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-3" aria-label="Zapisz miejscowość Kijno" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="https://adamzorib.github.io/kijno/opowiesc.html" aria-label="Kijno – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/kijno/#czytelnia" aria-label="Kijno – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
+<article class="card">
+<a class="primary" href="https://adamzorib.github.io/krzemieniewo/"><div class="art"><img src="assets/krzemieniewo.webp" width="960" height="384" alt="" loading="lazy"></div>
+<div class="cardlabel"><h3>Krzemieniewo</h3><span lang="de">Krummensee</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-4" aria-label="Zapisz miejscowość Krzemieniewo" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="https://adamzorib.github.io/krzemieniewo/opowiesc.html" aria-label="Krzemieniewo – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/krzemieniewo/#czytelnia" aria-label="Krzemieniewo – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
+<article class="card">
+<a class="primary" href="https://adamzorib.github.io/loza/"><div class="art"><img src="assets/loza.webp" width="960" height="384" alt="" loading="lazy"></div>
+<div class="cardlabel"><h3>Łoża</h3><span lang="de">Loosen</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-5" aria-label="Zapisz miejscowość Łoża" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="https://adamzorib.github.io/loza/opowiesc.html" aria-label="Łoża – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/loza/#czytelnia" aria-label="Łoża – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
+<article class="card">
+<a class="primary" href="https://adamzorib.github.io/nadziejewo/"><div class="art"><img src="assets/nadziejewo.webp" width="960" height="384" alt="" loading="lazy"></div>
+<div class="cardlabel"><h3>Nadziejewo</h3><span lang="de">Hansfelde</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-6" aria-label="Zapisz miejscowość Nadziejewo" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="https://adamzorib.github.io/nadziejewo/opowiesc.html" aria-label="Nadziejewo – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/nadziejewo/#czytelnia" aria-label="Nadziejewo – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
+<article class="card">
+<a class="primary" href="https://adamzorib.github.io/raciniewo/"><div class="art"><img src="assets/raciniewo.webp" width="960" height="384" alt="" loading="lazy"></div>
+<div class="cardlabel"><h3>Raciniewo</h3><span lang="de">Ruthenberg</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-7" aria-label="Zapisz miejscowość Raciniewo" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="https://adamzorib.github.io/raciniewo/opowiesc.html" aria-label="Raciniewo – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/raciniewo/#czytelnia" aria-label="Raciniewo – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
+<article class="card">
+<a class="primary" href="https://adamzorib.github.io/sierpowo/"><div class="art"><img src="assets/sierpowo.webp" width="960" height="384" alt="" loading="lazy"></div>
+<div class="cardlabel"><h3>Sierpowo</h3><span lang="de">Breitenfelde</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-8" aria-label="Zapisz miejscowość Sierpowo" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="https://adamzorib.github.io/sierpowo/opowiesc.html" aria-label="Sierpowo – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/sierpowo/#czytelnia" aria-label="Sierpowo – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
+<article class="card">
+<a class="primary" href="https://adamzorib.github.io/sokole/"><div class="art"><img src="assets/sokole.webp" width="960" height="384" alt="" loading="lazy"></div>
+<div class="cardlabel"><h3>Sokole</h3><span lang="de">Falkenwalde</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-9" aria-label="Zapisz miejscowość Sokole" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="https://adamzorib.github.io/sokole/opowiesc.html" aria-label="Sokole – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/sokole/#czytelnia" aria-label="Sokole – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
+<article class="card">
+<a class="primary" href="https://adamzorib.github.io/wyczechy/"><div class="art"><img src="assets/wyczechy.webp" width="960" height="384" alt="" loading="lazy"></div>
+<div class="cardlabel"><h3>Wyczechy</h3><span lang="de">Geglenfelde</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-10" aria-label="Zapisz miejscowość Wyczechy" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="https://adamzorib.github.io/wyczechy/opowiesc.html" aria-label="Wyczechy – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/wyczechy/#czytelnia" aria-label="Wyczechy – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
+<div class="card last js"><svg class="icon"><use href="#i-compass"/></svg><h3>Śladami dawnych nazw</h3><p>Odszukaj miejscowości na dwóch przedwojennych arkuszach.</p><a class="textlink" href="#mapa">Otwórz mapę <svg class="icon"><use href="#i-arrow"/></svg></a></div>
+</div>
+<div id="mapa" hidden>
+<div class="maptools">
+<h3>Arkusze z lat 1934–1935</h3>
+<div class="switch" aria-label="Nazwy na mapie" role="group"><button aria-pressed="true" data-lang="name">Polskie</button><button data-lang="de" aria-pressed="false">Niemieckie</button></div>
+</div>
+<div class="atlas"><div class="mapbox">
+<div id="mapframe" tabindex="0" role="group" aria-label="Mapa miejscowości. Strzałki przesuwają powiększoną mapę, plus i minus zmieniają skalę.">
+<div id="surface"><img id="paper" src="assets/arkusze-male.webp" width="1260" height="859" alt="Przedwojenne arkusze Hammerstein i Ruthenberg od Czarnego po Bińcze" draggable="false" loading="lazy"><div id="pins"></div></div>
+</div>
+<div class="zoom"><button data-zoom="in" aria-label="Powiększ">+</button><button data-zoom="out" aria-label="Pomniejsz">−</button><button data-zoom="reset" aria-label="Cała mapa"><svg class="icon"><use href="#i-compass"/></svg></button></div>
+</div>
+<div class="mapdetail">
+<label for="mapSelect">Wybierz miejscowość</label><select id="mapSelect"></select>
+<div id="place" aria-live="polite"></div></div></div>
+<div class="caption"><span>Wybierz punkt lub nazwę z listy. Po powiększeniu przeciągnij mapę. Położenie punktów jest orientacyjne.</span><a href="assets/arkusze.webp" target="_blank" rel="noopener">Mapa bez oznaczeń <svg class="icon ext" aria-hidden="true"><use href="#i-ext"/></svg></a></div>
+</div></section>
+<div class="day" id="dzis"><div class="wrap">
+<div class="daylabel"><svg class="icon"><use href="#i-book"/></svg><div class="eyebrow">Z kart kronik</div><h2>Ciekawostka dnia</h2></div>
+<div class="daybody" aria-live="polite" id="fact"></div><button id="shuffle" aria-label="Kolejna ciekawostka" title="Kolejna ciekawostka"><svg class="icon"><use href="#i-arrow"/></svg></button>
+</div></div>
+<section class="wrap discoveries" id="odkrycia">
+<div class="section-head"><h2>Ostatnie odkrycia</h2><button class="textlink" data-archive="d">Całe archiwum <svg class="icon"><use href="#i-arrow"/></svg></button></div>
+<div class="features">
+<a href="https://adamzorib.github.io/nadziejewo/#doc-p135"><div class="scan"><img loading="lazy" src="assets/pismo.webp" alt="Fragment wydania przywileju dla Nadziejewa"></div><div class="eyebrow">Nadziejewo · 1374</div><h3>Dwa skreślenia przy nazwisku sołtysa</h3><p>Jak miał na nazwisko Petir? Wydawca przywileju wyjaśnił w przypisie, co pisarz poprawiał na marginesie rękopisu.</p><span class="textlink">Otwórz dokument <svg class="icon ext" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+<a href="https://adamzorib.github.io/bincze/#doc-beczka"><div class="scan"><img loading="lazy" src="assets/znalezisko.webp" alt="Wycinek niemieckiej gazety z lipca 1887 roku"></div><div class="eyebrow">Bińcze · 1887</div><h3>Co kryła beczka na dnie stawu?</h3><p>Pod torfem i mułem znaleziono trzy ołowiane dzbany, mosiężną misę i grot włóczni. O odkryciu donosiła gazeta z Torunia.</p><span class="textlink">Przeczytaj doniesienie <svg class="icon ext" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+<a href="https://adamzorib.github.io/domislaw/#doc-rozklad"><div class="scan"><img loading="lazy" src="assets/kolej.webp" alt="Rozkład kolejowy z przystankiem Domslaff"></div><div class="eyebrow">Domisław · 1899</div><h3>Porannym pociągiem do Chojnic</h3><p>O 6.47 w Czarnem, o 7.02 w Domisławiu. Zajrzyj do rozkładu z jesieni 1899 roku i sprawdź, co oznaczały krzyżyki przy godzinach.</p><span class="textlink">Sprawdź rozkład <svg class="icon ext" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
+</div></section>
+<section class="timeline" id="czas"><div class="wrap">
+<div class="section-head"><h2>Wspólna oś czasu</h2><div class="filters"><select id="timePlace" aria-label="Miejscowość na osi czasu"></select><select id="sort" aria-label="Kolejność dat"><option value="1">Od najstarszych</option><option value="-1">Od najnowszych</option></select></div></div>
+<div class="epochs" role="group" aria-label="Okres historyczny" id="epochs"></div>
+<div class="caption"><span id="timeCount" role="status"></span><span>Przedziały przypisano do roku początkowego.</span></div>
+<div id="events"></div><button class="outline" id="moreTime">Pokaż kolejne wydarzenia</button></div></section>
+</main>
+<footer><div class="wrap">
+<div><a class="brand" href="#start"><img src="assets/znak.svg" width="48" height="42" alt="">Ziemia Czarne</a><p>Niezależny portal historyczny gminy Czarne<br>Adam Birosz · opracowanie z pomocą AI</p></div>
+<nav aria-label="Informacje o portalu"><button data-about>O projekcie i źródłach</button><button data-cover>Ilustracje i licencje</button><a href="#start">Na górę <svg class="icon"><use href="#i-up"/></svg></a></nav>
+</div></footer>
+<dialog id="modal" aria-labelledby="dialogTitle"><div class="dialogTop"><h2 id="dialogTitle">Szukaj w kronikach</h2><button id="close" aria-label="Zamknij"><svg class="icon"><use href="#i-close"/></svg></button></div>
+<div id="searchBox">
+<div class="insearch"><svg class="icon"><use href="#i-find"/></svg><input id="term" placeholder="Nazwisko, temat lub rok…" maxlength="160" type="search" aria-label="Szukaj w zbiorach" autocomplete="off"></div>
+<div class="filters"><select id="findPlace" aria-label="Ogranicz do miejscowości"></select><select id="findType" aria-label="Rodzaj wyników"></select></div>
+<div class="status summary"><span id="hitcount" role="status"></span><button type="button" id="share" hidden>Kopiuj link</button></div>
+</div>
+<div id="scroll"><div id="results"></div><button class="outline" id="moreHits" hidden>Pokaż więcej</button></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>

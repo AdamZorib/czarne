@@ -388,7 +388,7 @@ function info(heading,inside){
 }
 const countType=k=>rows.filter(r=>r[1]===k).length;
 $$('[data-about]').forEach(b=>b.onclick=()=>info('O projekcie',
- '<p><b>Ziemia Czarne</b> to wspólny przewodnik po jedenastu kronikach Adama Birosza. Łączy historie wsi i osad gminy Czarne w powiecie człuchowskim. To niezależny projekt lokalny opracowany z pomocą AI.</p>'+
+ '<p><b>Ziemia Czarne</b> to wspólny przewodnik po jedenastu kronikach Adama Birosza. Łączy historie wsi i osad gminy Czarne w powiecie człuchowskim. To niezależny projekt lokalny opracowany z pomocą AI. Portal i kroniki zliczają odwiedziny anonimowo, bez ciasteczek (GoatCounter).</p>'+
  '<p>W <a href="https://czarne.pl/solectwa.html">wykazie gminy</a> jest dziesięć sołectw. Wyczechy i Łoża tworzą jedno sołectwo, a każda z tych miejscowości ma własną kronikę. Miasto Czarne leży na mapie pod nazwą Hammerstein. Nie ma jeszcze osobnej karty w tej kolekcji.</p>'+
  '<h3>Jak szukać?</h3><p>Wpisz nazwisko, dawną nazwę lub rok. Możesz pominąć polskie znaki i użyć pisowni „Baerenhuette”. Skrót Ctrl + K lub ⌘ + K otwiera wyszukiwarkę. Wybierz rodzaj wyniku i miejscowość, żeby zawęzić poszukiwania. Na stronie internetowej przyciskiem „Kopiuj link” udostępnisz cały wynik wraz z filtrami. Zakładki pozostają w tej przeglądarce.</p>'+
  '<p>Indeks z '+date+' obejmuje '+dates.length+' wpisów kalendarium, '+countType('p')+' wpisów w indeksach osób, '+countType('d')+' materiałów w czytelniach oraz '+countType('z')+' pozycji bibliograficznych. Źródła i nazwiska mogą się powtarzać. Wyszukiwarka obejmuje treść rozdziałów, opisy skanów i bibliografię. Nie odczytuje liter z obrazów.</p>'+

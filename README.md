@@ -12,6 +12,10 @@ Aby przetestować także kopiowanie linków i zakładki w warunkach zbliżonych 
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
+## Krzemieniewo, Nadziejewo i Kijno · 21 grudnia 2026
+
+Dołączono trzy odsyłacze do kronik. Ilustracje pochodzą ze strategii gminy z 2026 r., spisu uczniów progimnazjum w Debrznie z 1896 r. i wojewódzkiego wykazu dróg z 1988 r. Podpisy i źródła są w czytelniach. Wyszukiwarka obejmuje zmiany we wszystkich sześciu kronikach z obu aktualizacji.
+
 ## Sokole, Domisław i Sierpowo · 21 grudnia 2026
 
 W sekcji „Ostatnie odkrycia” dodano trzy historie, zachowując wcześniejsze wpisy. Wycinek mapy Sokola pochodzi z arkusza Hammerstein 2367, notatka o balonie z „Wilhelmsburger Gemeindezeitung” z 5 III 1901 r., a korespondencja z Chojnic z „Ostdeutsche Presse” z 11 XII 1915 r. Dokładne przypisy są w kronikach. W razie następnej aktualizacji warto zmienić parametr wersji w odsyłaczu do indeks.js.
@@ -58,16 +62,16 @@ Dokumenty są reprodukcjami wydań z 1921 i 1935 roku. Nazwy plików odnoszą si
 
 ## Zawartość pierwszego wydania
 
-Indeks z 21 grudnia 2026 r. obejmuje 22 publiczne strony, po dwie dla każdej miejscowości. W portalu można wyszukać 2413 pozycji i 525 wpisów kalendarium z lat 1342–2026. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 21 grudnia 2026 r. obejmuje 22 publiczne strony, po dwie dla każdej miejscowości. W portalu można wyszukać 2547 pozycji i 592 wpisów kalendarium z lat 1342–2026. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
 | Miejscowości | 11 |
-| Części kronik | 409 |
-| Rozdziały opowieści | 270 |
-| Indeksy osób | 300 |
-| Dokumenty i ilustracje | 429 |
-| Bibliografie | 994 |
+| Części kronik | 447 |
+| Rozdziały opowieści | 279 |
+| Indeksy osób | 319 |
+| Dokumenty i ilustracje | 447 |
+| Bibliografie | 1044 |
 
 ## Odświeżanie po zmianach w kronikach
 

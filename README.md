@@ -58,7 +58,7 @@ Dokumenty są reprodukcjami wydań z 1921 i 1935 roku. Nazwy plików odnoszą si
 
 ## Zawartość po dodaniu Czarnego
 
-Indeks z 21 grudnia 2026 r. obejmuje 24 strony, po dwie dla każdej miejscowości. W portalu można wyszukać 2766 pozycji i 662 wpisy kalendarium z lat 1342–2026. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 21 grudnia 2026 r. obejmuje 24 strony, po dwie dla każdej miejscowości. W portalu można wyszukać 2881 pozycji i 688 wpisów kalendarium z lat 1342–2026. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |

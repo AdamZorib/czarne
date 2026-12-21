@@ -12,17 +12,36 @@ Aby przetestować także kopiowanie linków i zakładki w warunkach zbliżonych 
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
-## Instrukcja do wklejenia w Claude Code
+## Aktualizacja „Paul Panske” — 20 grudnia 2026
 
-> Opublikuj zawartość folderu Ziemia-Czarne-portal jako niezależną stronę GitHub Pages w repozytorium adamzorib/czarne. Sprawdź najpierw, czy repozytorium istnieje i do czego służy. Jeśli nie istnieje, utwórz publiczne repozytorium czarne. Zachowaj istniejące pliki i historię. W razie kolizji z innym projektem zatrzymaj publikację i opisz problem. Umieść zawartość tego folderu wraz z .nojekyll bezpośrednio w głównym katalogu repozytorium. Nie dodawaj ZIP-a ani dodatkowego katalogu nadrzędnego. Nie modyfikuj repozytoriów kronik. Sprawdź pliki zgodnie z README. Wypchnij zwykły commit i ustaw publikację Pages z głównego katalogu gałęzi main. Po wdrożeniu sprawdź stronę główną pod adresem https://adamzorib.github.io/czarne/ oraz widok #mapa, wyszukanie Helena Patalas, link do oryginalnego rozdziału i działanie na telefonie. Podaj finalny adres i wynik testów.
+W tej wersji portal zyskał dział „Postacie”. Wybierz Postacie w górnym menu, poszukaj „Paul Panske”, „Paweł Panske” albo „Pansky”, lub przejdź wprost do [opowieści o Panskem](paul-panske.html). Działa również zapisanie biogramu przez ikonę zakładki w wynikach wyszukiwania. Nowa podstrona ma własną czytelnię. Jej cztery części można udostępniać osobno przy użyciu fragmentów adresu `#nadziejewo`, `#bincze`, `#biernatka` i `#raciniewo`. Przycisk drukowania dołącza wszystkie cztery przykłady, niezależnie od wybranej karty.
 
-Adres powyżej jest planowany. Przy zmianie nazwy repozytorium popraw w `index.html` trzy adresy zawierające `/czarne/` w polach canonical, og:url i og:image. Pliki grafiki i skryptów mają ścieżki względne. Portal jest statyczny i nie wymaga procesu budowania.
+## Aktualizacja istniejącego repozytorium
 
-Po publikacji możesz dodać w każdej kronice wspólny odsyłacz powrotny.
+Po rozpakowaniu ZIP-a otrzymasz kompletny folder `czarne`. Podstawą są wcześniejsza paczka i sprawdzona publiczna wersja portalu. Zachowano już obecny na stronie licznik GoatCounter. Nie jest potrzebny nowy projekt. Podstrona korzysta z krojów pisma, znaku i podglądu mapy z istniejącego katalogu `assets`.
 
-```html
-<a href="https://adamzorib.github.io/czarne/">Ziemia Czarne · Wszystkie kroniki</a>
-```
+### Instrukcja do wklejenia w Claude Code
+
+> Zaktualizuj istniejący portal GitHub Pages w repozytorium adamzorib/czarne. Porównaj stan repozytorium z rozpakowanym folderem czarne. Dodaj do katalogu głównego witryny plik paul-panske.html i cały podkatalog panske. Z index.html i portal.js przenieś tylko różnice potrzebne do dodania działu Postacie, karty z portretem, wyszukiwania biogramu i zapisywania go w zakładkach. Zachowaj nowsze zmiany, analitykę GoatCounter oraz dotychczasowe adresy i ustawienia Pages. Nie duplikuj skryptu licznika. Nie nadpisuj indeksu, kronik ani grafiki innych stron. Uzupełnij README o opis tej aktualizacji. Nie dodawaj ZIP-a ani drugiego katalogu czarne wewnątrz witryny. Uruchom testy opisane poniżej, sprawdź różnice i opublikuj aktualizację zwykłym commitem. Po wdrożeniu sprawdź na stronie głównej dział Postacie, wyszukanie Pansky i otwarcie biogramu, a na podstronie wybór dokumentu, powiększenie, przypisy oraz powrót do portalu. Zwróć działający link do artykułu.
+
+### Kontrola przed publikacją
+
+- Z głównego katalogu uruchom `node --check portal.js` i `node --check panske/czytelnia.js`. Opcjonalna kontrola indeksu kronik wymaga Pythona i lxml. Polecenia są poniżej.
+- W podglądzie sprawdź `index.html#postacie`, wybierz kartę z portretem i przejdź przez wszystkie cztery dokumenty. Z poziomu strony głównej wyszukaj też „Helena Patalas”, żeby potwierdzić działanie poprzedniego indeksu.
+- W przeglądarce przy małej szerokości sprawdź, czy po kliknięciu skanu możesz go powiększyć, przewinąć i zamknąć. Skróty w oknie skanu to +, −, 0 i Escape.
+- Docelowy adres to [podstrona portalu](https://adamzorib.github.io/czarne/paul-panske.html). Dopiero wdrożenie plików uruchomi ją pod tym adresem.
+
+### Pliki zmienione względem publicznej wersji
+
+- `index.html` zawiera link w menu, zajawkę oraz odnośnik do dodatkowych stylów.
+- `portal.js` dodaje wynik wyszukiwania dla biogramu. Jest niezależny od pliku `indeks.js`, który nadal można odnawiać narzędziem do kronik.
+- `paul-panske.html` i cały katalog `panske/` tworzą nowy artykuł, jego oprawę i czytelnię. Plik `panske/postacie.css` odpowiada za kartę na stronie głównej.
+- `README.md` opisuje aktualizację. Pozostałe pliki służą do pełnego podglądu lokalnego.
+
+### Reprodukcje
+
+Dokumenty są reprodukcjami wydań z 1921 i 1935 roku. Nazwy plików odnoszą się do stron drukowanych. Strony 24, 162 i 163 pokazano we fragmentach, strony 116, 117 i 51 w całości. Obraz 69 z wydania toruńskiego pochodzi bezpośrednio z Kujawsko-Pomorskiej Biblioteki Cyfrowej. Fotografia, fragment życiorysu i karta tytułowa zostały odczytane z artykułu Jerzego Szwankowskiego. Dane bibliograficzne i odsyłacze znajdują się pod koniec opowieści. Portret jest fotografią archiwalną. Współczesny montaż okładkowy wykorzystuje także mapę oraz fragment druku. Przy przenoszeniu strony zachowaj podpisy, odnośniki i pliki licencji.
+
 
 ## Jak korzystać
 

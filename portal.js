@@ -7,8 +7,8 @@ const esc=v=>String(v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;
 const icon=id=>'<svg class="icon" aria-hidden="true"><use href="#i-'+id+'"/></svg>';
 const nameOf=i=>places[i].name;
 const url=(i,id='',story=false)=>base+places[i].id+'/'+(story?'opowiesc.html':'')+(id?'#'+encodeURIComponent(id):'');
-const types={'':'Wszystkie zbiory',w:'Miejscowości',p:'Indeks osób',k:'Kroniki',o:'Opowieści',d:'Dokumenty i zdjęcia',z:'Bibliografia',t:'Kalendarium'};
-const oneType={w:'Miejscowość',p:'Indeks osób',k:'Kronika',o:'Opowieść',d:'Czytelnia',z:'Bibliografia',t:'Kalendarium'};
+const types={'':'Wszystkie zbiory',w:'Miejscowości',p:'Indeks osób',k:'Kroniki',o:'Opowieści',d:'Dokumenty i zdjęcia',z:'Bibliografia',t:'Kalendarium',b:'Postacie'};
+const oneType={w:'Miejscowość',p:'Indeks osób',k:'Kronika',o:'Opowieść',d:'Czytelnia',z:'Bibliografia',t:'Kalendarium',b:'Postacie'};
 const menu=$('#menu'),burger=$('#burger'),modal=$('#modal');
 function nav(open=false){
  menu.classList.toggle('open',open);
@@ -44,6 +44,10 @@ const data=rows.concat(dates.map(([,i,t,desc,a])=>[i,'t',a,t,desc])).map(([i,typ
  const key=type==='w'?'w-'+i:[type,places[i].id,anchor,(type==='p'||type==='t')?title:'',type==='t'?s.slice(0,40):''].join('|');
  return {i,type,title,s,seq,key,link:url(i,anchor,type==='o'),ft:fold(title),fc:fold(s),aliases:fold(places[i].name+' '+places[i].de+' '+german(places[i].de))};
 });
+// Biogramy mają własne strony i nie są przypisane do pojedynczej wsi.
+const bioTitle='Paul Panske (1863–1936)';
+const bioDescription='Ksiądz, historyk i archiwista z Granowa. Wydawca przywilejów komturstwa człuchowskiego. O nazwisku sołtysa Nadziejewa, zagubionym dokumencie Bińcza i księdze, której dziś nie ma.';
+data.push({i:null,type:'b',title:bioTitle,s:bioDescription,seq:data.length,key:'b-paul-panske',link:'paul-panske.html',ft:fold(bioTitle+' Paweł Piotr Panske Paul Pansky'),fc:fold(bioDescription+' Pelplin Kosznajderia Handfesten der Komturei Schlochau 1921 Documenta Capitaneatus Slochoviensis 1935'),aliases:''});
 const lookup=new Map(data.map(r=>[r.key,r]));
 saved=new Set([...saved].filter(k=>lookup.has(k)));
 function notify(msg){
@@ -130,11 +134,12 @@ function mark(s){
 }
 function result(r){
  const h=r.type==='t'?r.title+' · '+places[r.i].name:r.title;
- const label=r.type==='w'?oneType.w:places[r.i].name+' · '+oneType[r.type];
+ const label=r.type==='b'?'Postacie · Ziemia Czarne':r.type==='w'?oneType.w:places[r.i].name+' · '+oneType[r.type];
  return '<article class="hit"><a href="'+esc(r.link)+'"><span class="eyebrow">'+esc(label)+'</span><h3>'+mark(h)+' '+icon('ext')+'</h3><p>'+mark(fragment(r.s,215))+'</p></a><button type="button" class="heart" data-fav="'+esc(r.key)+'">'+icon('save')+'</button></article>'
 }
 function countText(){
- const n=new Set(found.map(r=>r.i)).size;
+ const n=new Set(found.map(r=>r.i).filter(i=>i!==null)).size;
+ if(n===0)return 'Wyniki '+found.length;
  return 'Wyniki '+found.length+' · '+n+(n===1?' miejscowość':' miejscowości');
 }
 function showMore(){
@@ -169,11 +174,12 @@ function refresh(){
   if(!ok)continue;
   if(q){
    if(locate(r.ft,terms.join(' '))>=0)points+=13;
+   if(r.type==='b'&&terms.some(t=>t.length>=4&&r.ft.includes(t)))points+=54;
    if(r.type==='p'&&terms.some(t=>locate(r.ft,t)>=0))points+=12;
    if(r.type==='w'&&terms.every(t=>r.aliases.includes(t)))points+=42;
    if(locate(r.fc,terms.join(' '))>=0)points+=3;
-   points+=({w:3,p:4,k:3,o:1,d:2,t:2,z:0})[r.type];
-  }else if(!kind && r.type==='w')points=1;
+   points+=({b:2,w:3,p:4,k:3,o:1,d:2,t:2,z:0})[r.type];
+  }else if(!kind && r.type==='w')points=2;else if(!kind&&r.type==='b')points=1;
   scored.push({r,points});
  }
  scored.sort((a,b)=>b.points-a.points||a.r.seq-b.r.seq);

@@ -12,6 +12,10 @@ Aby przetestować także kopiowanie linków i zakładki w warunkach zbliżonych 
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
+## Sokole, Domisław i Sierpowo · 21 grudnia 2026
+
+W sekcji „Ostatnie odkrycia” dodano trzy historie, zachowując wcześniejsze wpisy. Wycinek mapy Sokola pochodzi z arkusza Hammerstein 2367, notatka o balonie z „Wilhelmsburger Gemeindezeitung” z 5 III 1901 r., a korespondencja z Chojnic z „Ostdeutsche Presse” z 11 XII 1915 r. Dokładne przypisy są w kronikach. W razie następnej aktualizacji warto zmienić parametr wersji w odsyłaczu do indeks.js.
+
 ## Aktualizacja „Paul Panske” — 20 grudnia 2026
 
 W tej wersji portal zyskał dział „Postacie”. Wybierz Postacie w górnym menu, poszukaj „Paul Panske”, „Paweł Panske” albo „Pansky”, lub przejdź wprost do [opowieści o Panskem](paul-panske.html). Działa również zapisanie biogramu przez ikonę zakładki w wynikach wyszukiwania. Nowa podstrona ma własną czytelnię. Jej cztery części można udostępniać osobno przy użyciu fragmentów adresu `#nadziejewo`, `#bincze`, `#biernatka` i `#raciniewo`. Przycisk drukowania dołącza wszystkie cztery przykłady, niezależnie od wybranej karty.
@@ -54,16 +58,16 @@ Dokumenty są reprodukcjami wydań z 1921 i 1935 roku. Nazwy plików odnoszą si
 
 ## Zawartość pierwszego wydania
 
-Indeks z 20 grudnia 2026 r. obejmuje 22 publiczne strony, po dwie dla każdej miejscowości. W portalu można wyszukać 2296 pozycji i 470 wpisów kalendarium z lat 1342–2026. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 21 grudnia 2026 r. obejmuje 22 publiczne strony, po dwie dla każdej miejscowości. W portalu można wyszukać 2413 pozycji i 525 wpisów kalendarium z lat 1342–2026. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
 | Miejscowości | 11 |
-| Części kronik | 372 |
-| Rozdziały opowieści | 262 |
-| Indeksy osób | 278 |
-| Dokumenty i ilustracje | 416 |
-| Bibliografie | 957 |
+| Części kronik | 409 |
+| Rozdziały opowieści | 270 |
+| Indeksy osób | 300 |
+| Dokumenty i ilustracje | 429 |
+| Bibliografie | 994 |
 
 ## Odświeżanie po zmianach w kronikach
 
@@ -81,7 +85,7 @@ python3 -B narzedzia/indeks.py
 python3 -B narzedzia/sprawdz.py
 ```
 
-Sprawdź zestawienie liczebności, odnośniki i podgląd, a potem opublikuj zaktualizowany `indeks.js`. Opcja `--kontrola` w `indeks.py` pozwala najpierw sprawdzić publiczne strony bez zapisywania indeksu. Przy zmianie układu kronik mogą być potrzebne poprawki w selektorach skryptu. Okładki, podpisy mapy, linki na kartach i trzy „Ostatnie odkrycia” są dobierane ręcznie.
+Sprawdź zestawienie liczebności, odnośniki i podgląd, a potem opublikuj zaktualizowany `indeks.js`. Opcja `--kontrola` w `indeks.py` pozwala najpierw sprawdzić publiczne strony bez zapisywania indeksu. Przy zmianie układu kronik mogą być potrzebne poprawki w selektorach skryptu. Okładki, podpisy mapy, linki na kartach i wpisy w dziale „Ostatnie odkrycia” są dobierane ręcznie.
 
 Sam skrypt `sprawdz.py` nie wymaga internetu. Sprawdza pliki, spójność indeksu i główne linki kart. Jeśli masz lokalne kopie stron pod nazwami np. `biernatka.html` i `biernatka-o.html`, dodaj `--cache KATALOG`, aby zweryfikować również fragmenty odnośników w tych kopiach. Surowe kopie stron pozostają poza paczką.
 

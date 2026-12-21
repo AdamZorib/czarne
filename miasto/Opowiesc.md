@@ -1040,7 +1040,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 64. [Gottfried Lengnich, Geschichte der preußischen Lande, t. VII, Documenta](https://archive.org/details/10936725bsb/page/n450) — S. 99–101, uchwała stanów pruskich, Malbork, 23 V 1653. Przy mieście słowo „deflagrata”, spalone.
 
-65. [Bahr, artykuł w „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) — 1938, s. 154. Dekrety z 1617 r. o łączeniu parafii i nowym dekanacie hamersztyńskim. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+65. [Bahr, artykuł w „Zeitschrift des Westpreußischen Geschichtsvereins”, z. 74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) — 1938, s. 154. Dekrety z 1617 r. o łączeniu parafii i nowym dekanacie hamersztyńskim. Porównano ze skanem.
 
 66. [Volumina Legum, t. VII, konstytucja z 1768 r. o starostwie hamersztyńskim](https://archive.org/details/volumina-legum/page/n2986) — S. 363. Nadanie Aleksandrowi Unruhowi z wyłączeniem miasta i jego przywilejów.
 
@@ -1056,9 +1056,9 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 72. [„Stettiner Zeitung” nr 394, 25 VIII 1881](https://archive.org/details/jbc.bj.uj.edu.pl.0392_NDIGCZAS042923_110113980/page/n1) — List Wienskowskiego, pełnomocnika właściciela zamku, o odmowie wynajęcia sali Ernstowi Henriciemu.
 
-73. [„Breslauer Zeitung” nr 379, VIII 1881](https://archive.org/details/jbc.bj.uj.edu.pl.0366_NDIGCZAS041932_112400637) — Inny powód odwołania wykładu, choroba mówcy. Landrat i policja twierdzili, że wiadomość o wykładzie zmyślono. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+73. [„Breslauer Zeitung” nr 379, VIII 1881](https://archive.org/details/jbc.bj.uj.edu.pl.0366_NDIGCZAS041932_112400637) — Inny powód odwołania wykładu, choroba mówcy. Landrat i policja twierdzili, że wiadomość o wykładzie zmyślono. Porównano ze skanem.
 
-74. [„Posener Zeitung”, ogłoszenie z VII 1874](https://archive.org/details/jbc.bj.uj.edu.pl.0190_NDIGCZAS040439_106756344) — Sprzedaż folwarków majątku Hammerstein po przejęciu go przez Carstenna. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+74. [„Posener Zeitung” nr 496, 19 VII 1874, ogłoszenie](https://archive.org/details/jbc.bj.uj.edu.pl.0190_NDIGCZAS040439_106756344) — Sprzedaż sześciu majątków po przejęciu dóbr Hammerstein przez Carstenna: Hansfelde, Idashof, Franzenshof, Domslaff, Fernheide i Wehnershoff. Podpisał pełnomocnik, budowniczy Johannes Otzen. Porównano ze skanem.
 
 75. [„Posener Zeitung” nr 109, 13 II 1884](https://archive.org/details/jbc.bj.uj.edu.pl.0109_NDIGCZAS040439_106856372/page/n1) — Licytacja majątku zamkowego 8 II 1884 r. i zapowiedź robót na poligonie. Podane w notatce wymiary i powierzchnia poligonu są ze sobą sprzeczne.
 
@@ -1078,13 +1078,13 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 83. [„Der Gesellige” nr 99, 29 IV 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_099_260198/page/n1) — List J. Ehrenwertha i nagroda 300 marek za wskazanie sprawców zniszczenia synagogi.
 
-84. [„Thorner Presse” nr 166 z 1900 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_166_163431) — Wyrok izby karnej w Chojnicach za napad z nocy 4/5 VI 1900 r. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+84. [„Thorner Presse” nr 166 z 1900 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1900_166_163431) — Wyrok izby karnej w Chojnicach za napad z nocy 4/5 VI 1900 r. Porównano ze skanem.
 
-85. [„Der Gesellige” nr 213, 12 IX 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_213_260889) — Ogłoszenie Jacoba Ehrenwertha o sprzedaży sklepu przy rynku. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+85. [„Der Gesellige” nr 213, 12 IX 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_213_260889) — Ogłoszenie Jacoba Ehrenwertha o sprzedaży sklepu przy rynku. Porównano ze skanem.
 
-86. [„Die Presse” (Toruń) nr 133 i 155 z 1912 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618) — Poligon jako tymczasowe miejsce stacjonowania, batalion taborów nr 20 od 1 X 1912 r. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+86. [„Die Presse” (Toruń) nr 133 i 155 z 1912 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_133_166618) — Poligon jako tymczasowe miejsce stacjonowania, batalion taborów nr 20 od 1 X 1912 r. Porównano ze skanem.
 
-87. [Baerthlein, Grünbaum, Ueber Seuchenbekämpfung](https://archive.org/details/mmw63-1) — „Münchener Medizinische Wochenschrift”, 21 III 1916, s. 436 i n. Obóz jako stacja przejściowa i kwarantannowa. Autorzy pracowali w obozie. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+87. [Baerthlein, Grünbaum, Ueber Seuchenbekämpfung](https://archive.org/details/mmw63-1) — „Münchener Medizinische Wochenschrift”, 21 III 1916, s. 436 i n. Obóz jako stacja przejściowa i kwarantannowa. Autorzy pracowali w obozie. Porównano ze skanem.
 
 88. [Wilhelm Doegen, Kriegsgefangene Völker, t. I](https://archive.org/details/bub_gb_Py4DAAAAMAAJ) — Berlin 1921, s. 16–17. Stan obozu 10 X 1918 r. Liczba mogła obejmować także jeńców pracujących poza obozem.
 
@@ -1092,17 +1092,17 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 90. [Magazyn Kaszuby, Czarne. Cmentarze wojenne jenieckie](https://magazynkaszuby.pl/atrakcje/czarne-cmentarze-wojenne-jenieckie/) — Lokalna liczba „blisko 12 tysięcy” zmarłych podana bez źródła.
 
-91. [„Der Auslandsdeutsche” 13, 1930, Rußlanddeutsche Bauern auf der Wanderung](https://archive.org/details/aude-13t) — Nr 3, pierwszy zeszyt lutowy 1930. Najdokładniejszy podział zgonów w obozie, 57 osób, w tym 39 na odrę. Stan z początku lutego. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+91. [„Der Auslandsdeutsche” 13, 1930, Rußlanddeutsche Bauern auf der Wanderung](https://archive.org/details/aude-13t) — Nr 3, pierwszy zeszyt lutowy 1930. Najdokładniejszy podział zgonów w obozie, 57 osób, w tym 39 na odrę. Stan z początku lutego. Porównano ze skanem.
 
 92. [„Mennonitische Blätter” nr 2–4 z 1930 r.](https://archive.org/details/mennonitischeblt00unse_7) — Nr 2, s. 15–16, przyjazd 5300 osób od 2 XII 1929 r., mleko, kwarantanna. Nr 4, s. 40, relacja kaznodziejów z wizyty pod koniec lutego, ponad 150 zmarłych, przeważnie dzieci. Tekst rozpoznany maszynowo, s. 40 porównana z obrazem.
 
-93. [„Christlicher Bundesbote”, 30 VII 1940](https://archive.org/details/christlicherbund00unse_17) — S. 474–476. Wspomnienie kaznodziei H. Friesena i wiersz nauczyciela P. Klassena „Abschied von Hammerstein”. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+93. [„Christlicher Bundesbote”, 30 VII 1940](https://archive.org/details/christlicherbund00unse_17) — S. 474–476. Wspomnienie kaznodziei H. Friesena i wiersz nauczyciela P. Klassena „Abschied von Hammerstein”. Porównano ze skanem.
 
 94. [Peter Letkemann, „Mennonite Historian” 38/4, 2012](https://www.mennonitehistorian.ca/38.4.MHDec12.pdf) — Dalsze losy uchodźców ze wszystkich niemieckich obozów, Brazylia, Paragwaj i Kanada. Pierwszy transport do Hammersteinu datuje na 9 XII 1929 r., tydzień później niż pisma z 1930 r.
 
-95. [Andrea Rudorff, Das Konzentrationslager Hammerstein](https://archive.org/details/TerrorOhneSystem-DieErstenKLimNS1933-35) — W: Benz, Distel (red.), Terror ohne System, Berlin 2001, s. 179–185. Śmierć Siegmunda Salingera i trzech więźniów wiezionych do Sonnenburga. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+95. [Andrea Rudorff, Das Konzentrationslager Hammerstein](https://archive.org/details/TerrorOhneSystem-DieErstenKLimNS1933-35) — W: Benz, Distel (red.), Terror ohne System, Berlin 2001, s. 179–185. Śmierć Siegmunda Salingera i trzech więźniów wiezionych do Sonnenburga. Porównano ze skanem.
 
-96. [Klaus Drobisch, Günther Wieland, System der NS-Konzentrationslager 1933–1939](https://archive.org/details/NSKonzentrationslager1933-1939) — Berlin 1993, s. 129. Zabójstwo Kotkowa, Prüferta i Schabego z datą 30 VII 1933 r. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+96. [Klaus Drobisch, Günther Wieland, System der NS-Konzentrationslager 1933–1939](https://archive.org/details/NSKonzentrationslager1933-1939) — Berlin 1993, s. 129. Zabójstwo Kotkowa, Prüferta i Schabego z datą 30 VII 1933 r. Porównano ze skanem.
 
 97. [Peter Simonstein Cullman, akcja w Pile i okolicy w lutym 1940 r.](https://kehilalinks.jewishgen.org/pila/deportations.html) — Zatrzymanych pozostawiono w Rzeszy. O wywózkach od X 1941 r. mówi druga strona autora, jewishgen.org/databases/holocaust/0232_Schneidemuhl_detainees.html. Listy nazwisk z samego Hammersteinu nie sprawdzono.
 
@@ -1112,7 +1112,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 100. [Reinhard Otto, Rolf Keller, Jens Nagel, Radzieccy jeńcy wojenni – liczby i skala problemu](https://www.cmjw.pl/gfx/cmjw/userfiles/_public/lrm/lrm_37/lrm_37-str.71.pdf) — „Łambinowicki Rocznik Muzealny” 37, 2014, s. 80 i 83. Rejestracje według numerów znaków jenieckich.
 
-101. [„Prawda” nr 50, 28 II 1945](https://archive.org/details/194550_6300) — Rozkaz z 27 II 1945 r. Hammerstein wśród pięciu zdobytych miast, salut w Moskwie o 22. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+101. [„Prawda” nr 50, 28 II 1945](https://archive.org/details/194550_6300) — Rozkaz z 27 II 1945 r. Hammerstein wśród pięciu zdobytych miast, salut w Moskwie o 22. Porównano ze skanem.
 
 102. [Stefan Żurawski, Problemy rozwoju społeczno-gospodarczego Czarnego po II wojnie światowej](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s201-225.pdf) — „Słupskie Studia Historyczne” 5, 1997, s. 201–225. Pożar po zajęciu miasta według Kroniki Parafii Czarne, ludność, władze, odgruzowanie, szkoła.
 
@@ -1148,27 +1148,27 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 118. [Scriptores rerum Prussicarum, t. IV, kronika gdańska Caspara Weinreicha](https://archive.org/details/kpbc.umk.pl.Magazyn_355_10_258238/page/n836) — Lipsk 1870, s. 799. Pościg za ludźmi Materny i starcie nad Gwdą pod Hammersteinem 22 V 1495 r.
 
-119. [„Deutsche Wissenschaftliche Zeitschrift für Polen” 12, 1928, wzmianka o Aleksandrze Unruhu](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1928-12.10318159) — Data objęcia starostwa hamersztyńskiego, 1764 r. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+119. [„Deutsche Wissenschaftliche Zeitschrift für Polen” 12, 1928, wzmianka o Aleksandrze Unruhu](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1928-12.10318159) — Data objęcia starostwa hamersztyńskiego, 1764 r. Porównano ze skanem.
 
 120. [Johann Friedrich Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n88) — Marienwerder 1789, s. 73–74. Sukiennicy, folusz, zamek, pożary i okolica. Ludność za 1780 r.
 
 121. [August Carl von Holsche, Geographie und Statistik von West-, Süd- und Neu-Ostpreußen, t. III](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34451.174758853/page/n106) — Berlin 1807, s. 95. Tabela miast z liczbą domów, uprawnień browarnych i kotłów gorzelniczych.
 
-122. [Preussische Vaterlandskunde, opis Hammersteinu z lat trzydziestych XIX w.](https://archive.org/details/10013868bsb) — 1588 mieszkańców, 50 warsztatów sukienniczych w 1802 r. i późniejszy upadek rzemiosła. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+122. [A. E. Preuß, Preußische Landes- und Volkskunde](https://archive.org/details/10013868bsb) — Królewiec 1835, opis miasta. 1586 mieszkańców, 50 warsztatów sukienniczych w 1802 r. i późniejszy upadek rzemiosła. Porównano ze skanem.
 
 123. [Wikipedia (de), Alexander Beer](https://de.wikipedia.org/wiki/Alexander_Beer) — Data i miejsce urodzenia, rodzice, szkoła, budowle, deportacja. Hasło powołuje się na leksykon Myry Warhaftig (2005) i biografię Inge Lammel (2006), których nie czytano.
 
 124. [Gesellschaft zur Erforschung des Lebens und Wirkens deutschsprachiger jüdischer Architekten, Alexander Beer](https://juedische-architekten.de/en/architects/alexander-beer/) — Drugie źródło: urodzony w Hammersteinie, kierownik biura budowlanego gminy żydowskiej w Berlinie, losy budowli i rodziny.
 
-125. [„Ostland” nr 31, 31 VII 1931](https://archive.org/details/dlibra.bibliotekaelblaska.pl.31.12238178) — 2060 osób na zasiłku przy 4100 mieszkańcach. Pismo organizacji zabiegającej o pomoc dla niemieckiego wschodu. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+125. [„Ostland” nr 31, 31 VII 1931](https://archive.org/details/dlibra.bibliotekaelblaska.pl.31.12238178) — 2060 osób na zasiłku przy 4100 mieszkańcach. Pismo organizacji zabiegającej o pomoc dla niemieckiego wschodu. Porównano ze skanem.
 
-126. [„Ostland” nr 21, 20 V 1932](https://archive.org/details/dlibra.bibliotekaelblaska.pl.21.5008597) — Kurs dla około 230 przyszłych przodowników oddziałów rolnych na dawnym poligonie. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+126. [„Ostland” nr 21, 20 V 1932](https://archive.org/details/dlibra.bibliotekaelblaska.pl.21.5008597) — Kurs dla około 230 przyszłych przodowników oddziałów rolnych na dawnym poligonie. Porównano ze skanem.
 
-127. [Alfred-Ingemar Berndt, Gebt mir vier Jahre Zeit](https://archive.org/details/AlfredIngemarBerndtGebtMirVierJahreZeit) — Monachium 1938, s. 202. Obóz służby pracy w Hammersteinie w styczniu 1932 r. Propaganda NSDAP, przywołana tylko jako świadectwo, że partia przypisywała sobie ten obóz. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+127. [Alfred-Ingemar Berndt, Gebt mir vier Jahre Zeit](https://archive.org/details/AlfredIngemarBerndtGebtMirVierJahreZeit) — Monachium 1938, s. 202. Obóz służby pracy w Hammersteinie w styczniu 1932 r. Propaganda NSDAP, przywołana tylko jako świadectwo, że partia przypisywała sobie ten obóz. Korzystano z cyfrowego przepisania książki, nie ze skanu druku.
 
-128. [Dziennik Urzędowy WRN w Koszalinie 1951, nr 6](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106109554) — Ogłoszenie o przejęciu „Brauerei Hammerstein” przy ul. Pocztowej 6 w dniu 24 XI 1951 r. o godz. 11. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+128. [Dziennik Urzędowy WRN w Koszalinie 1951, nr 6](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038477_106109554) — Ogłoszenie o przejęciu „Brauerei Hammerstein” przy ul. Pocztowej 6 w dniu 24 XI 1951 r. o godz. 11. Porównano ze skanem.
 
-129. [Dziennik Urzędowy WRN w Koszalinie 1962, nr 7](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116194) — Ogłoszenie z 2 VI 1962 r. o przejęciu „Ziegelei Czarne”, właściciel Alfred Rock, adres nieznany. Tekst rozpoznany maszynowo, nieporównany z obrazem strony.
+129. [Dziennik Urzędowy WRN w Koszalinie 1962, nr 7](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038477_106116194) — Ogłoszenie z 2 VI 1962 r. o przejęciu „Ziegelei Czarne”, właściciel Alfred Rock, adres nieznany. Porównano ze skanem.
 
 130. [Roman Drozd, rozmieszczenie rodzin ukraińskich w powiecie człuchowskim, 14 IX 1947 r.](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s227-238.pdf) — „Słupskie Studia Historyczne” 5, 1997, tabela 1. W Czarnem 304 rodziny polskie i 13 ukraińskich.
 

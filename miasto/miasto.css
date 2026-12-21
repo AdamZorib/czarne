@@ -53,7 +53,7 @@ h1{font-size:clamp(92px,10vw,148px);margin:14px 0 0;letter-spacing:-.055em;line-
 .eras a:hover,.people a:hover,.contents a:hover{background:#f2ecdd;color:var(--gold)}
 .eras a span{font:italic 16px var(--text);color:var(--gold)}.eras b{font:700 clamp(23px,2vw,29px)/1.1 var(--serif);letter-spacing:-.025em}
 .eras i{font-size:14px;font-style:normal;color:#69695b}
-.contents{background:#f0ecdfee;border-radius:5px}.contents summary{padding:16px 22px;font-weight:bold}.contents summary span{float:right;color:var(--gold)}
+.contents{background:#f0ecdfee;border-radius:5px}.contents+.contents{margin-top:12px}.contents summary{padding:16px 22px;font-weight:bold}.contents summary span{float:right;color:var(--gold)}
 .contents>div{display:grid;grid-template-columns:repeat(2,1fr);gap:4px 24px;padding:0 18px 22px}
 .contents a,#drawer nav a{display:flex;gap:13px;padding:9px 5px;border-top:1px solid #d9d4c4a8}
 .contents small,#drawer small{padding-top:4px}.explain{max-width:750px;margin-top:20px;line-height:1.65}

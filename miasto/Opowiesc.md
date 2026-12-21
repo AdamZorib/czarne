@@ -356,9 +356,13 @@ W tej samej notatce, zaraz pod ceną, była druga wiadomość. Wiosną miały ru
 
 Dwa lata później wszystko było gotowe. Urzędowy dziennik rejencji zapowiedział ćwiczenia dwóch pomorskich pułków na lipiec i sierpień tysiąc osiemset osiemdziesiątego szóstego roku. Ostrzeżenie dotyczyło także flisaków. Rzeka przecinała poligon, więc w dniach strzelań nie wolno było spławiać nią drewna. Kilka wieków wcześniej wielki mistrz zabraniał przegradzać tę wodę. Teraz na czas ćwiczeń zamykała ją artyleria.
 
-Czy wojsko kupiło ziemię od Carstenna albo od Jaffégo? Czas się zgadza, dokumentu nie mamy. Pewne jest tylko, że w ciągu kilku tygodni jednego roku majątek zmienił właściciela, a miasto dostało sąsiada, którego będzie słychać co lato. W kwietniu tysiąc dziewięćsetnego roku trzeba go będzie poprosić o pomoc.
+Czy wojsko kupiło ziemię od Carstenna albo od Jaffégo? Czas się zgadza, dokumentu nie mamy. Wiemy za to, czym się skończyło. W księdze adresowej majątków z tysiąc dziewięćset trzeciego roku przy majątku Hammerstein, w rubryce właściciela, stoi jedno słowo. Fiskus. Skarb państwa. Zarządzał królewski nadleśniczy Weber.
 
-_Źródła 75, 76, 74, 77, 79._
+Sześć tysięcy trzysta sześć hektarów. U sąsiadów księga rozpisuje ziemię na pola, łąki i lasy. Tutaj w tych rubrykach są same kreski. Policzono za to zwierzęta. Czterdzieści sześć koni, sto czterdzieści jeden sztuk bydła, sto czterdzieści osiem owiec i sto dwadzieścia cztery świnie. Kiedy i od kogo państwo przejęło majątek, księga nie mówi. Nie mówi też, ile z tej ziemi zajmował poligon. Idashof, jeden z folwarków, które wystawił na sprzedaż Carstenn, miał już osobnego właściciela. Nazywał się Otto Müller.
+
+Miasto dostało więc sąsiada, którego będzie słychać co lato. W kwietniu tysiąc dziewięćsetnego roku trzeba go będzie poprosić o pomoc.
+
+_Źródła 75, 76, 74, 77, 79, 144._
 
 ### 26. Trzy noce w kwietniu (Kwiecień i czerwiec 1900)
 
@@ -1197,3 +1201,5 @@ _Źródła 55, 56, 57, 51, 1, 29._
 142. [„Głos Pomorza”, 3 VI 1998, s. 5](https://bibliotekacyfrowa.eu/Content/13501/7797-0001.pdf) — Coś jednak zostanie. Likwidacja 13 Brygady Zmechanizowanej i wizyta ministra obrony 28 V 1998 r.
 
 143. [Łukasz Sikorra, Czarne. Zbór ewangelicki z 1816 roku](https://poewangelicku.pl/przewodnik/dziedzictwo/czarne.html) — Między innymi kwota tysiąca guldenów za Agathonem Harnochem (1890).
+
+144. [Westpreussisches Güter-Adressbuch, Paul Niekammer](https://archive.org/details/WestPrussia-AddressBooks) — Szczecin 1903 (przedmowa z listopada 1902 r.), s. 142–143. Hammerstein, Adl.: właściciel Fiskus, zarządca królewski nadleśniczy Weber, 6306 ha. Idashof: 163 ha, właściciel Otto Müller. W zbiorze plik z 1903 r., strony 178–179. Porównano ze skanem.

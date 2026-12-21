@@ -63,11 +63,11 @@ Indeks z 21 grudnia 2026 r. obejmuje 24 strony, po dwie dla każdej miejscowośc
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
 | Miejscowości | 12 |
-| Części kronik | 497 |
-| Rozdziały opowieści | 321 |
-| Indeksy osób | 362 |
-| Dokumenty i ilustracje | 473 |
-| Bibliografie | 1101 |
+| Części kronik | 509 |
+| Rozdziały opowieści | 333 |
+| Indeksy osób | 385 |
+| Dokumenty i ilustracje | 482 |
+| Bibliografie | 1160 |
 
 ## Odświeżanie po zmianach w kronikach
 

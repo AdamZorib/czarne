@@ -1,10 +1,16 @@
 # Ziemia Czarne
 
-Niezależny portal historyczny Adama Birosza. Łączy 11 kronik miejscowości z gminy Czarne. Wyczechy i Łoża mają osobne kroniki, choć należą do jednego sołectwa. Wykaz można sprawdzić [na stronie gminy](https://czarne.pl/solectwa.html).
+Niezależny portal historyczny Adama Birosza. Łączy 12 kronik miejscowości z gminy Czarne. Wyczechy i Łoża mają osobne kroniki, choć należą do jednego sołectwa. Wykaz można sprawdzić [na stronie gminy](https://czarne.pl/solectwa.html).
+
+## Czarne i Hammerstein
+
+Strona `miasto/index.html` zawiera kronikę, czytelnię, indeks osób i zestawienia. Tekst do czytania jest na `miasto/opowiesc.html`. Pliki Markdown i CSV służą do pracy poza przeglądarką. Po korekcie tekstu zaktualizuj odpowiedni eksport, potem indeks. Okładka miasta jest współczesną ilustracją AI. Nie zastępuje źródła ikonograficznego. Współrzędne punktu na mapie są orientacyjne.
+
+Karta Czarnego jest pierwsza, a w danych miasto zostało dopisane na końcu. Zachowaj porządek w PLACES, NAMES i PINS, aby zachować identyfikatory zapisanych miejscowości.
 
 ## Podgląd
 
-Rozpakuj ZIP. Otwórz `index.html` w przeglądarce. Mapa, oś czasu, karty i wyszukiwarka korzystają z plików lokalnych. Pełne teksty i skany otwierają się na dotychczasowych stronach GitHub Pages. Do ich czytania potrzebny jest internet.
+Rozpakuj ZIP. Otwórz `index.html` w przeglądarce. Mapa, oś czasu, karty i wyszukiwarka korzystają z plików lokalnych. Pełne teksty i skany miasta są lokalne w katalogu `miasto`. Teksty i skany pozostałych miejscowości otwierają się na dotychczasowych stronach GitHub Pages. Do ich czytania potrzebny jest internet.
 
 Aby przetestować także kopiowanie linków i zakładki w warunkach zbliżonych do publikacji, uruchom w katalogu zawierającym `index.html` poniższe polecenie i otwórz [podgląd](http://127.0.0.1:8000/).
 
@@ -24,29 +30,19 @@ W sekcji „Ostatnie odkrycia” dodano trzy historie, zachowując wcześniejsze
 
 W tej wersji portal zyskał dział „Postacie”. Wybierz Postacie w górnym menu, poszukaj „Paul Panske”, „Paweł Panske” albo „Pansky”, lub przejdź wprost do [opowieści o Panskem](paul-panske.html). Działa również zapisanie biogramu przez ikonę zakładki w wynikach wyszukiwania. Nowa podstrona ma własną czytelnię. Jej cztery części można udostępniać osobno przy użyciu fragmentów adresu `#nadziejewo`, `#bincze`, `#biernatka` i `#raciniewo`. Przycisk drukowania dołącza wszystkie cztery przykłady, niezależnie od wybranej karty.
 
-## Aktualizacja istniejącego repozytorium
+## Wdrożenie zmian
 
-Po rozpakowaniu ZIP-a otrzymasz kompletny folder `czarne`. Podstawą są wcześniejsza paczka i sprawdzona publiczna wersja portalu. Zachowano już obecny na stronie licznik GoatCounter. Nie jest potrzebny nowy projekt. Podstrona korzysta z krojów pisma, znaku i podglądu mapy z istniejącego katalogu `assets`.
+Przenieś do katalogu głównego repozytorium `adamzorib/czarne` pliki wymienione w wykazie zmian w paczce. Zachowaj istniejące konfiguracje i nowsze edycje. Bezpośredni adres publikacji to [miasto](https://adamzorib.github.io/czarne/miasto/). Folder `miasto` korzysta ze wspólnych zasobów portalu. Ostatnio czytany rozdział i preferowany rozmiar pisma zapisuje skrypt `miasto/miasto.js`. Na stronie opowieści ustawienia pozostają w pamięci lokalnej danej przeglądarki, jeżeli jest dostępna.
 
-### Instrukcja do wklejenia w Claude Code
+### Test po aktualizacji
 
-> Zaktualizuj istniejący portal GitHub Pages w repozytorium adamzorib/czarne. Porównaj stan repozytorium z rozpakowanym folderem czarne. Dodaj do katalogu głównego witryny plik paul-panske.html i cały podkatalog panske. Z index.html i portal.js przenieś tylko różnice potrzebne do dodania działu Postacie, karty z portretem, wyszukiwania biogramu i zapisywania go w zakładkach. Zachowaj nowsze zmiany, analitykę GoatCounter oraz dotychczasowe adresy i ustawienia Pages. Nie duplikuj skryptu licznika. Nie nadpisuj indeksu, kronik ani grafiki innych stron. Uzupełnij README o opis tej aktualizacji. Nie dodawaj ZIP-a ani drugiego katalogu czarne wewnątrz witryny. Uruchom testy opisane poniżej, sprawdź różnice i opublikuj aktualizację zwykłym commitem. Po wdrożeniu sprawdź na stronie głównej dział Postacie, wyszukanie Pansky i otwarcie biogramu, a na podstronie wybór dokumentu, powiększenie, przypisy oraz powrót do portalu. Zwróć działający link do artykułu.
+- Sprawdź `node --check portal.js`, `node --check miasto/miasto.js` i `python3 narzedzia/sprawdz.py`.
+- Wyszukaj „Klara Pich” i „Elio Materassi”. Otwórz też „Helena Patalas” oraz „Paul Panske”, żeby sprawdzić dotychczasowe wpisy.
+- Wybierz na mapie Czarne, zmień język na niemiecki, przejdź do kroniki i powiększ dokument nr 152.
+- Otwórz opowieść, przejdź do rozdziału o fotografii, przeładuj bez fragmentu adresu. Włącz powiększenie liter i wydruk.
+- Program do odnawiania indeksu odczytuje strony miasta z plików. Ich publikacja nie wymaga uruchamiania serwera aplikacji.
 
-### Kontrola przed publikacją
-
-- Z głównego katalogu uruchom `node --check portal.js` i `node --check panske/czytelnia.js`. Opcjonalna kontrola indeksu kronik wymaga Pythona i lxml. Polecenia są poniżej.
-- W podglądzie sprawdź `index.html#postacie`, wybierz kartę z portretem i przejdź przez wszystkie cztery dokumenty. Z poziomu strony głównej wyszukaj też „Helena Patalas”, żeby potwierdzić działanie poprzedniego indeksu.
-- W przeglądarce przy małej szerokości sprawdź, czy po kliknięciu skanu możesz go powiększyć, przewinąć i zamknąć. Skróty w oknie skanu to +, −, 0 i Escape.
-- Docelowy adres to [podstrona portalu](https://adamzorib.github.io/czarne/paul-panske.html). Dopiero wdrożenie plików uruchomi ją pod tym adresem.
-
-### Pliki zmienione względem publicznej wersji
-
-- `index.html` zawiera link w menu, zajawkę oraz odnośnik do dodatkowych stylów.
-- `portal.js` dodaje wynik wyszukiwania dla biogramu. Jest niezależny od pliku `indeks.js`, który nadal można odnawiać narzędziem do kronik.
-- `paul-panske.html` i cały katalog `panske/` tworzą nowy artykuł, jego oprawę i czytelnię. Plik `panske/postacie.css` odpowiada za kartę na stronie głównej.
-- `README.md` opisuje aktualizację. Pozostałe pliki służą do pełnego podglądu lokalnego.
-
-### Reprodukcje
+### Reprodukcje w artykule o Paulu Panskem
 
 Dokumenty są reprodukcjami wydań z 1921 i 1935 roku. Nazwy plików odnoszą się do stron drukowanych. Strony 24, 162 i 163 pokazano we fragmentach, strony 116, 117 i 51 w całości. Obraz 69 z wydania toruńskiego pochodzi bezpośrednio z Kujawsko-Pomorskiej Biblioteki Cyfrowej. Fotografia, fragment życiorysu i karta tytułowa zostały odczytane z artykułu Jerzego Szwankowskiego. Dane bibliograficzne i odsyłacze znajdują się pod koniec opowieści. Portret jest fotografią archiwalną. Współczesny montaż okładkowy wykorzystuje także mapę oraz fragment druku. Przy przenoszeniu strony zachowaj podpisy, odnośniki i pliki licencji.
 
@@ -60,18 +56,18 @@ Dokumenty są reprodukcjami wydań z 1921 i 1935 roku. Nazwy plików odnoszą si
 - Oś czasu grupuje daty według początku podanego okresu. Daty samego roku wyświetlane są przed datami dziennymi tego roku w porządku rosnącym. Niektóre odsyłacze prowadzą do całego kalendarium, jeśli wpis nie ma osobnego identyfikatora.
 - Archiwum przeszukuje podpisy reprodukcji. Wyszukiwarka nie rozpoznaje tekstu na obrazie. Weryfikuj ustalenia w przypisach i skanach dostępnych na stronach kronik.
 
-## Zawartość pierwszego wydania
+## Zawartość po dodaniu Czarnego
 
-Indeks z 21 grudnia 2026 r. obejmuje 22 publiczne strony, po dwie dla każdej miejscowości. W portalu można wyszukać 2547 pozycji i 592 wpisów kalendarium z lat 1342–2026. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 21 grudnia 2026 r. obejmuje 24 strony, po dwie dla każdej miejscowości. W portalu można wyszukać 2766 pozycji i 662 wpisy kalendarium z lat 1342–2026. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
-| Miejscowości | 11 |
-| Części kronik | 447 |
-| Rozdziały opowieści | 279 |
-| Indeksy osób | 319 |
-| Dokumenty i ilustracje | 447 |
-| Bibliografie | 1044 |
+| Miejscowości | 12 |
+| Części kronik | 497 |
+| Rozdziały opowieści | 321 |
+| Indeksy osób | 362 |
+| Dokumenty i ilustracje | 473 |
+| Bibliografie | 1101 |
 
 ## Odświeżanie po zmianach w kronikach
 
@@ -82,7 +78,7 @@ python3 -m pip install lxml
 python3 -B narzedzia/sprawdz.py
 ```
 
-Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 22 stron i odbudowuje `indeks.js`, drugie sprawdza gotowy zestaw.
+Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 22 stron, dodaje dwie lokalne strony z katalogu `miasto` i odbudowuje `indeks.js`, drugie sprawdza gotowy zestaw.
 
 ```sh
 python3 -B narzedzia/indeks.py

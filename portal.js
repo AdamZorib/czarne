@@ -6,7 +6,7 @@ const base='https://adamzorib.github.io/';
 const esc=v=>String(v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const icon=id=>'<svg class="icon" aria-hidden="true"><use href="#i-'+id+'"/></svg>';
 const nameOf=i=>places[i].name;
-const url=(i,id='',story=false)=>base+places[i].id+'/'+(story?'opowiesc.html':'')+(id?'#'+encodeURIComponent(id):'');
+const url=(i,id='',story=false)=> (places[i].id==='czarne'?'miasto/'+(story?'opowiesc.html':'index.html'):base+places[i].id+'/'+(story?'opowiesc.html':''))+(id?'#'+encodeURIComponent(id):'');
 const types={'':'Wszystkie zbiory',w:'Miejscowości',p:'Indeks osób',k:'Kroniki',o:'Opowieści',d:'Dokumenty i zdjęcia',z:'Bibliografia',t:'Kalendarium',b:'Postacie'};
 const oneType={w:'Miejscowość',p:'Indeks osób',k:'Kronika',o:'Opowieść',d:'Czytelnia',z:'Bibliografia',t:'Kalendarium',b:'Postacie'};
 const menu=$('#menu'),burger=$('#burger'),modal=$('#modal');
@@ -42,7 +42,7 @@ function locate(s,term,at=0){
 }
 const data=rows.concat(dates.map(([,i,t,desc,a])=>[i,'t',a,t,desc])).map(([i,type,anchor,title,s],seq)=>{
  const key=type==='w'?'w-'+i:[type,places[i].id,anchor,(type==='p'||type==='t')?title:'',type==='t'?s.slice(0,40):''].join('|');
- return {i,type,title,s,seq,key,link:url(i,anchor,type==='o'),ft:fold(title),fc:fold(s),aliases:fold(places[i].name+' '+places[i].de+' '+german(places[i].de))};
+ return {i,type,title,s,seq,key,link:url(i,anchor,type==='o'||(type==='p'&&places[i].id==='czarne')),ft:fold(title),fc:fold(s),aliases:fold(places[i].name+' '+places[i].de+' '+german(places[i].de))};
 });
 // Biogramy mają własne strony i nie są przypisane do pojedynczej wsi.
 const bioTitle='Paul Panske (1863–1936)';
@@ -298,7 +298,7 @@ function pick(i,center=false){
  current=i;choose.value=String(i);
  pinNodes.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
  const p=places[i];
- $('#place').innerHTML='<img src="assets/'+p.id+'.webp" alt=""><h3>'+esc(p[lang])+'</h3><em>'+esc(lang==='name'?p.de:p.name)+'</em><p>'+esc(p.intro)+'</p><a class="solid" href="'+url(i)+'">Otwórz kronikę '+icon('arrow')+'</a><a class="textlink" href="'+url(i,'',true)+'">'+icon('book')+' Czytaj opowieść</a>';
+ $('#place').innerHTML='<img src="assets/'+p.id+(p.id==='czarne'?'.png':'.webp')+'" alt=""><h3>'+esc(p[lang])+'</h3><em>'+esc(lang==='name'?p.de:p.name)+'</em><p>'+esc(p.intro)+'</p><a class="solid" href="'+url(i)+'">Otwórz kronikę '+icon('arrow')+'</a><a class="textlink" href="'+url(i,'',true)+'">'+icon('book')+' Czytaj opowieść</a>';
  if(center)centerPlace();
 }
 function setLang(key){
@@ -394,10 +394,10 @@ function info(heading,inside){
 }
 const countType=k=>rows.filter(r=>r[1]===k).length;
 $$('[data-about]').forEach(b=>b.onclick=()=>info('O projekcie',
- '<p><b>Ziemia Czarne</b> to wspólny przewodnik po jedenastu kronikach Adama Birosza. Łączy historie wsi i osad gminy Czarne w powiecie człuchowskim. To niezależny projekt lokalny opracowany z pomocą AI. Portal i kroniki zliczają odwiedziny anonimowo, bez ciasteczek (GoatCounter).</p>'+
- '<p>W <a href="https://czarne.pl/solectwa.html">wykazie gminy</a> jest dziesięć sołectw. Wyczechy i Łoża tworzą jedno sołectwo, a każda z tych miejscowości ma własną kronikę. Miasto Czarne leży na mapie pod nazwą Hammerstein. Nie ma jeszcze osobnej karty w tej kolekcji.</p>'+
+ '<p><b>Ziemia Czarne</b> to wspólny przewodnik po dwunastu kronikach Adama Birosza. Łączy historie miasta, wsi i osad gminy Czarne w powiecie człuchowskim. To niezależny projekt lokalny opracowany z pomocą AI. Na stronie głównej działa anonimowy licznik odwiedzin GoatCounter. Na stronie opowieści miejskiej przeglądarka zapamiętuje ostatni rozdział i rozmiar liter.</p>'+
+ '<p>W <a href="https://czarne.pl/solectwa.html">wykazie gminy</a> jest dziesięć sołectw. Wyczechy i Łoża tworzą jedno sołectwo, a każda z tych miejscowości ma własną kronikę. Miasto Czarne leży na mapie pod nazwą Hammerstein. Historię miasta znajdziesz w <a href="miasto/index.html">osobnej kronice</a>.</p>'+
  '<h3>Jak szukać?</h3><p>Wpisz nazwisko, dawną nazwę lub rok. Możesz pominąć polskie znaki i użyć pisowni „Baerenhuette”. Skrót Ctrl + K lub ⌘ + K otwiera wyszukiwarkę. Wybierz rodzaj wyniku i miejscowość, żeby zawęzić poszukiwania. Na stronie internetowej przyciskiem „Kopiuj link” udostępnisz cały wynik wraz z filtrami. Zakładki pozostają w tej przeglądarce.</p>'+
- '<p>Indeks z '+date+' obejmuje '+dates.length+' wpisów kalendarium, '+countType('p')+' wpisów w indeksach osób, '+countType('d')+' materiałów w czytelniach oraz '+countType('z')+' pozycji bibliograficznych. Źródła i nazwiska mogą się powtarzać. Wyszukiwarka obejmuje treść rozdziałów, opisy skanów i bibliografię. Nie odczytuje liter z obrazów.</p>'+
+ '<p>Indeks z '+date+' obejmuje '+dates.length+' dat w kalendarium, '+countType('p')+' wpisów w indeksach osób, '+countType('d')+' materiałów w czytelniach oraz '+countType('z')+' pozycji bibliograficznych. Źródła i nazwiska mogą się powtarzać. Wyszukiwarka obejmuje treść rozdziałów, opisy skanów i bibliografię. Nie odczytuje liter z obrazów.</p>'+
  '<h3>Skąd pochodzą informacje?</h3><p>Wyniki prowadzą do odpowiednich części kronik, gdzie znajdziesz numerowane przypisy. Przy poszukiwaniach genealogicznych sprawdź nazwę powiatu i datę dokumentu. Zbieżność nazwisk sama w sobie nie dowodzi pokrewieństwa.</p>'+
  '<p>Oś czasu łączy kalendaria miejscowości. Daty mogą oznaczać wydanie źródła lub datę znaną z późniejszego przekazu. „Ciekawostka dnia” pochodzi z tych kalendariów i zmienia się o północy czasu polskiego. „Ostatnie odkrycia” to wybór redakcyjny z bieżącego wydania.</p>'+
  '<div><button class="outline" data-archive="z">Przeglądaj bibliografię</button></div>'));
@@ -406,7 +406,7 @@ const credits=[[1, "Dawid Ożan", "https://commons.wikimedia.org/wiki/File:Churc
 const mapSource='http://maps.mapywig.org/m/German_maps/series/025K_TK25/';
 $$('[data-cover]').forEach(b=>b.onclick=()=>info('Ilustracje i licencje',
  '<img src="assets/panorama.webp" alt="Panorama, ilustracja AI"><p>Panorama to współczesna ilustracja AI inspirowana krajobrazem Pomorza. Postać, kościół, rzeka i układ zabudowy są wyobrażone. Ilustracja nie odtwarza konkretnego widoku Czarnego.</p>'+
- '<h3>Okładki miejscowości</h3><p>Miniatury pochodzą z jedenastu kronik Adama Birosza. Ich autor wykorzystał AI. W portalu zmniejszono rozdzielczość i dopasowano kadry. Przy części okładek za wzór posłużyły fotografie albo widokówka. Źródła i licencje przedstawiamy za opisami kronik.</p><ul>'+
+ '<h3>Okładki miejscowości</h3><p>Miniatury pochodzą z dwunastu kronik Adama Birosza. Ich autor wykorzystał AI. Okładka Czarnego jest interpretacją malarską, z wyobrażoną zabudową. W miniaturach dopasowano kadry. Przy części okładek za wzór posłużyły fotografie albo widokówka. Źródła i licencje przedstawiamy za opisami kronik.</p><ul>'+
  credits.map(([i,by,link,lic])=>'<li>'+nameOf(i)+' · '+by+' · <a href="'+esc(link)+'">materiał źródłowy</a> · '+(lic?'<a href="https://creativecommons.org/licenses/by-sa/'+lic+'/">CC BY-SA '+lic.replace('/pl',' PL')+'</a> (także ilustracja)':'fotografia w domenie publicznej')+'</li>').join('')+
  '</ul><h3>Mapa</h3><p>Archiwum Map WIG, seria Meßtischblatt 1∶25 000. Po lewej <a href="'+mapSource+'2367_Hammerstein_1935_300dpi_AMPG.jpg">2367 Hammerstein</a>, AMPG, z poprawkami z 1935 roku. Po prawej <a href="'+mapSource+'2368_(976)_Ruthenberg_1934_IfL.jpg">2368 Ruthenberg</a>, wydanie 1934 z uzupełnieniami z 1935 r., Leibniz-Institut für Länderkunde w Lipsku. Zestawiono i dopasowano wycinki dwóch skanów. Kolor papieru i czytelność obu arkuszy różnią się. Współczesne etykiety są orientacyjne.</p>'+
  '<h3>Dokumenty</h3><p>Fragmenty w dziale odkryć prowadzą do reprodukcji w kronikach. Są to wydanie przywilejów Paula Panskego z 1921 roku, <i>Thorner Ostdeutsche Zeitung</i> z 24 lipca 1887 roku oraz rozkład jazdy z 1899 roku. Oryginały są opisane przy skanach.</p>'));

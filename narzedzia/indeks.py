@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pobieranie i sprawdzanie lokalnego indeksu 11 kronik. Python 3.10+ oraz lxml."""
+"""Pobieranie i sprawdzanie lokalnego indeksu 12 kronik. Python 3.10+ oraz lxml."""
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.request import urlopen, Request
@@ -9,14 +9,16 @@ import argparse, json, re, datetime
 from lxml import html
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = 'https://adamzorib.github.io/'
-PLACES = 'biernatka bincze domislaw kijno krzemieniewo loza nadziejewo raciniewo sierpowo sokole wyczechy'.split()
-NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Raciniewo Sierpowo Sokole Wyczechy'.split()
+PLACES = 'biernatka bincze domislaw kijno krzemieniewo loza nadziejewo raciniewo sierpowo sokole wyczechy czarne'.split()
+NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Raciniewo Sierpowo Sokole Wyczechy Czarne'.split()
 # Pozycje rozpoznane na złożonych arkuszach, w pikselach podglądu 1260 x 859
-PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107)]
+PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127)]
 
 def read_page(job):
     slug, story, cache = job
-    if cache:
+    if slug == 'czarne':
+        raw = (ROOT / 'miasto' / ('opowiesc.html' if story else 'index.html')).read_bytes()
+    elif cache:
         raw = (cache / (slug + ('-o' if story else '') + '.html')).read_bytes()
     else:
         address = PAGES + slug + '/' + ('opowiesc.html' if story else '')
@@ -46,7 +48,7 @@ def build(cache):
                 raise ValueError(f'Nieznany cel {slug} {story} {ident}')
             return ident
         def add(kind,link,title,content):
-            a=anchor(link,kind=='o')
+            a=anchor(link,kind=='o' or (kind=='p' and slug=='czarne'))
             rows.append([i,kind,a,title,content])
         name=NAMES[i]
         old=first(page,'//*[@class="former"]').replace('Dawniej ','').strip()
@@ -82,7 +84,7 @@ def build(cache):
             detail=first(el,'.//span')
             link=el.get('href') or next(iter(el.xpath('.//a/@href')),"#osoby")
             if not detail:detail=clean(el)[len(n):].strip(' –')
-            add('p',link,n,detail)
+            add('p',link.split('#')[-1],n,detail)
         for el in page.xpath('//figure[@id][figcaption]'):
             t=first(el,'./figcaption/strong')
             add('d',el.get('id'),t,first(el,'./figcaption')[len(t):].strip())

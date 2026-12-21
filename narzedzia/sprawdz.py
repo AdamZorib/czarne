@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kontrola plików portalu. Opcjonalnie sprawdza kotwice w kopiach 22 stron."""
+"""Kontrola plików portalu. Opcjonalnie sprawdza kotwice w 22 kopiach i 2 lokalnych stronach."""
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from collections import Counter
@@ -48,7 +48,7 @@ def verify(cache=None):
         record = (i, tag, key, title if tag == 'p' else '')
         check(record not in seen, f'powtórzona zakładka {record}')
         seen.add(record)
-        anchor(i, tag == 'o', key)
+        anchor(i, tag=='o' or (tag=='p' and PLACES[i]=='czarne'), key)
     files = ['.nojekyll', 'assets/arkusze.webp', 'assets/udostepnij.jpg']
     css = (ROOT / 'portal.css').read_text(encoding='utf-8')
     files.extend(re.findall(r'url\((assets/[^)]+)\)', css))
@@ -58,9 +58,12 @@ def verify(cache=None):
         check(0 < village['x'] < 1260 and 0 < village['y'] < 859, 'mapa ' + slug)
         check(Counter(r[1] for r in rows if r[0] == i) == village['counts'], 'liczniki ' + slug)
         for end in ('', 'opowiesc.html', '#czytelnia'):
-            check(PAGES + slug + '/' + end in links, slug + '/' + end)
+            path = PAGES + slug + '/' + end
+            if slug == 'czarne':
+                path = 'miasto/' + ('' if end == 'opowiesc.html' else 'index.html') + end
+            check(path in links, path)
         check(page.xpath('//*[@data-fav=$k]', k=f'w-{i}'), 'zakładka ' + slug)
-        files.append('assets/' + slug + '.webp')
+        files.append('assets/' + slug + ('.png' if slug=='czarne' else '.webp'))
     for dest in page.xpath('//@href | //@src'):
         ref = urlsplit(dest)
         if dest.startswith(PAGES) and dest in links:
@@ -71,6 +74,22 @@ def verify(cache=None):
                 files.append(ref.path)
             elif ref.fragment:
                 check(unquote(ref.fragment) in ids, dest)
+    # Sprawdź również lokalne dokumenty, skany i odsyłacze między rozdziałami.
+    pages = {f.resolve(): html.fromstring(f.read_text(encoding='utf-8')) for f in ROOT.rglob('*.html')}
+    anchors = {}
+    for path, doc in pages.items():
+        labels = doc.xpath('//*[@id]/@id')
+        check(len(labels)==len(set(labels)), f'powtórzone id w {path.name}')
+        anchors[path] = set(labels)
+    for path, doc in pages.items():
+        for dest in doc.xpath('//@href | //@src'):
+            ref = urlsplit(dest)
+            if ref.scheme or ref.netloc:
+                continue
+            linked = (path.parent / unquote(ref.path)).resolve() if ref.path else path
+            check(linked.is_file(), f'{path.name} → {dest}')
+            if ref.fragment and linked in anchors:
+                check(unquote(ref.fragment) in anchors[linked], f'{path.name} → {dest}')
     for name in set(files):
         path = ROOT / name
         check(path.is_file() and path.stat().st_size, name)

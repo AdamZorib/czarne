@@ -231,3 +231,4 @@ mark{background:#f4dfae;color:inherit;border-radius:2px}
 @media(max-height:520px){dialog{max-height:97dvh}.dialogTop{padding-block:5px}.dialogTop h2{font-size:24px}#searchBox .filters,.summary{margin-top:5px}#searchBox{padding-bottom:4px}.insearch input, #searchBox select{height:36px;min-height:0}}
 
 .hit h3 .icon,.daybody a .icon,.caption .ext,.textlink .ext{width:.9em;height:.9em;vertical-align:-.04em;display:inline-block}
+@media(max-width:580px){.pin[data-id="czarne"] span{left:-6px;top:auto;bottom:22px}}

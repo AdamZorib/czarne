@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ziemia Czarne — portal historyczny gminy Czarne</title>
-<meta name="description" content="Historie 11 miejscowości gminy Czarne na Pomorzu. Przeszukaj kroniki, opowieści, nazwiska i źródła. Zobacz przedwojenną mapę i wspólną oś czasu.">
+<meta name="description" content="Historie 12 miejscowości gminy Czarne na Pomorzu. Przeszukaj kroniki, opowieści, nazwiska i źródła. Zobacz przedwojenną mapę i wspólną oś czasu.">
 <meta name="theme-color" content="#faf7ef">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pl_PL">
 <meta property="og:site_name" content="Ziemia Czarne">
-<meta property="og:title" content="Ziemia Czarne — jedenaście miejscowości, wspólna historia">
-<meta property="og:description" content="Zajrzyj do rodzinnych historii i dawnych dokumentów. Wybierz miejscowość na mapie lub wyszukaj nazwisko w jedenastu kronikach.">
+<meta property="og:title" content="Ziemia Czarne — dwanaście miejscowości, wspólna historia">
+<meta property="og:description" content="Zajrzyj do rodzinnych historii i dawnych dokumentów. Wybierz miejscowość na mapie lub wyszukaj nazwisko w dwunastu kronikach.">
 <meta property="og:image" content="https://adamzorib.github.io/czarne/assets/udostepnij.jpg">
 <meta property="og:image:alt" content="Ilustracja inspirowana dawnym krajobrazem Pomorza">
 <meta property="og:url" content="https://adamzorib.github.io/czarne/">
@@ -18,10 +18,10 @@
 <link rel="canonical" href="https://adamzorib.github.io/czarne/">
 <link rel="icon" type="image/svg+xml" href="assets/znak.svg">
 <link rel="preload" href="assets/panorama.webp" as="image">
-<link rel="stylesheet" href="portal.css">
+<link rel="stylesheet" href="portal.css?v=20261221-miasto">
 <link rel="stylesheet" href="panske/postacie.css">
-<script src="indeks.js?v=20261221b" defer></script>
-<script src="portal.js" defer></script>
+<script src="indeks.js?v=20261221-miasto" defer></script>
+<script src="portal.js?v=20261221-miasto" defer></script>
 <noscript><style>.js,button,.toolset,#czas,#dzis,#menu{display:none!important}.grid{display:grid!important}</style></noscript>
 </head>
 <body id="start">
@@ -65,12 +65,12 @@
 <div class="wrap"><div class="intro">
 <div class="eyebrow"><span class="orn"></span>Portal historyczny gminy Czarne</div>
 <h1 id="title">Ziemia Czarne</h1>
-<p>Poznaj dzieje 11 miejscowości na dawnych mapach, w&nbsp;dokumentach i&nbsp;opowieściach o&nbsp;ich mieszkańcach.</p>
+<p>Poznaj dzieje <a style="text-decoration:underline;text-underline-offset:3px" href="miasto/index.html">Czarnego</a> i 11 okolicznych miejscowości na dawnych mapach, w&nbsp;dokumentach i&nbsp;opowieściach o&nbsp;ich mieszkańcach.</p>
 <form role="search" class="search js" id="heroSearch">
 <svg class="icon"><use href="#i-find"/></svg>
 <input type="search" id="query" name="q" placeholder="Nazwisko, miejscowość lub temat…" aria-label="Szukaj we wszystkich kronikach" autocomplete="off" maxlength="160">
 <button class="solid">Szukaj</button></form>
-<div class="hints js"><span>Odkrywaj</span><button data-q="PGR">PGR</button><button data-q="Huta szkła">Huta szkła</button><button data-q="Kolej">Kolej</button><button data-q="1945">Rok 1945</button></div>
+<div class="hints js"><span>Odkrywaj</span><button data-q="Hammerstein">Hammerstein</button><button data-q="Huta szkła">Huta szkła</button><button data-q="Kolej">Kolej</button><button data-q="1945">Rok 1945</button></div>
 <noscript>Wybierz kronikę poniżej. Włącz JavaScript, aby przeszukiwać zbiory.</noscript>
 </div></div>
 <button class="imageInfo" type="button" aria-label="O ilustracji tytułowej" title="O ilustracji tytułowej" data-cover>i</button>
@@ -81,6 +81,12 @@
 <button aria-pressed="true" data-view="cards"><svg class="icon"><use href="#i-grid"/></svg>Kafelki</button>
 <button aria-pressed="false" data-view="map"><svg class="icon"><use href="#i-map"/></svg>Mapa</button></div></div>
 <div class="grid" id="villages">
+<article class="card">
+<a class="primary" href="miasto/index.html"><div class="art"><img src="assets/czarne.png" width="960" height="384" style="object-position:50% 44%" alt="" loading="eager"></div>
+<div class="cardlabel"><h3>Czarne</h3><span lang="de">Hammerstein</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
+<button class="heart" data-fav="w-11" aria-label="Zapisz miejscowość Czarne" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
+<div class="cardfoot"><a href="miasto/opowiesc.html" aria-label="Czarne – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="miasto/index.html#czytelnia" aria-label="Czarne – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
+</article>
 <article class="card">
 <a class="primary" href="https://adamzorib.github.io/biernatka/"><div class="art"><img src="assets/biernatka.webp" width="960" height="384" alt="" loading="eager"></div>
 <div class="cardlabel"><h3>Biernatka</h3><span lang="de">Bärenhütte</span><svg class="icon"><use href="#i-arrow"/></svg></div></a>
@@ -147,7 +153,6 @@
 <button class="heart" data-fav="w-10" aria-label="Zapisz miejscowość Wyczechy" aria-pressed="false"><svg class="icon"><use href="#i-save"/></svg></button>
 <div class="cardfoot"><a href="https://adamzorib.github.io/wyczechy/opowiesc.html" aria-label="Wyczechy – czytaj opowieść"><svg class="icon"><use href="#i-book"/></svg>Opowieść</a><a href="https://adamzorib.github.io/wyczechy/#czytelnia" aria-label="Wyczechy – przejdź do dokumentów"><svg class="icon"><use href="#i-doc"/></svg>Dokumenty</a></div>
 </article>
-<div class="card last js"><svg class="icon"><use href="#i-compass"/></svg><h3>Śladami dawnych nazw</h3><p>Odszukaj miejscowości na dwóch przedwojennych arkuszach.</p><a class="textlink" href="#mapa">Otwórz mapę <svg class="icon"><use href="#i-arrow"/></svg></a></div>
 </div>
 <div id="mapa" hidden>
 <div class="maptools">

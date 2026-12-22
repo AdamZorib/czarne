@@ -76,7 +76,8 @@ const crossPages=[
  ['porownania.html#listy-strat','Listy strat 1914–1919','Ranni, zaginieni i polegli urodzeni w Czarnem i dziesięciu wsiach.','pierwsza wojna swiatowa zolnierze polegli verlustlisten front jency'],
  ['porownania.html#mleczarnie','Mleczarnie','Sześć zakładów z lat 1894–1942: kto je prowadził i co wyrabiał.','mleczarnia mleko ser masło serowarnia molkerei'],
  ['porownania.html#telefony','Kto miał telefon w 1914 i 1942 roku','Abonenci z jedenastu wsi w dwóch książkach telefonicznych.','telefony centrala'],
- ['porownania.html#kolej','Kolej przez gminę','Od pierwszych pociągów w 1877 roku do przystanku w Domisławiu.','stacja dworzec linia chojnice szczecinek']
+ ['porownania.html#kolej','Kolej przez gminę','Od pierwszych pociągów w 1877 roku do przystanku w Domisławiu.','stacja dworzec linia chojnice szczecinek'],
+ ['porownania.html#ogien','Co zabrał ogień','Pożary we wsiach i w mieście od średniowiecza do 2007 roku.','pożar pozary spłonął spalony straż pożarna']
 ];
 for(const [link,title,s,extra] of crossPages)data.push({i:null,type:'s',title,s,seq:data.length,key:'s-'+link,link,ft:fold(title),fc:fold(s+' '+extra),aliases:''});
 const lookup=new Map(data.map(r=>[r.key,r]));

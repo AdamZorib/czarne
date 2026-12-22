@@ -260,6 +260,12 @@ _Źródła 3, 25, 23, 6, 66, 119._
 
 W tym miejscu przyda się plan zrobiony z dwóch kartek. Na jednej zapiszmy miasto, na drugiej zamek. Kładziemy je na stole tak blisko siebie, żeby stykały się brzegami. Łatwo przejść z jednej na drugą. Jeśli jednak chcemy się dowiedzieć, ile w połowie dziewiętnastego wieku w Czarnem było domów, trzeba bardzo uważać, z której kartki odczytujemy wiadomość.
 
+Zacznijmy od kartki z zamkiem. Pod koniec osiemnastego wieku majątek należał do hrabiego Unruha. Czwartego lipca tysiąc osiemset trzydziestego czwartego roku wystawiła go na sprzedaż dyrekcja Landschaftu w Bydgoszczy. Landschaft był towarzystwem kredytowym, które pożyczało pieniądze właścicielom majątków. O dobrach Hammerstein dyrekcja napisała, że zostały jej przysądzone. Wygląda na to, że przejęła je za długi, ale to nasz wniosek. Ogłoszenie nie podaje ani powodu, ani nazwiska dłużnika.
+
+Kupiec dostawał las nad Czernicą, dwadzieścia pięć tysięcy siedemset osiemnaście mórg pruskich, czyli około sześciu i pół tysiąca hektarów. Do tego czynsze ze wsi, tysiąc siedemset czterdzieści sześć talarów rocznie, i zabudowania, które dwór zatrzymał przy podziale folwarku. Licytację wyznaczono w Bydgoszczy na osiemnastego października, na czwartą po południu. Kto chciał licytować, musiał złożyć dwa tysiące talarów kaucji. Na miejscu wszystko pokazywał zarządca Markert. Kto kupił i czy stało się to tego dnia, nie wiemy.
+
+Siedem lat później, latem tysiąc osiemset czterdziestego pierwszego roku, pod ogłoszeniem majątku podpisał się Livonius. Dwór i wieś Demmin twierdziły, że wolno im paść bydło i owce w hamersztyńskim lesie. Livonius w to wątpił i szukał świadków. Najbardziej liczył na ludzi, którzy służyli w Demmin około tysiąc osiemsetnego roku. Obiecywał zwrócić im koszty podróży, jedzenia i straconego czasu. Jak spór się skończył, nie wiemy.
+
 Około tysiąc osiemset pięćdziesiątego roku w miejscu dawnej siedziby zakonnej i starościńskiej pojawiła się nowa budowla. Właściciel majątku postawił pałac. Z dawnej baszty można było oglądać okolicę. W ciągu następnych dziesięcioleci majątek dzielono i sprzedawano po kawałku. Gminne opracowanie zamyka proces włączania terenu zamkowego do miasta dopiero w tysiąc dziewięćset dwudziestym dziewiątym roku.
 
 Zajrzyjmy do książki, która ukazała się jeszcze przed tymi zmianami. W podręczniku statystycznym Jacobsona wydanym w tysiąc osiemset sześćdziesiątym ósmym roku pod numerem sto jedenastym stoi Hammerstein. Obok słowo Stadt. Miasto. W następnym wierszu powtarza się ta sama nazwa z dopiskiem Schloss. Zamek. Tym razem w kolumnie określającej rodzaj miejscowości widzimy Rittergut, majątek ziemski.
@@ -272,7 +278,7 @@ Po wojnie osady dostały polskie nazwy. Urzędowy wykaz z dwudziestego ósmego k
 
 Obok liczb widnieją nazwy instytucji. W sprawach szkolnych i kościelnych obie części mają do siebie bardzo blisko. Na papierze wystarczyło kilka centymetrów, żeby urzędnik rozdzielił ludzi, którzy mogli każdego dnia spotykać się na tej samej ulicy.
 
-_Źródła 3, 15, 4, 185, 120, 194._
+_Źródła 3, 15, 4, 185, 120, 194, 196, 197._
 
 ### 19. Pięćdziesięciu czterech sukienników (1780–1885)
 
@@ -1531,3 +1537,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 194. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14/mode/1up) — 28 IV 1947, s. 253–254, wykaz nazw przysiółków w powiecie człuchowskim, bez podziału na gminy. Na s. 254 zamieniono nagłówki dwóch kolumn, a wiersze są przesunięte względem numerów, dlatego liczono je od góry. Odczyt ze skanu.
 
 195. [H. Freytag, Ein Stolper Ordiniertenverzeichnis von 1574–1591](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n376/mode/1up) — Archiv für Reformationsgeschichte, t. 10, 1913, s. 362, nr 15 i objaśnienie. Caspar Funcke, ordynowany w 1576 r. dla Hammersteinu. W druku bez dnia i miesiąca. Odczyt ze skanu.
+
+196. [Amtsblatt der Regierung zu Marienwerder, 1834, s. 216–217](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) — Ogłoszenie dyrekcji Landschaftu w Bydgoszczy z 4 VII 1834 o sprzedaży przysądzonego jej państwa Hammerstein. Poprzedniego właściciela nie podano. Odczyt ze skanu.
+
+197. [Amtsblatt der Regierung zu Marienwerder, 1841, s. 266](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) — Ogłoszenie nr 23, podpisane „Das Dominium Hammerstein. Livonius”, o prawie wypasu dla Demmin. Samo nie ma daty, sąsiednie jest z 29 VII 1841. Odczyt ze skanu.

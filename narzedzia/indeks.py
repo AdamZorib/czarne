@@ -14,7 +14,7 @@ NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Racini
 # Pozycje rozpoznane na złożonych arkuszach, w pikselach podglądu 1260 x 859
 PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127)]
 # Epoki bez roku w kalendariach. Liczba służy tylko do ustawienia kolejności na osi czasu.
-ERAS = {'Wczesna epoka żelaza': -600}
+ERAS = {'Wczesna epoka żelaza': -600, 'XV wiek': 1401}
 
 def read_page(job):
     slug, story, cache = job

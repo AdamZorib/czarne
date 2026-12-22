@@ -7,8 +7,8 @@ const esc=v=>String(v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;
 const icon=id=>'<svg class="icon" aria-hidden="true"><use href="#i-'+id+'"/></svg>';
 const nameOf=i=>places[i].name;
 const url=(i,id='',story=false)=> (places[i].id==='czarne'?'miasto/'+(story?'opowiesc.html':'index.html'):base+places[i].id+'/'+(story?'opowiesc.html':''))+(id?'#'+encodeURIComponent(id):'');
-const types={'':'Wszystkie zbiory',w:'Miejscowości',p:'Indeks osób',k:'Kroniki',o:'Opowieści',d:'Dokumenty i zdjęcia',z:'Bibliografia',t:'Kalendarium',b:'Postacie'};
-const oneType={w:'Miejscowość',p:'Indeks osób',k:'Kronika',o:'Opowieść',d:'Czytelnia',z:'Bibliografia',t:'Kalendarium',b:'Postacie'};
+const types={'':'Wszystkie zbiory',w:'Miejscowości',p:'Indeks osób',k:'Kroniki',o:'Opowieści',d:'Dokumenty i zdjęcia',z:'Bibliografia',t:'Kalendarium',b:'Postacie',s:'Zestawienia'};
+const oneType={w:'Miejscowość',p:'Indeks osób',k:'Kronika',o:'Opowieść',d:'Czytelnia',z:'Bibliografia',t:'Kalendarium',b:'Postacie',s:'Zestawienie'};
 const menu=$('#menu'),burger=$('#burger'),modal=$('#modal');
 function nav(open=false){
  menu.classList.toggle('open',open);
@@ -48,6 +48,22 @@ const data=rows.concat(dates.map(([,i,t,desc,a])=>[i,'t',a,t,desc])).map(([i,typ
 const bioTitle='Paul Panske (1863–1936)';
 const bioDescription='Ksiądz, historyk i archiwista z Granowa. Wydawca przywilejów komturstwa człuchowskiego. O nazwisku sołtysa Nadziejewa, zagubionym dokumencie Bińcza i księdze, której dziś nie ma.';
 data.push({i:null,type:'b',title:bioTitle,s:bioDescription,seq:data.length,key:'b-paul-panske',link:'paul-panske.html',ft:fold(bioTitle+' Paweł Piotr Panske Paul Pansky'),fc:fold(bioDescription+' Pelplin Kosznajderia Handfesten der Komturei Schlochau 1921 Documenta Capitaneatus Slochoviensis 1935'),aliases:''});
+// Strony przekrojowe: adres, tytuł, opis i dodatkowe słowa, których ktoś mógłby szukać.
+const crossPages=[
+ ['nazwiska.html','Skorowidz nazwisk','Wspólna lista nazwisk z dwunastu kronik z odnośnikami do miejsc, w których się pojawiają.','rodzina rody'],
+ ['przodkowie.html','Gdzie szukać przodków','Dawne nazwy, urzędy stanu cywilnego, parafie i zachowane księgi dla dwunastu miejscowości.','genealogia rodzina metryki metryka ksiegi parafialne koscielne archiwum akta usc standesamt kirchenbuch ahnenforschung'],
+ ['przodkowie.html#listy','Listy dawnych mieszkańców','Powojenne spisy mieszkańców i plany wsi ze zbioru Ost-Dok 3.','ostdok bundesarchiv wysiedleni gemeindeseelenlisten'],
+ ['bitwa.html','Osiem dni pod Czarnem','Kwiecień 1627 roku dzień po dniu: oblężenie, kapitulacja, trzynaście chorągwi i cztery relacje z epoki.','bitwa pod czarnem hammerstein koniecpolski szwedzi najemnicy streiff teuffel wojna'],
+ ['luty-1945.html','Cztery dni lutego','Przejście frontu przez Czarne i okoliczne wsie od 24 do 27 lutego 1945 roku.','wojna armia czerwona wyzwolenie zajecie charlemagne'],
+ ['porownania.html#nadania','Sołtys albo rycerska służba','Porównanie krzyżackich nadań dla wsi.','przywilej lokacja wloki zakon krzyzacki'],
+ ['porownania.html#szkoly','Szkoły w 1887 roku','Ilu uczniów miał jeden nauczyciel w siedmiu wsiach.','szkola nauczyciele'],
+ ['porownania.html#majatki','Ile kosztował majątek?','Ceny i nabywcy majątków z lat 1884–1912.','sprzedaz licytacja dobra'],
+ ['porownania.html#palace','Co stało się z pałacami','Losy dziesięciu siedzib właścicieli majątków.','palac dwor pozar rozbiorka'],
+ ['porownania.html#ludnosc','Mieszkańcy w 1885, 1939 i 2025 roku','Najmniejsza wieś stała się największą.','ludnosc spis liczba'],
+ ['porownania.html#telefony','Kto miał telefon w 1942 roku','Abonenci z jedenastu wsi w książce telefonicznej Rzeszy.','telefony centrala'],
+ ['porownania.html#kolej','Kolej przez gminę','Od pierwszych pociągów w 1877 roku do przystanku w Domisławiu.','stacja dworzec linia chojnice szczecinek']
+];
+for(const [link,title,s,extra] of crossPages)data.push({i:null,type:'s',title,s,seq:data.length,key:'s-'+link,link,ft:fold(title),fc:fold(s+' '+extra),aliases:''});
 const lookup=new Map(data.map(r=>[r.key,r]));
 saved=new Set([...saved].filter(k=>lookup.has(k)));
 function notify(msg){
@@ -134,7 +150,7 @@ function mark(s){
 }
 function result(r){
  const h=r.type==='t'?r.title+' · '+places[r.i].name:r.title;
- const label=r.type==='b'?'Postacie · Ziemia Czarne':r.type==='w'?oneType.w:places[r.i].name+' · '+oneType[r.type];
+ const label=r.i===null?oneType[r.type]+' · Ziemia Czarne':r.type==='w'?oneType.w:places[r.i].name+' · '+oneType[r.type];
  return '<article class="hit"><a href="'+esc(r.link)+'"><span class="eyebrow">'+esc(label)+'</span><h3>'+mark(h)+' '+icon('ext')+'</h3><p>'+mark(fragment(r.s,215))+'</p></a><button type="button" class="heart" data-fav="'+esc(r.key)+'">'+icon('save')+'</button></article>'
 }
 function countText(){
@@ -175,10 +191,11 @@ function refresh(){
   if(q){
    if(locate(r.ft,terms.join(' '))>=0)points+=13;
    if(r.type==='b'&&terms.some(t=>t.length>=4&&r.ft.includes(t)))points+=54;
+   if(r.type==='s')points+=terms.some(t=>t.length>=4&&r.ft.includes(t))?30:12;
    if(r.type==='p'&&terms.some(t=>locate(r.ft,t)>=0))points+=12;
    if(r.type==='w'&&terms.every(t=>r.aliases.includes(t)))points+=42;
    if(locate(r.fc,terms.join(' '))>=0)points+=3;
-   points+=({b:2,w:3,p:4,k:3,o:1,d:2,t:2,z:0})[r.type];
+   points+=({b:2,s:2,w:3,p:4,k:3,o:1,d:2,t:2,z:0})[r.type];
   }else if(!kind && r.type==='w')points=2;else if(!kind&&r.type==='b')points=1;
   scored.push({r,points});
  }

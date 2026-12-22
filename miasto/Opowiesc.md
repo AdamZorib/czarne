@@ -208,9 +208,11 @@ Lanckoroński najpewniej nigdy tych dóbr nie objął. Wiosną następnego roku 
 
 Ósmego maja król odpisał z Brodnicy. Kazał wdowie się wytłumaczyć i zabronił jej czegokolwiek zmieniać, dopóki komisarze obu stron nie wytyczą granicy. Imienia adresata nagłówek nie podaje. Najpewniej był to Kazimierz, bo o jego bracie, Janie Fryderyku, król pisze w trzeciej osobie. Jak skończył się spór, nie wiemy.
 
-Następnym starostą był Michał Konarski. Starostwa zrzekła się na jego rzecz matka, najpewniej owa wdowa. Batory dał mu je za walkę przy oblężeniu Pskowa. Dnia nie znamy. Trzeciego marca tysiąc pięćset osiemdziesiątego piątego roku Michał już je miał, bo król rozszerzył wtedy to prawo na jego żonę, Dorotę z Rembowa. Osiem lat później następny król, Zygmunt Trzeci, potwierdził je obojgu. Gdyby mąż umarł pierwszy, Hammerstein miało zostać przy wdowie. Tak się stało, ale zanim do tego doszło, w mieście pokłócono się o kościół.
+Spór o ziemię był też w samym starostwie. Czwartego lipca tysiąc pięćset osiemdziesiątego trzeciego roku Batory nadał w Krakowie wieś „Ibersfelth” Pawłowi Górnickiemu, pisarzowi swojej kancelarii. Wstawił się za nim kanclerz Jan Zamoyski. Górnicki dostał wieś na całe życie, ale najpierw musiał ją odzyskać. Dokument mówi, że trzymają ją bezprawnie dwaj szlachcice z Pomorza, Marcin i Jan „Czartha”. Miał to zrobić drogą prawną, nie siłą. Wieś leżała w starostwie hamersztyńskim. Było to najpewniej Ebersfelde. Czy Górnicki ją przejął, nie wiemy.
 
-_Źródła 208, 224, 236, 254, 255, 237, 238._
+Następnym starostą po Feliksie był Michał Konarski. Starostwa zrzekła się na jego rzecz matka, najpewniej owa wdowa. Batory dał mu je za walkę przy oblężeniu Pskowa. Dnia nie znamy. Trzeciego marca tysiąc pięćset osiemdziesiątego piątego roku Michał już je miał, bo król rozszerzył wtedy to prawo na jego żonę, Dorotę z Rembowa. Osiem lat później następny król, Zygmunt Trzeci, potwierdził je obojgu. Gdyby mąż umarł pierwszy, Hammerstein miało zostać przy wdowie. Tak się stało, ale zanim do tego doszło, w mieście pokłócono się o kościół.
+
+_Źródła 208, 224, 236, 254, 255, 237, 238, 299._
 
 ## II. Ratusz, wojna i pożary
 
@@ -310,11 +312,13 @@ O pożarze z początku osiemnastego wieku mamy dwie wiadomości. Gminne opracowa
 
 Inne książki mają inne daty. Goldbeck, autor wielkiego opisu Prus, wydanego w tysiąc siedemset osiemdziesiątym dziewiątym roku, napisał, że miasto spłonęło całkowicie trzy razy. W tysiąc sześćset siedemdziesiątym trzecim, tysiąc siedemset dwudziestym i tysiąc siedemset pięćdziesiątym piątym. Pierwszej z tych dat nie znaleźliśmy nigdzie indziej. Druga różni się o rok od zapisu Goedtkego. Leksykon z tysiąc osiemset czterdziestego piątego roku zna tylko jeden pożar i kładzie go na rok tysiąc siedemset szesnasty. Kto miał rację, nie wiemy.
 
+Dwudziestego drugiego grudnia tysiąc siedemset dwudziestego drugiego roku król odroczył miastu na dwa lata spłatę długów. Powodu rejestr królewskiej kancelarii nie podaje. Jeśli pożar był trzy lata wcześniej, jak zapisał Goedtke, to on mógł być przyczyną.
+
 Z połowy osiemnastego wieku mamy w Czarnem pamiątkę, której wciąż można się przyjrzeć z bliska. To katolicki kościół Wniebowzięcia Najświętszej Maryi Panny. W różnych miejscach przeczytamy o roku pięćdziesiątym szóstym albo siódmym. Diecezjalny opis obejmuje budową oba te lata. Drewniane belki wyznaczają pola ścian. Więźbę osłania gont, a zwieńczenie wieży ma kształt baniastego hełmu z latarnią.
 
 W środku warto poszukać rzeczy, którą da się przenieść z jednego kościoła do drugiego, choć potrzeba do tego kilku silnych rąk. Kamienną chrzcielnicę opisuje się jako gotycką. Jej datowanie na czternasty wiek jest przypuszczeniem. Już sama możliwość, że jest starsza od ścian o kilka stuleci, pozwala inaczej pomyśleć o słowie „ocalało”.
 
-_Źródła 23, 3, 13, 14, 63, 64, 120, 190, 217, 218, 226._
+_Źródła 23, 3, 13, 14, 63, 64, 120, 190, 217, 218, 226, 303._
 
 ### 21. Kazanie o pożarze (1667–1764)
 
@@ -326,6 +330,8 @@ W następnym roku o sąsiedzie miasta usłyszał sam król. Petrus Jöden miał 
 
 W tysiąc sześćset osiemdziesiątym drugim roku przyszedł do Czarnego Johann Treder. Inny zapis podaje rok osiemdziesiąty ósmy. Poprzednia parafia nie mogła wyżywić dwóch rodzin, więc zostawił ją pasierbowi. Szwagier wspominał go jako pobożnego człowieka, który pieniądze ze spowiedzi chętnie rozdawał biednym. Żona patrzyła na to inaczej. Stawiała wnuków przy drzwiach kościoła i kazała im liczyć spowiadających się, żeby mąż jej nie oszukał. Czy działo się to w Czarnem, czy jeszcze w poprzedniej parafii, szwagier nie zapisał.
 
+O proboszczu katolickim z tych lat mamy tylko krótki wpis. Dwudziestego czwartego stycznia tysiąc siedemset trzeciego roku król wysłał z Torunia pismo do administratorów, czyli zarządców, starostw w Czarnem, Człuchowie i Kamieniu. Sprawa dotyczyła proboszczów z pięciu parafii. Wymieniono Chojnice, Debrzno, Czarne i dwie wsie, najpewniej Gwieździn i Uniechów. Imienia proboszcza z Czarnego nie zapisano. O co chodziło, rejestr nie podaje.
+
 Ulricha Trolesa już znamy, to on wyniósł z ognia Biblię. Był tu pastorem dwadzieścia lat, do śmierci w tysiąc siedemset dwudziestym ósmym roku. Zaczynał więc mniej więcej wtedy, gdy przyszła zaraza. Szkołę prowadził tu wcześniej, przed tysiąc sześćset dziewięćdziesiątym rokiem, jego starszy brat Michael. Rektorem był tu potem także Johann Christian Weise. W tysiąc siedemset dwudziestym szóstym roku odszedł na parafię w Tarnówce, a kilka lat później musiał ją opuścić, bo wypędzono stamtąd ewangelickiego pastora.
 
 Po Trolesie przyszedł Johann Michael Bugges. Służył trzydzieści sześć lat, do dwudziestego siódmego sierpnia tysiąc siedemset sześćdziesiątego czwartego roku. W maju tysiąc siedemset pięćdziesiątego piątego roku widział, jak płonie miasto, kościół i plebania.
@@ -334,13 +340,17 @@ Katolików prowadził w połowie stulecia prepozyt, czyli proboszcz, Marcin Kazi
 
 Razem z plebanią Buggesa spłonęły księgi kościelne. Beyer trafił w szkolnym spisie na chłopca z Czarnego, Martina Hoffmanna, przyjętego do gimnazjum drugiego września tysiąc siedemset piętnastego roku. Chciał dowiedzieć się o nim czegoś więcej. Mógł tylko napisać, że w Hammerstein niczego ustalić się nie da.
 
-_Źródła 217, 218, 219, 63, 226, 228._
+_Źródła 217, 218, 219, 63, 226, 228, 301._
 
 ### 22. Kto mógł wziąć drzewo z lasu (1764–1819)
 
 Przy odbudowie po pożarze najpierw trzeba było ustalić, skąd wziąć drewno. Miasto, któremu w średniowieczu nadano tyle lasu, powinno mieć je pod ręką. Tym większe wrażenie robi wiadomość o zakazie pobierania go przez mieszczan właśnie w latach, kiedy podnosili swoje domy z kolejnych pożarów.
 
-Gminna historia wiąże ten spór z komisarzem, który zarządzał starostwem. Pisze, że w tysiąc siedemset sześćdziesiątym czwartym roku objął je Raczyński. Potwierdza to rejestr królewskiej kancelarii. Czternastego grudnia tego roku król nadał starostwo Raczyńskiemu po śmierci Weyhera. Był to najpewniej Franciszek Weyher, generał wojsk koronnych. Jako starostę zapisano go w tysiąc siedemset pięćdziesiątym siódmym i sześćdziesiątym drugim roku. W październiku pięćdziesiątego ósmego roku dostał przywilej na tartak nad rzeką „Zarne”, koło wsi „Brentzig”. To najpewniej Czernica i dzisiejszy Bręńsk.
+Gminna historia wiąże ten spór z komisarzem, który zarządzał starostwem. Pisze, że w tysiąc siedemset sześćdziesiątym czwartym roku objął je Raczyński. Potwierdza to rejestr królewskiej kancelarii. Czternastego grudnia tego roku król nadał starostwo Raczyńskiemu po śmierci Weyhera. Był to najpewniej Franciszek Weyher, generał wojsk koronnych. Dwudziestego ósmego sierpnia tysiąc siedemset pięćdziesiątego czwartego roku dostał prawo do starostwa wspólnie z żoną, Augustą Karoliną. Z jakiego rodu pochodziła, rejestr nie podaje. Jako starostę zapisano go też w tysiąc siedemset pięćdziesiątym siódmym i sześćdziesiątym drugim roku.
+
+Weyherowie byli tu starostami już wcześniej. W listopadzie tysiąc siedemset czternastego roku starostą był Franciszek Teodor Weyher. Jego żona, Albertyna Jackowska, dostała wtedy wspólne z nim prawo do starostwa. W kwietniu tysiąc siedemset dwudziestego szóstego roku Franciszek Weyher, najpewniej ten sam, dostał zgodę na odstąpienie starostwa. Komu, nie zapisano. Czternastego lutego tysiąc siedemset trzydziestego dziewiątego roku starostą był Ernst Weyher. Wyznaczono wtedy komisję w sprawie granicy ze starostwem w Białym Borze, które trzymali Jerzy i Małgorzata Weyherowie. Czy Franciszek z dwudziestego szóstego roku i późniejszy generał to ten sam człowiek, nie wiemy.
+
+W październiku pięćdziesiątego ósmego roku generał dostał przywilej na tartak nad rzeką „Zarne”, koło wsi „Brentzig”. To najpewniej Czernica i dzisiejszy Bręńsk. Tego samego dnia potwierdzono przywilej na młyn nad rzeką „Czerną” w starostwie. Trzymali go małżonkowie Szymon Henryk i Anna Maria. Ich nazwiska czytamy jako Littau i Frytzyn, ale niepewnie. Który to młyn, nie wiemy.
 
 W lutym tysiąc siedemset sześćdziesiątego szóstego roku Kazimierz Raczyński dostał pozwolenie, żeby przez sześć lat wyrabiać towary leśne w lasach starostwa. Jakie to były towary, pisarz nie zapisał. Czy miało to związek ze sporem o drewno, nie wiemy.
 
@@ -358,7 +368,7 @@ Przez miasto przetoczyły się jeszcze wojny napoleońskie. Miejscowy folder wym
 
 Rok wcześniej własny kościół zbudował Wehnershof, wieś w dobrach Hammerstein. Jej mieszkańcy należeli dotąd do parafii w Schönau. Tamtejszy pastor protestował, ale kilku gospodarzy i tak się porozumiało. Postawili mały drewniany kościół. Pod koniec stulecia miał dach z papy, wieżyczkę z dwoma dzwonami i ambonę połączoną z ołtarzem.
 
-_Źródła 3, 25, 23, 6, 66, 119, 215, 214, 216, 226, 276, 277, 278, 279._
+_Źródła 3, 25, 23, 6, 66, 119, 215, 214, 216, 226, 276, 277, 278, 279, 282, 295, 296, 300._
 
 ## III. W granicach Prus
 
@@ -406,7 +416,11 @@ Z czego żyli ludzie z pierwszej kartki, tej podpisanej słowem miasto? Zacznijm
 
 Opisał to Johann Friedrich Goldbeck w wielkiej topografii Prus. Cech miał własny folusz na strumieniu, który nazywano Leniwą Strugą. Na rzece, w samym mieście, pracował młyn zbożowy, a przy nim tartak i młyn do mielenia kory. Sukno sprzedawano przeważnie do Chojnic. Ziemia pod miastem była piaszczysta i licha, więc okoliczni ludzie wypalali smołę i trzymali pszczoły w barciach. Goldbeck zanotował też, że jak sięga pamięć, nie było tu nigdy pomoru bydła. Przypisywano to zdrowej wodzie z rzeki.
 
-Pod miastem działała też farbiarnia. Siedemnastego lutego tysiąc siedemset sześćdziesiątego szóstego roku, sześć lat przed rozbiorem, król potwierdził przywilej na nią dla Jerzego i Franciszka Hofmanów. Przywilej wydał starosta, a potwierdzano go już wcześniej. Pisarz zanotował to w kilku słowach. Kiedy farbiarnia powstała i gdzie dokładnie stała, nie wiemy.
+Statut cechu zatwierdził jeszcze polski król. Szesnastego stycznia tysiąc siedemset czterdziestego dziewiątego roku potwierdził artykuły sukienników z Hammerstein, czyli zasady, których mieli się trzymać. Pół roku wcześniej, dwunastego sierpnia, ponownie potwierdził artykuły młynarzy. Ci mieli jeden wspólny cech z młynarzami człuchowskimi i tucholskimi. O szewcach jest wpis starszy. Siódmego listopada tysiąc siedemset dziewiętnastego roku król wydał we Wschowie pismo na ich prośbę. Odebrał je Weyher, zapisany bez imienia. Treści rejestr nie podaje.
+
+Pod miastem działała też farbiarnia. Przywilej na nią znamy od tysiąc siedemset trzydziestego drugiego roku. Siedemnastego października król potwierdził go Wilhelmowi Hoffmanowi i jego następcom. Siedemnastego lutego tysiąc siedemset sześćdziesiątego szóstego roku, sześć lat przed rozbiorem, król potwierdził przywilej na nią dla Jerzego i Franciszka Hofmanów, najpewniej z tej samej rodziny. Przywilej wydał starosta, a potwierdzano go już wcześniej. Pisarz zanotował to w kilku słowach. Kiedy farbiarnia powstała i gdzie dokładnie stała, nie wiemy. Dwa dni przed Hofmanami potwierdzenie swoich przywilejów dostało miasto. Których dokładnie, rejestr nie podaje.
+
+Rejestry wspominają też o dworze pod miastem. Słowo, którego użył pisarz, może oznaczać również dworek albo posesję. Siedemnastego kwietnia tysiąc siedemset trzydziestego roku król potwierdził we Wschowie, że dwór odstąpiono, na rzecz Marcina Hoffmanna. Kto go odstąpił, nie wiemy. Nie wiemy też, czy Marcin był krewnym farbiarzy. Dwudziestego dziewiątego listopada tysiąc siedemset czterdziestego szóstego roku potwierdzono, że dwór pod miastem odstąpiono Michałowi Dunkersowi. Czy był to ten sam dwór, rejestr nie mówi.
 
 W książce Goldbecka znajdziemy też dalszy ciąg historii Aleksandra Unruha, ostatniego starosty. Po rozbiorze w zamku urządzono urząd królewskich dóbr. Dawny starosta umiał jednak udowodnić, że część majątku kupił za własne pieniądze. W tysiąc siedemset osiemdziesiątym siódmym roku król mu ją oddał, razem z zamkiem.
 
@@ -420,7 +434,7 @@ Tymczasem sukno zaczęło przegrywać. Jeszcze w tysiąc osiemset drugim roku pr
 
 Między sklepem z galanterią a handlarzem szkła wpisano w niej jeszcze garbarza. Nazywał się Jacob Beer. O nim samym prawie nic nie wiemy, za to o jednym z jego synów będzie w tej opowieści osobny rozdział. Tymczasem miasteczko, w którym zamilkły krosna, czekało na kolej. Zanim przyjechał pierwszy pociąg, niektórzy zdążyli zmienić wyznanie, a inni wyjechać za ocean.
 
-_Źródła 120, 121, 122, 78, 7, 185, 186, 189, 277._
+_Źródła 120, 121, 122, 78, 7, 185, 186, 189, 277, 296, 297, 298, 302._
 
 ### 26. Górnicy na starej pieczęci (1858)
 
@@ -548,23 +562,37 @@ Wróćmy do lat osiemdziesiątych, do sali licytacyjnej. Ósmego lutego tysiąc 
 
 Człowiek, który tracił majątek, nazywał się Carstenn i budował pod Berlinem eleganckie dzielnice willowe. Dobra w Hammerstein przejął dziesięć lat wcześniej i od razu zaczął wyprzedawać folwarki. Gazeta z Poznania podała, że nowym właścicielem został radca handlowy Jaffé. Nazajutrz musiała to sprostować. Kupił nie radca, lecz kupiec, też z Poznania i też Jaffé.
 
-Z wcześniejszym przejęciem dóbr też jest kłopot. Dwudziestego czwartego czerwca tysiąc osiemset siedemdziesiątego czwartego roku gdańska gazeta podała, że Hammerstein, około trzydziestu tysięcy mórg, kupił pan von Buchwald. Cena przekraczała dwa miliony marek. Nabywca chciał zadbać o lasy, ostatnio bardzo zniszczone. Niecały miesiąc później folwarki sprzedawano już w imieniu Carstenna. Czy były to dwie transakcje, czy jedna, nie wiemy.
+Z wcześniejszym przejęciem dóbr też jest kłopot. Dwudziestego czwartego czerwca tysiąc osiemset siedemdziesiątego czwartego roku gdańska gazeta podała, że Hammerstein, około trzydziestu tysięcy mórg, kupił pan von Buchwald. Cena przekraczała dwa miliony marek. Nabywca chciał zadbać o lasy, ostatnio bardzo zniszczone. Niecały miesiąc później folwarki sprzedawano już w imieniu Carstenna.
 
-W tej samej notatce, zaraz pod ceną, była druga wiadomość. Wiosną miały ruszyć roboty na placu strzelań. W połowie marca czytelnik gazety szczecińskiej znalazł szczegóły. Wojsko dostało pieniądze na dwa poligony. Ten pod Hammerstein przeznaczono dla artylerii polowej. Miały powstać magazyny prochu i amunicji, szopy, kuźnie i obóz z baraków dla całej brygady, dziewiętnastu baterii. Koszt robót obliczono najpewniej na milion siedemset dwadzieścia dwa tysiące marek. Więcej, niż dano za zamek z całym majątkiem.
+Korespondent z powiatu człuchowskiego pisał dwudziestego drugiego lipca, że mieszkańcy są poruszeni. Ledwie przeczytali, że Livonius sprzedał dobra Buchwaldowi, a już miały kolejnego właściciela, „pewnego pana von Carsten”. Byłyby to więc dwie sprzedaże w kilka tygodni. Wiemy o nich z tej jednej korespondencji, umów nie znamy. Imienia Livoniusa gazeta nie podała. Autorowi wyglądało to na spekulację. Bał się o lasy, bo okolica nie miała innego bogactwa poza rybami i drewnem. Drobny gospodarz miał z nich przynajmniej tani opał. Jeśli las zostanie wycięty dla zysku, pisał, okolica zubożeje.
 
-Dwa lata później wszystko było gotowe. Urzędowy dziennik rejencji, czyli pruskiego okręgu, zapowiedział ćwiczenia dwóch pomorskich pułków na lipiec i sierpień tysiąc osiemset osiemdziesiątego szóstego roku. Ostrzeżenie dotyczyło także flisaków. Rzeka przecinała poligon, więc w dniach strzelań nie wolno było spławiać nią drewna. Kilka wieków wcześniej wielki mistrz zabraniał przegradzać tę wodę. Teraz na czas ćwiczeń zamykała ją artyleria.
+Wróćmy do licytacji. W notatce z lutego tysiąc osiemset osiemdziesiątego czwartego roku, zaraz pod ceną, była druga wiadomość. Wiosną miały ruszyć roboty na placu strzelań. W połowie marca czytelnik gazety szczecińskiej znalazł szczegóły. Wojsko dostało pieniądze na dwa poligony. Ten pod Hammerstein przeznaczono dla artylerii polowej. Miały powstać magazyny prochu i amunicji, szopy, kuźnie i obóz z baraków dla całej brygady, dziewiętnastu baterii. Koszt budowy obliczono na milion siedemset dwadzieścia dwa tysiące marek. Więcej, niż dano za zamek z całym majątkiem.
 
-Czy wojsko kupiło ziemię od Carstenna albo od Jaffégo? Czas się zgadza, dokumentu nie mamy. Wiemy za to, czym się skończyło. Dobra kupiło państwo.
+Dwa lata później wojsko zapowiedziało pierwsze znane nam ćwiczenia. Urzędowy dziennik rejencji, czyli pruskiego okręgu, podał, że dwa pomorskie pułki będą tu strzelać w lipcu i sierpniu tysiąc osiemset osiemdziesiątego szóstego roku. Ostrzeżenie dotyczyło także flisaków. Rzeka przecinała poligon, więc w dniach strzelań nie wolno było spławiać nią drewna. Kilka wieków wcześniej wielki mistrz zabraniał przegradzać tę wodę. Teraz na czas ćwiczeń zamykała ją artyleria.
 
-Pisze o tym König, autor książki o lasach państwowych Prus Zachodnich, wydanej w Gdańsku w tysiąc dziewięćset szóstym roku. Państwo skupowało nieużytki i lasy, które były już zniszczone albo którym to groziło. W Hammerstein nabyło sześć tysięcy trzysta osiemdziesiąt pięć hektarów i utworzyło nadleśnictwo. König nie podaje kiedy, ale pomagają spisy urzędników. W spisie zamkniętym w listopadzie tysiąc osiemset osiemdziesiątego ósmego roku nadleśnictwa Hammerstein jeszcze nie ma. W następnym, zamkniętym trzydziestego listopada osiemdziesiątego dziewiątego, już jest. Kieruje nim Weber. Państwo kupiło więc dobra najpewniej przed końcem tego roku. Od kogo i za ile, nie wiemy.
+Uroczyste otwarcie odbyło się dopiero jesienią, w sobotę trzynastego listopada tysiąc osiemset osiemdziesiątego szóstego roku. Przyjechali wyżsi urzędnicy. Robotnicy przeszli w pochodzie, były przemowy, obiad i bal. W kwietniu następnego roku budynkom na poligonie brakowało do końca już bardzo niewiele. Może dlatego miejski folder podaje rok osiemdziesiąty siódmy.
+
+Skąd wojsko miało ziemię? W marcu osiemdziesiątego czwartego roku gazeta z Poznania pisała, że w budżecie wojska są pieniądze na nabycie placu. Od kogo go kupiono, nie wiemy. Mógł to być Jaffé, miasto albo okoliczni gospodarze. Wiemy za to, co stało się z resztą. Las i większość dóbr kupiło państwo.
+
+Pisze o tym König, autor książki o lasach państwowych Prus Zachodnich, wydanej w Gdańsku w tysiąc dziewięćset szóstym roku. Państwo skupowało nieużytki i lasy, które były już zniszczone albo którym to groziło. W Hammerstein nabyło sześć tysięcy trzysta osiemdziesiąt pięć hektarów i utworzyło nadleśnictwo. König nie podaje, kiedy to było. Podają gazety.
+
+W lipcu tysiąc osiemset osiemdziesiątego ósmego roku do Hammerstein przyjechała komisja: radca leśny, kilku asesorów i mierniczowie. Rozmawiali z braćmi Jaffé z Poznania o kupnie wielkiego lasu. Jeszcze w tym samym miesiącu umowa była zawarta. Ceny gazeta nie zdołała ustalić. Las państwo miało przejąć pierwszego października.
+
+Pod koniec listopada gazeta napisała, że zakup potwierdzono urzędowo. Podała też, czego państwo nie kupiło. Firma S. D. Jaffé zostawiła sobie zamek, młyn zamkowy, tartak parowy i folwark Idashof. Nowym nadleśnictwem zarządzał asesor leśny Weber, na początku tymczasowo. Pieniędzy pilnował kasjer Schultz w Stegers, czyli w Rzeczenicy. W spisie urzędników zamkniętym w tym samym listopadzie nadleśnictwa Hammerstein jeszcze nie ma. W następnym, zamkniętym trzydziestego listopada osiemdziesiątego dziewiątego roku, już jest. Kieruje nim Weber.
+
+Dla zamku szukano nowej roli. W sierpniu tysiąc osiemset osiemdziesiątego ósmego roku mówiono o sierocińcu. Pieniądze na niego zapisał miastu przed laty pan von Manteuffel z Elsenau, dzisiejszego Olszanowa. To najpewniej ta sama fundacja, o której będzie mowa przy procesie burmistrza Kaatza. W czerwcu następnego roku gazeta pisała o szkole dla przyszłych nauczycieli. Czy coś z tego wyszło, te gazety nie mówią.
 
 W księdze adresowej majątków z tysiąc dziewięćset trzeciego roku przy majątku Hammerstein, w rubryce właściciela, stoi jedno słowo. Fiskus. Skarb państwa. Zarządzał królewski nadleśniczy Weber, najpewniej ten sam. Trzy lata później książka adresowa rolników znów podaje nadleśniczego Webera.
 
 Sześć tysięcy trzysta sześć hektarów. U sąsiadów księga rozpisuje ziemię na pola, łąki i lasy. Tutaj w tych rubrykach są same kreski. Policzono za to zwierzęta. Czterdzieści sześć koni, sto czterdzieści jeden sztuk bydła, sto czterdzieści osiem owiec i sto dwadzieścia cztery świnie. Ile z tej ziemi zajmował poligon, księga nie mówi. Idashof, jeden z folwarków, które wystawił na sprzedaż Carstenn, miał już osobnego właściciela. Nazywał się Otto Müller.
 
-Miasto dostało więc sąsiada, którego będzie słychać co lato. W kwietniu tysiąc dziewięćsetnego roku trzeba go będzie poprosić o pomoc.
+Miasto dostało więc sąsiada, którego będzie słychać co lato. W czerwcu tysiąc osiemset osiemdziesiątego dziewiątego roku wybuchł granat, który wystrzelono z poligonu i który nie rozerwał się od razu. Zapalił się las. Spłonęło około stu mórg młodych drzew. Gazeta uważała, że szkodę musi pokryć wojsko.
 
-_Źródła 75, 76, 74, 77, 79, 144, 187, 262, 259, 260, 261._
+Z sąsiadem przyszło się też sądzić. Poszło o ryby. Co najmniej od tysiąc osiemset trzeciego roku miasto wydzierżawiało połów w rzece Zahne, dzisiejszej Czernicy. Gdy wojsko nabyło poligon, uznało, że na jego odcinku miasto łowić nie ma prawa. Chodziło o osiem do dziewięciu kilometrów rzeki na granicy placu i trzy do czterech kilometrów w jego środku. Pierwszy sąd przyznał rację wojsku, bo prawa do połowu nikt nie wpisał do księgi wieczystej. Sąd wyższy w Kwidzynie orzekł inaczej. Miasto łowiło tak długo, że nabyło to prawo przez zasiedzenie. A wpisać się go nie dało, bo rzeka nie miała w księdze swojej karty. Wojsko poszło jeszcze do Sądu Rzeszy, najwyższego w Niemczech, i przegrało ostatecznie. Gazeta rybacka opisała to w lipcu tysiąc dziewięćset szóstego roku. Kiedy zapadł wyrok, nie podała. Ryby na poligonie zostały przy mieście.
+
+Czasem jednak sąsiad się przydawał. W kwietniu tysiąc dziewięćsetnego roku trzeba go będzie poprosić o pomoc.
+
+_Źródła 75, 76, 74, 77, 79, 144, 187, 262, 259, 260, 261, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294._
 
 ### 35. Chłopcy uczą się palić (1894–1897)
 
@@ -644,7 +672,7 @@ _Źródła 148, 149, 150, 158, 164._
 
 ### 40. Ilu żołnierzy zmieści się w jednej rubryce (1887–1914)
 
-Wydany przez miasto folder podaje, że koszary i poligon artyleryjski zbudowano w tysiąc osiemset osiemdziesiątym siódmym roku. Wiemy już, że pieniądze przyznano trzy lata wcześniej, a rok wcześniej zapowiedziano na poligonie strzelania. Pod datą z folderu mógł się kryć któryś z budynków. Pociągiem można już było dowozić żołnierzy, konie, ciężki sprzęt i potrzebne do ćwiczeń zapasy.
+Wydany przez miasto folder podaje, że koszary i poligon artyleryjski zbudowano w tysiąc osiemset osiemdziesiątym siódmym roku. Wiemy już, że pieniądze przyznano trzy lata wcześniej, a rok wcześniej zapowiedziano na poligonie strzelania i uroczyście go otwarto. Wiosną osiemdziesiątego siódmego roku budynki były prawie gotowe. Pod datą z folderu mógł się kryć któryś z budynków. Pociągiem można już było dowozić żołnierzy, konie, ciężki sprzęt i potrzebne do ćwiczeń zapasy.
 
 Ile wojska było w Czarnem? Ktoś, kto pamięta przejazd kolumny przez miasto, będzie miał na to pytanie inną odpowiedź niż ktoś, kto zna tylko spis ludności z pierwszego grudnia tysiąc dziewięćset dziesiątego roku. Wojskowych było w nim sześćdziesięciu czterech. Razem z nimi naliczono w mieście tysiąc czterystu trzydziestu sześciu mężczyzn. Kobiet było o sto czterdzieści trzy więcej. Wszystkich zamieszkanych budynków dwieście osiemdziesiąt sześć.
 
@@ -654,7 +682,7 @@ Z ludzi, którzy tym placem rządzili, jeden trafił do gazety z powodu wypadku.
 
 Wróćmy do tabelki i połóżmy obok niej mapę. Przy mieście drobne prostokąty stoją blisko siebie, obrócone pod różnymi kątami, stosownie do biegu ulicy i kształtu parceli. Dalej uwagę zwracają całe szeregi długich budynków. Taki porządek da się zaprowadzić tam, gdzie jeden gospodarz od początku rozporządza dużą przestrzenią. Wojsko miało pod Czarnem i teren, i przygotowane do przyjęcia wielu ludzi zabudowania. Latem tysiąc dziewięćset czternastego roku gwałtownie wzrosło zapotrzebowanie na jedno i drugie.
 
-_Źródła 6, 3, 19, 24, 22, 77, 79, 86, 162._
+_Źródła 6, 3, 19, 24, 22, 77, 79, 86, 162, 290, 291._
 
 ## IV. Miasto na pograniczu
 
@@ -1894,14 +1922,58 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 275. [Uchwała nr 0007.81.2016 o utworzeniu Gminnego Żłobka w Czarnem](https://bip.czarne.pl/dokumenty/3236) — Rada Miejska w Czarnem, 28 XII 2016 r. Jednostka istnieje od 1 II 2017 r. Dnia przyjęcia pierwszych dzieci uchwała nie podaje. Odczyt ze skanu.
 
-276. [Metryka Koronna, Sigillata 29, lata 1757–1763](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0344.htm) — Archiwum Główne Akt Dawnych w Warszawie. Franciszek Weyher jako starosta hamersztyński: s. 21, 21 III 1757, s. 108, 28 X 1758 (przywilej na tartak), i s. 344, 29 XI 1762. Odczyt ze skanu.
+276. [Metryka Koronna, Sigillata 29, lata 1757–1763](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0344.htm) — Archiwum Główne Akt Dawnych w Warszawie. Franciszek Weyher jako starosta hamersztyński: s. 21, 21 III 1757, s. 108, 28 X 1758 (dzień na s. 105, przywilej na tartak), i s. 344, 29 XI 1762. S. 109, ten sam dzień, młyn nad „Czerną”. Odczyt ze skanu.
 
-277. [Metryka Koronna, Sigillata 30, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0100.htm) — Archiwum Główne Akt Dawnych w Warszawie. K. 4v, 14 XII 1764, starostwo dla Raczyńskiego po śmierci Weyhera. K. 100, 17 II 1766 (dzień na k. 99v), potwierdzenie przywileju na farbiarnię pod miastem. Odczyt ze skanu.
+277. [Metryka Koronna, Sigillata 30, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0100.htm) — Archiwum Główne Akt Dawnych w Warszawie. K. 4v, 14 XII 1764, starostwo dla Raczyńskiego po śmierci Weyhera. K. 100, 17 II 1766 (dzień na k. 99v), potwierdzenie przywileju na farbiarnię pod miastem. K. 98v, 15 II 1766 (dzień na k. 98), potwierdzenie przywilejów miasta. Odczyt ze skanu.
 
 278. [Metryka Koronna, Sigillata 31, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) — Archiwum Główne Akt Dawnych w Warszawie. K. 55v, 7 II 1766, pozwolenie dla Kazimierza Raczyńskiego na wyrób towarów leśnych przez sześć lat. Odczyt ze skanu.
 
-279. [Metryka Koronna, Sigillata 33, od 1767 roku](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm) — Archiwum Główne Akt Dawnych w Warszawie. S. 7. 30 I 1768, zgoda na odstąpienie starostwa Aleksandrowi Unruhowi. 12 II 1768, zgoda dla Unruhów na odstąpienie starostwa żelgniewskiego Raczyńskiemu i wspólne prawo do starostwa w Czarnem dla żony Unruha. Odczyt ze skanu.
+279. [Metryka Koronna, Sigillata 33, od 1767 roku](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm) — Archiwum Główne Akt Dawnych w Warszawie. S. 7. 30 I 1768, zgoda na odstąpienie starostwa Aleksandrowi Unruhowi. 12 II 1768, zgoda dla Unruhów na odstąpienie starostwa żelgniewskiego Raczyńskiemu i wspólne prawo do starostwa w Czarnem dla żony Unruha. S. 13, 29 III 1768, Franciszek Teodor Weyher i starostwo w Białym Borze. Odczyt ze skanu.
 
 280. [Amtsblatt der Regierung zu Bromberg, 1830, s. 601](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663) — Ogłoszenie z 30 VI 1830, podpisał kurator dóbr Lesse. Folwark w Hammerstein i ziemia dworska w Hansfelde do oddania w wieczystą dzierżawę działkami. Odczyt ze skanu.
 
 281. [Amtsblatt der Regierung zu Bromberg, 1833, s. 176](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184) — Ogłoszenie sądu w Kwidzynie z 6 II 1833 o licytacji dóbr Hammerstein z masy likwidacyjnej landrata Gerdesa. Odczyt ze skanu.
+
+282. [Metryka Koronna, Sigillata 21](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2021/pages/PL_1_4_3-21_0073.htm) — Archiwum Główne Akt Dawnych w Warszawie. S. 47, XI 1725, starosta hamersztyński Weyher, bez imienia. S. 73, 11 IV 1726, zgoda dla Franciszka Weyhera na odstąpienie starostwa. Odczyt ze skanu.
+
+283. [„Thorner Zeitung” nr 174, 28 VII 1874](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77297581/page/n1/mode/1up) — Korespondencja z powiatu człuchowskiego z 22 VII, przedruk za „Pr.-L. Ztg.”. Livonius, von Buchwald, „von Carsten”, sześć folwarków na sprzedaż, obawy o lasy. Odczyt ze skanu.
+
+284. [„Thorner Ostdeutsche Zeitung” nr 171, 24 VII 1888](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205200/page/n1/mode/1up) — Komisja leśna w Hammerstein i rozmowy z braćmi Jaffé z Poznania o kupnie lasu, za „Danziger Zeitung”. Odczyt ze skanu.
+
+285. [„Danziger Zeitung” nr 17191, 26 VII 1888, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690277/page/n1/mode/1up) — Wiadomość z 25 VII. Zakup lasu doszedł do skutku, przejęcie 1 X, siedziba nadleśnictwa w Adl. Hammerstein. Odczyt ze skanu.
+
+286. [„Thorner Zeitung” nr 174, 27 VII 1888](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77282653/page/n2/mode/1up) — Umowa z braćmi Jaffé zawarta, ceny gazeta nie zdołała ustalić. Odczyt ze skanu.
+
+287. [„Thorner Ostdeutsche Zeitung” nr 204, 31 VIII 1888](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205233/page/n2/mode/1up) — Wiadomość z 28 VIII. Nowym nadleśnictwem tymczasowo zarządza asesor leśny Weber. Odczyt ze skanu.
+
+288. [„Thorner Ostdeutsche Zeitung” nr 284, 2 XII 1888](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205361/page/n1/mode/1up) — Urzędowe potwierdzenie zakupu i lista tego, co zostało przy firmie S. D. Jaffé. Asesor Weber, kasjer Schultz w Stegers. Odczyt ze skanu.
+
+289. [„Posener Zeitung” nr 184, 13 III 1884](https://archive.org/details/jbc.bj.uj.edu.pl.0184_NDIGCZAS040439_106856596/page/n5/mode/1up) — Pieniądze z budżetu wojska na nabycie poligonów pod Gruppe i Hammerstein. Koszt budowy w Hammerstein 1 722 000 marek, baraki dla 16 baterii polowych i 3 konnych. Odczyt ze skanu.
+
+290. [„Thorner Ostdeutsche Zeitung” nr 273, 21 XI 1886](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72201535/page/n1/mode/1up) — Wiadomość z 18 XI o otwarciu poligonu „w ubiegłą sobotę”. Datę 13 XI wyliczyliśmy z kalendarza. Tak samo wynika z wiadomości z 16 XI w „Thorner Presse” nr 274 z 23 XI 1886, znanej nam tylko z odczytu maszynowego. Odczyt ze skanu.
+
+291. [„Thorner Zeitung” nr 90, 19 IV 1887](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77385721/page/n1/mode/1up) — Wiadomość z 15 IV. Budynki na poligonie prawie gotowe, terminy strzelań w lipcu i sierpniu 1887 r. Odczyt ze skanu.
+
+292. [„Allgemeine Fischerei-Zeitung” nr 13, 1 VII 1906, s. 297](https://archive.org/details/allgemeinefische31mn/page/n362/mode/1up) — Omówienie wyroku Sądu Rzeszy w sporze miasta z wojskiem o połów ryb w rzece Zahne. Daty i sygnatury wyroku nie podano. Odczyt ze skanu.
+
+293. [„Danziger Zeitung” nr 17216, 10 VIII 1888, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690310/page/n2/mode/1up) — Wiadomość z 9 VIII. Zapis pana von Manteuffel z Elsenau i rozmowy o sierocińcu w zamku. Odczyt ze skanu.
+
+294. [„Altpreussische Zeitung” nr 142, 21 VI 1889](https://archive.org/details/dlibra.bibliotekaelblaska.pl.142.9915814/page/n1/mode/1up) — Wiadomość z 18 VI. Plan szkoły dla nauczycieli w zamku i pożar młodego lasu od niewybuchu z poligonu. Odczyt ze skanu.
+
+295. [Metryka Koronna, Sigillata 25](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2025/pages/PL_1_4_3-25_0086.htm) — Archiwum Główne Akt Dawnych w Warszawie. K. 74v, 30 XII 1738 (dzień na k. 67v), starosta Weyher bez imienia. K. 86, 14 II 1739 (dzień na k. 84), Ernst Weyher i granica ze starostwem białoborskim. Odczyt ze skanu.
+
+296. [Metryka Koronna, Sigillata 27](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2027/pages/PL_1_4_3-27_0311.htm) — Archiwum Główne Akt Dawnych w Warszawie. S. 20, 29 XI 1746 (dzień na s. 18), dwór pod miastem, Michał Dunkers. S. 86, 12 VIII 1748, cech młynarzy. S. 132, 16 I 1749 (dzień na s. 129), artykuły cechu sukienników. S. 311, 28 VIII 1754 (dzień na s. 310), wspólne prawo do starostwa dla Franciszka i Augusty Karoliny Weyherów. Odczyt ze skanu.
+
+297. [Metryka Koronna, Sigillata 23](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2023/pages/PL_1_4_3-23_0018v.htm) — Archiwum Główne Akt Dawnych w Warszawie. K. 18v, 17 X 1732, przywilej na farbiarnię dla Wilhelma Hoffmana. Odczyt ze skanu.
+
+298. [Metryka Koronna, Sigillata 22](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2022/pages/PL_1_4_3-22_0042v.htm) — Archiwum Główne Akt Dawnych w Warszawie. K. 42v, 17 IV 1730, dwór pod miastem, Marcin Hoffmann. Odczyt ze skanu.
+
+299. [Metryka Koronna, księga MK 129, k. 330–330v](http://agadd2.home.net.pl/metrykalia/MK/0129/PL_1_4_1-129_0664.html) — Archiwum Główne Akt Dawnych w Warszawie. Kraków, 4 VII 1583. Tekst łaciński. Wieś „Ibersfelth” dla Pawła Górnickiego. Odczyt ze skanu.
+
+300. [Metryka Koronna, Sigillata 18](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2018/pages/PL_1_4_3-18_0102.htm) — Archiwum Główne Akt Dawnych w Warszawie. S. 102, 27 XI 1714 (rok na s. 87), wspólne prawo do starostwa dla Albertyny Jackowskiej, żony starosty Franciszka Teodora Weyhera. Odczyt ze skanu.
+
+301. [Metryka Koronna, Sigillata 16](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2016/pages/PL_1_4_3-16_0010.htm) — Archiwum Główne Akt Dawnych w Warszawie. S. 10, 24 I 1703 (miesiąc i rok na s. 8), pismo w sprawie proboszczów. Odczyt ze skanu.
+
+302. [Metryka Koronna, Sigillata 19](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2019/pages/PL_1_4_3-19_0213.htm) — Archiwum Główne Akt Dawnych w Warszawie. S. 213, 7 XI 1719 (dzień na s. 208), pismo w sprawie szewców hamersztyńskich. Odczyt ze skanu.
+
+303. [Metryka Koronna, Sigillata 20](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2020/pages/PL_1_4_3-20_0037.htm) — Archiwum Główne Akt Dawnych w Warszawie. K. 37, 22 XII 1722 (rok na k. 35), odroczenie długów miasta na dwa lata. Odczyt ze skanu.

@@ -288,13 +288,13 @@ Podział na miasto i majątek widać też w słowniku miejscowości z tysiąc os
 
 Dwadzieścia lat później inny urzędnik wydrukował tabelę wszystkich miast tej części Prus. Przy Hammerstein w rubryce kotłów do pędzenia wódki stoi dziewiętnaście. W Gdańsku, trzydzieści razy większym, osiemnaście. Do tego sto dwadzieścia trzy domy z prawem warzenia piwa. Nie znaczy to, że w każdym warzono. Pokazuje jednak, o co przed rozbiorem toczył się spór ze starostą.
 
-Potem sukno zaczęło przegrywać. W tysiąc osiemset drugim roku pracowało jeszcze pięćdziesiąt warsztatów. W tysiąc osiemset pięćdziesiątym ósmym książka adresowa naliczyła trzydziestu jeden sukienników. Autor opisu Prus z lat trzydziestych tego stulecia pisze, że rzemiosło, tak jak w sąsiednich miasteczkach, bardzo podupadło. Przyczyny nie podaje. Zajrzyjmy na koniec do książki adresowej z tysiąc osiemset osiemdziesiątego piątego roku. Są w niej trzej kupcy handlujący suknem i dwie farbiarnie. Jest piwowar Gutzmann i drukarz Zorl. Sukiennika nie ma żadnego. Książka mogła kogoś pominąć, ale pięćdziesięciu czterech mistrzów trudno przeoczyć.
+Potem sukno zaczęło przegrywać. W tysiąc osiemset drugim roku pracowało jeszcze pięćdziesiąt warsztatów. Autor opisu Prus z lat trzydziestych tego stulecia pisze, że rzemiosło, tak jak w sąsiednich miasteczkach, bardzo podupadło. Przyczyny nie podaje. W tysiąc osiemset pięćdziesiątym ósmym roku książka adresowa naliczyła jeszcze trzydziestu jeden sukienników. Zajrzyjmy na koniec do książki adresowej z tysiąc osiemset osiemdziesiątego piątego roku. Są w niej trzej kupcy handlujący suknem i dwie farbiarnie. Jest piwowar Gutzmann i drukarz Zorl. Sukiennika nie ma żadnego. Książka mogła kogoś pominąć, ale pięćdziesięciu czterech mistrzów trudno przeoczyć.
 
 Między sklepem z galanterią a handlarzem szkła wpisano w niej jeszcze garbarza. Nazywał się Jacob Beer. O nim samym prawie nic nie wiemy, za to o jednym z jego synów będzie w tej opowieści osobny rozdział. Tymczasem miasteczko, w którym zamilkły krosna, czekało na kolej. Zanim przyjechał pierwszy pociąg, niektórzy zdążyli zmienić wyznanie, a inni wyjechać za ocean.
 
 _Źródła 120, 121, 122, 78, 7, 185, 186, 189._
 
-### 20. Osiemdziesięciu sześciu szewców (1858)
+### 20. Górnicy na starej pieczęci (1858)
 
 Osiemdziesięciu sześciu szewców. Tylu naliczyła w Hammerstein książka adresowa Prus Zachodnich z tysiąc osiemset pięćdziesiątego ósmego roku. Miasto miało dwa tysiące dwustu osiemdziesięciu pięciu mieszkańców. Jeden szewc przypadał więc na dwadzieścia siedem osób. Sami mieszkańcy tylu butów nie potrzebowali, robiono je pewnie także dla wsi i na jarmarki. Tego książka już nie mówi.
 
@@ -414,19 +414,7 @@ Niekiedy w albumie łatwiej rozpoznać dom niż którąkolwiek z osób. A przeci
 
 _Źródła 18, 36, 27, 188._
 
-### 28. Chłopcy uczą się palić (1894–1897)
-
-Kilku chłopców schowało się w stajni, żeby pierwszy raz w życiu zapalić. Był dwudziesty szósty marca tysiąc osiemset dziewięćdziesiątego czwartego roku, po południu. Zajęła się słoma. Spłonęła garncarnia mistrza Pirsiga i kilka jego stajni. Nazwisk chłopców gazeta nie podała.
-
-Pirsig, zdun, jest jeszcze w książce adresowej z tysiąc dziewięćset szóstego roku. Czy to ten sam mistrz, nie wiemy.
-
-Rok później, ósmego sierpnia, sygnał pożarowy obudził miasto o czwartej rano. Paliło się u karczmarza Platha i u Heysego, mieszczanina, który żył z roli. Ogień przeszedł na sąsiada, Warnkego. Straż przyjechała szybko, ale budynki stały zbyt blisko siebie i niewiele dało się zrobić. Plath i Heyse byli ubezpieczeni. Warnke stracił prawie wszystko i ubezpieczenia nie miał.
-
-Trzeci pożar wybuchł w sobotę wieczorem, siedemnastego kwietnia tysiąc osiemset dziewięćdziesiątego siódmego roku. Dzień przed Wielkanocą. W tartaku parowym zapaliły się trociny przed maszyną. Robotnicy już wyszli i nie miał kto gasić. Spłonął cały zakład i wiele stosów desek. Właściciel, handlarz drewnem Stolz z Berlina, nie był ubezpieczony. Gazeta przypuszczała, że tartaku nie odbuduje, a kilkuset ludzi straci pracę. Dokładnej liczby nie odczytamy, bo pierwsza cyfra jest na skanie uszkodzona.
-
-_Źródła 191, 192, 193, 187._
-
-### 29. Milion za zamek i pieniądze na poligon (Luty – marzec 1884)
+### 28. Milion za zamek i pieniądze na poligon (Luty – marzec 1884)
 
 Wróćmy do lat osiemdziesiątych, do sali licytacyjnej. Ósmego lutego tysiąc osiemset osiemdziesiątego czwartego roku sprzedawano majątek Schloss Hammerstein. Młotek zatrzymał się na sumie miliona stu pięćdziesięciu tysięcy marek.
 
@@ -443,6 +431,18 @@ Sześć tysięcy trzysta sześć hektarów. U sąsiadów księga rozpisuje ziemi
 Miasto dostało więc sąsiada, którego będzie słychać co lato. W kwietniu tysiąc dziewięćsetnego roku trzeba go będzie poprosić o pomoc.
 
 _Źródła 75, 76, 74, 77, 79, 144, 187._
+
+### 29. Chłopcy uczą się palić (1894–1897)
+
+Kilku chłopców schowało się w stajni, żeby pierwszy raz w życiu zapalić. Był dwudziesty szósty marca tysiąc osiemset dziewięćdziesiątego czwartego roku, po południu. Zajęła się słoma. Spłonęła garncarnia mistrza Pirsiga i kilka jego stajni. Nazwisk chłopców gazeta nie podała.
+
+Pirsig, zdun, jest jeszcze w książce adresowej z tysiąc dziewięćset szóstego roku. Czy to ten sam mistrz, nie wiemy.
+
+Rok później, ósmego sierpnia, sygnał pożarowy obudził miasto o czwartej rano. Paliło się u karczmarza Platha i u Heysego, mieszczanina, który żył z roli. Ogień przeszedł na sąsiada, Warnkego. Straż przyjechała szybko, ale budynki stały zbyt blisko siebie i niewiele dało się zrobić. Plath i Heyse byli ubezpieczeni. Warnke stracił prawie wszystko i ubezpieczenia nie miał.
+
+Trzeci pożar wybuchł w sobotę wieczorem, siedemnastego kwietnia tysiąc osiemset dziewięćdziesiątego siódmego roku. Dzień przed Wielkanocą. W tartaku parowym zapaliły się trociny przed maszyną. Robotnicy już wyszli i nie miał kto gasić. Spłonął cały zakład i wiele stosów desek. Właściciel, handlarz drewnem Stolz z Berlina, nie był ubezpieczony. Gazeta przypuszczała, że tartaku nie odbuduje, a kilkuset ludzi straci pracę. Dokładnej liczby nie odczytamy, bo pierwsza cyfra jest na skanie uszkodzona.
+
+_Źródła 191, 192, 193, 187._
 
 ### 30. Trzy noce w kwietniu (Kwiecień i czerwiec 1900)
 
@@ -602,6 +602,8 @@ _Źródła 6, 3, 36, 22, 94, 93._
 
 Silny uczeń do mleczarni, od zaraz, za wynagrodzeniem. Takie ogłoszenie dała w czerwcu tysiąc dziewięćsetnego roku mleczarnia parowa z serowarnią w Hammerstein. Dziesięć lat później niejaki Hotter szukał pomocnika i od razu uprzedzał, że trzeba będzie także karmić świnie. Nie był to dziwny warunek. Po zrobieniu masła i sera zostawały chude mleko i serwatka, a świnie chętnie je piły.
 
+O mleczarni myślano tu już wcześniej. W marcu tysiąc osiemset dziewięćdziesiątego czwartego roku gazeta z Grudziądza napisała, że ktoś chce ją założyć w majątku pod miastem. Czy chodziło o ten sam zakład, nie wiemy.
+
 Ogłoszenia drukowała gazeta mleczarska w Hildesheim. Czytali ją ludzie, którzy znali się na maślnicach i często zmieniali miejsce. L. Tolks z Hammerstein chciał w tysiąc dziewięćset jedenastym roku kupić mleczarnię, która dostaje co najmniej półtora tysiąca litrów mleka dziennie. Osiem lat później podpisywał się jako właściciel mleczarni w Konarzynkach.
 
 Potem przyszła wojna, a po niej nowa granica. Pod koniec stycznia tysiąc dziewięćset dwudziestego roku ogłosił się Hermann Braun z restauracji Birkenwald. Miał siedemnastoletniego syna, dużego i silnego, który chciał się uczyć mleczarstwa. Szukał dla niego miejsca, najchętniej w okolicy, która pozostanie niemiecka. Traktat pokojowy obowiązywał od dziewiętnastu dni.
@@ -616,7 +618,7 @@ Na tym się jednak nie skończyło. Trzy lata później w mleczarni pracował Ri
 
 Z ogłoszeń wiemy, co chciano sprzedać. Kto kupił i za ile, nie wiemy. Kilka miesięcy później do dawnego obozu zaczęły przyjeżdżać pociągi z ludźmi. Dla najmłodszych trzeba było ponad trzystu litrów mleka dziennie. To więcej, niż Pahl miał osiem lat wcześniej w całej mleczarni.
 
-_Źródła 151, 152, 153, 154, 155, 94, 159._
+_Źródła 151, 152, 153, 154, 155, 94, 159, 191._
 
 ### 41. Zima uchodźców (Zima 1929/1930)
 

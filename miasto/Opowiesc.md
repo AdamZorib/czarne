@@ -340,7 +340,13 @@ _Źródła 217, 218, 219, 63, 226, 228._
 
 Przy odbudowie po pożarze najpierw trzeba było ustalić, skąd wziąć drewno. Miasto, któremu w średniowieczu nadano tyle lasu, powinno mieć je pod ręką. Tym większe wrażenie robi wiadomość o zakazie pobierania go przez mieszczan właśnie w latach, kiedy podnosili swoje domy z kolejnych pożarów.
 
-Gminna historia wiąże ten spór z komisarzem, który zarządzał starostwem. Pisze, że w tysiąc siedemset sześćdziesiątym czwartym roku objął je Raczyński. Tu trzeba ją sprostować. Od tego roku starostą był Aleksander Unruh. Cztery lata później sejm oddał mu starostwo na dziedziczną własność, ale wyraźnie wyłączył miasto z jego prawami i wolnościami. Drugą kością niezgody było warzenie piwa. Prawa do lasu i do produkowania napojów przynosiły pieniądze, a decyzje o ich rozdzieleniu przenosiły dochód z jednego domu do drugiego. To w tej samej historii o sporze gospodarczym pojawia się grupa żydowskich rodzin osiedlonych w obrębie zamkowym.
+Gminna historia wiąże ten spór z komisarzem, który zarządzał starostwem. Pisze, że w tysiąc siedemset sześćdziesiątym czwartym roku objął je Raczyński. Potwierdza to rejestr królewskiej kancelarii. Czternastego grudnia tego roku król nadał starostwo Raczyńskiemu po śmierci Weyhera. Był to najpewniej Franciszek Weyher, generał wojsk koronnych. Jako starostę zapisano go w tysiąc siedemset pięćdziesiątym siódmym i sześćdziesiątym drugim roku. W październiku pięćdziesiątego ósmego roku dostał przywilej na tartak nad rzeką „Zarne”, koło wsi „Brentzig”. To najpewniej Czernica i dzisiejszy Bręńsk.
+
+W lutym tysiąc siedemset sześćdziesiątego szóstego roku Kazimierz Raczyński dostał pozwolenie, żeby przez sześć lat wyrabiać towary leśne w lasach starostwa. Jakie to były towary, pisarz nie zapisał. Czy miało to związek ze sporem o drewno, nie wiemy.
+
+Trzydziestego stycznia tysiąc siedemset sześćdziesiątego ósmego roku król pozwolił Raczyńskiemu odstąpić starostwo Aleksandrowi Unruhowi. Trzynaście dni później Unruh i jego żona, Maria Anna z domu Berlepsch, dostali zgodę, żeby oddać mu inne starostwo, żelgniewskie. Wygląda to na zamianę. Tego samego dnia żona Unruha dostała prawo do starostwa w Czarnem razem z mężem. Niemieckie czasopismo z tysiąc dziewięćset dwudziestego ósmego roku podaje, że Unruh był tu starostą już od sześćdziesiątego czwartego roku. Rejestry kancelarii temu przeczą.
+
+W tym samym tysiąc siedemset sześćdziesiątym ósmym roku sejm oddał Unruhowi starostwo na dziedziczną własność, ale wyraźnie wyłączył miasto z jego prawami i wolnościami. Drugą kością niezgody było warzenie piwa. Prawa do lasu i do produkowania napojów przynosiły pieniądze, a decyzje o ich rozdzieleniu przenosiły dochód z jednego domu do drugiego. To w tej samej historii o sporze gospodarczym pojawia się grupa żydowskich rodzin osiedlonych w obrębie zamkowym.
 
 Ile było warte takie starostwo? Lustracja, czyli urzędowy spis królewskich dóbr, przyniosła w tysiąc siedemset sześćdziesiątym piątym roku liczbę dwóch tysięcy trzystu dwudziestu dziewięciu złotych rocznego dochodu. W jej rękopisie są też opisy zamku, miasta i kościoła katolickiego. Znamy tylko numery kart z katalogu wydanego w tysiąc dziewięćset siedemnastym roku. Samych opisów nie czytaliśmy.
 
@@ -352,13 +358,19 @@ Przez miasto przetoczyły się jeszcze wojny napoleońskie. Miejscowy folder wym
 
 Rok wcześniej własny kościół zbudował Wehnershof, wieś w dobrach Hammerstein. Jej mieszkańcy należeli dotąd do parafii w Schönau. Tamtejszy pastor protestował, ale kilku gospodarzy i tak się porozumiało. Postawili mały drewniany kościół. Pod koniec stulecia miał dach z papy, wieżyczkę z dwoma dzwonami i ambonę połączoną z ołtarzem.
 
-_Źródła 3, 25, 23, 6, 66, 119, 215, 214, 216, 226._
+_Źródła 3, 25, 23, 6, 66, 119, 215, 214, 216, 226, 276, 277, 278, 279._
 
 ## III. W granicach Prus
 
-### 23. Pałac na starszym fundamencie (1834 – ok. 1850)
+### 23. Pałac na starszym fundamencie (1830 – ok. 1850)
 
-Zamek z całym majątkiem też można było wystawić na licytację. Pod koniec osiemnastego wieku należał do hrabiego Unruha, dawnego starosty. Czwartego lipca tysiąc osiemset trzydziestego czwartego roku wystawiła go na sprzedaż dyrekcja Landschaftu w Bydgoszczy. Landschaft był towarzystwem kredytowym, które pożyczało pieniądze właścicielom majątków. O dobrach Hammerstein dyrekcja napisała, że zostały jej przysądzone. Wygląda na to, że przejęła je za długi, ale to nasz wniosek. Ogłoszenie nie podaje ani powodu, ani nazwiska dłużnika.
+Zamek z całym majątkiem też można było wystawić na licytację. Pod koniec osiemnastego wieku należał do hrabiego Unruha, dawnego starosty. Co działo się z nim przez następne lata, nie wiemy.
+
+W tysiąc osiemset trzydziestym roku majątkiem zajmował się już kurator, czyli wyznaczony opiekun. Nazywał się Lesse. Trzydziestego czerwca ogłosił, że folwark w Hammerstein i ziemia dworska w Hansfelde, dzisiejszym Nadziejewie, zostaną podzielone na działki i oddane w wieczystą dzierżawę. Było to tysiąc pięćset szesnaście mórg pola i dwieście siedemdziesiąt sześć mórg łąk, do tego ogrody i budynki. Licytacja miała się zacząć pierwszego września. Warunki pokazywał na miejscu komisarz Krosecki. Polecenie wydała dyrekcja Landschaftu w Bydgoszczy. Landschaft był towarzystwem kredytowym, które pożyczało pieniądze właścicielom majątków.
+
+Szóstego lutego tysiąc osiemset trzydziestego trzeciego roku sąd w Kwidzynie wystawił na licytację całe dobra Hammerstein. Napisał, że należą do masy likwidacyjnej landrata Gerdesa. Landrat stał na czele powiatu, a masa likwidacyjna to majątek, z którego spłaca się czyjeś długi. Z tego wnioskujemy, że Gerdes był wcześniej właścicielem dóbr. Wyceniono je na trzydzieści cztery tysiące pięćset siedemnaście talarów. Licytację wyznaczono na dwunastego czerwca. Jak się skończyła, nie wiemy.
+
+Czwartego lipca tysiąc osiemset trzydziestego czwartego roku wystawiła dobra na sprzedaż dyrekcja Landschaftu. O dobrach Hammerstein dyrekcja napisała, że zostały jej przysądzone. Wygląda na to, że przejęła je za długi, ale to nasz wniosek. Ogłoszenie nie podaje ani powodu, ani nazwiska dłużnika. Mógł nim być Gerdes.
 
 Kupiec dostawał las nad Czernicą, dwadzieścia pięć tysięcy siedemset osiemnaście mórg pruskich, czyli około sześciu i pół tysiąca hektarów. Do tego czynsze ze wsi, tysiąc siedemset czterdzieści sześć talarów rocznie, i zabudowania, które dwór zatrzymał przy podziale folwarku. Licytację wyznaczono w Bydgoszczy na osiemnastego października, na czwartą po południu. Kto chciał licytować, musiał złożyć dwa tysiące talarów kaucji. Na miejscu wszystko pokazywał zarządca Markert. Kto kupił i czy stało się to tego dnia, nie wiemy.
 
@@ -370,7 +382,7 @@ W wykazie majątków z tysiąc osiemset pięćdziesiątego siódmego roku przy H
 
 Około tysiąc osiemset pięćdziesiątego roku w miejscu dawnej siedziby zakonnej i starościńskiej pojawiła się nowa budowla. Właściciel majątku postawił pałac. Z dawnej baszty można było oglądać okolicę. W ciągu następnych dziesięcioleci majątek dzielono i sprzedawano po kawałku. Gminne opracowanie zamyka proces włączania terenu zamkowego do miasta dopiero w tysiąc dziewięćset dwudziestym dziewiątym roku.
 
-_Źródła 3, 4, 185, 196, 197, 263, 264._
+_Źródła 3, 4, 185, 196, 197, 263, 264, 280, 281._
 
 ### 24. Miasto na dwóch kartkach (1868)
 
@@ -394,7 +406,9 @@ Z czego żyli ludzie z pierwszej kartki, tej podpisanej słowem miasto? Zacznijm
 
 Opisał to Johann Friedrich Goldbeck w wielkiej topografii Prus. Cech miał własny folusz na strumieniu, który nazywano Leniwą Strugą. Na rzece, w samym mieście, pracował młyn zbożowy, a przy nim tartak i młyn do mielenia kory. Sukno sprzedawano przeważnie do Chojnic. Ziemia pod miastem była piaszczysta i licha, więc okoliczni ludzie wypalali smołę i trzymali pszczoły w barciach. Goldbeck zanotował też, że jak sięga pamięć, nie było tu nigdy pomoru bydła. Przypisywano to zdrowej wodzie z rzeki.
 
-W tej samej książce znajdziemy dalszy ciąg historii Aleksandra Unruha, ostatniego starosty. Po rozbiorze w zamku urządzono urząd królewskich dóbr. Dawny starosta umiał jednak udowodnić, że część majątku kupił za własne pieniądze. W tysiąc siedemset osiemdziesiątym siódmym roku król mu ją oddał, razem z zamkiem.
+Pod miastem działała też farbiarnia. Siedemnastego lutego tysiąc siedemset sześćdziesiątego szóstego roku, sześć lat przed rozbiorem, król potwierdził przywilej na nią dla Jerzego i Franciszka Hofmanów. Przywilej wydał starosta, a potwierdzano go już wcześniej. Pisarz zanotował to w kilku słowach. Kiedy farbiarnia powstała i gdzie dokładnie stała, nie wiemy.
+
+W książce Goldbecka znajdziemy też dalszy ciąg historii Aleksandra Unruha, ostatniego starosty. Po rozbiorze w zamku urządzono urząd królewskich dóbr. Dawny starosta umiał jednak udowodnić, że część majątku kupił za własne pieniądze. W tysiąc siedemset osiemdziesiątym siódmym roku król mu ją oddał, razem z zamkiem.
 
 Kilka stron dalej Goldbeck wylicza, co należało do tych dóbr. Siedemnaście miejscowości i sto dwadzieścia trzy dymy, czyli zamieszkane domostwa. Są tam grunt zamkowy i folwark, wsie Sokole i Nadziejewo, a do tego małe nowe osady, na przykład Eschenriege, Faulwiese i Fernheide. Osobno wymienia Domisław, który miał tego samego właściciela. Dawna królewska domena stała się prywatnym majątkiem hrabiego. W wykazie miejscowości z tej samej książki Sokole i Nadziejewo są jednak nadal wsiami królewskimi. Skąd ta różnica, nie wiemy.
 
@@ -406,7 +420,7 @@ Tymczasem sukno zaczęło przegrywać. Jeszcze w tysiąc osiemset drugim roku pr
 
 Między sklepem z galanterią a handlarzem szkła wpisano w niej jeszcze garbarza. Nazywał się Jacob Beer. O nim samym prawie nic nie wiemy, za to o jednym z jego synów będzie w tej opowieści osobny rozdział. Tymczasem miasteczko, w którym zamilkły krosna, czekało na kolej. Zanim przyjechał pierwszy pociąg, niektórzy zdążyli zmienić wyznanie, a inni wyjechać za ocean.
 
-_Źródła 120, 121, 122, 78, 7, 185, 186, 189._
+_Źródła 120, 121, 122, 78, 7, 185, 186, 189, 277._
 
 ### 26. Górnicy na starej pieczęci (1858)
 
@@ -1566,7 +1580,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 118. [Scriptores rerum Prussicarum, t. IV, kronika gdańska Caspara Weinreicha](https://archive.org/details/kpbc.umk.pl.Magazyn_355_10_258238/page/n836) — Lipsk 1870, s. 799. Pościg za ludźmi Materny i starcie nad Gwdą pod Hammersteinem 22 V 1495 r.
 
-119. [„Deutsche Wissenschaftliche Zeitschrift für Polen” 12, 1928, wzmianka o Aleksandrze Unruhu](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1928-12.10318159) — Data objęcia starostwa hamersztyńskiego, 1764 r. Porównano ze skanem.
+119. [„Deutsche Wissenschaftliche Zeitschrift für Polen” 12, 1928, wzmianka o Aleksandrze Unruhu](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1928-12.10318159) — Podaje, że Unruh objął starostwo hamersztyńskie w 1764 r. Rejestry królewskiej kancelarii mówią co innego (źródła 277 i 279). Porównano ze skanem.
 
 120. [Johann Friedrich Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n88) — Marienwerder 1789, s. 73–74. Rzeka i młyny, sukiennicy, folusz, zamek, okolica. Pożary całego miasta w 1673, 1720 i 1755 r. Ludność za 1780 r.
 
@@ -1879,3 +1893,15 @@ _Źródła 55, 56, 57, 51, 1, 29._
 274. [Petycja Burmistrza Czarnego do Wojewody Pomorskiego, 15 II 2019 r.](https://www.gov.pl/attachment/45700313-4515-4ce5-a6b5-a271161db0db) — Prośba o postój pociągu „Bory Tucholskie” w Czarnem. Odpowiedzi nie znamy. Odczyt ze skanu.
 
 275. [Uchwała nr 0007.81.2016 o utworzeniu Gminnego Żłobka w Czarnem](https://bip.czarne.pl/dokumenty/3236) — Rada Miejska w Czarnem, 28 XII 2016 r. Jednostka istnieje od 1 II 2017 r. Dnia przyjęcia pierwszych dzieci uchwała nie podaje. Odczyt ze skanu.
+
+276. [Metryka Koronna, Sigillata 29, lata 1757–1763](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2029/pages/PL_1_4_3-29_0344.htm) — Archiwum Główne Akt Dawnych w Warszawie. Franciszek Weyher jako starosta hamersztyński: s. 21, 21 III 1757, s. 108, 28 X 1758 (przywilej na tartak), i s. 344, 29 XI 1762. Odczyt ze skanu.
+
+277. [Metryka Koronna, Sigillata 30, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2030/pages/PL_1_4_3-30_0100.htm) — Archiwum Główne Akt Dawnych w Warszawie. K. 4v, 14 XII 1764, starostwo dla Raczyńskiego po śmierci Weyhera. K. 100, 17 II 1766 (dzień na k. 99v), potwierdzenie przywileju na farbiarnię pod miastem. Odczyt ze skanu.
+
+278. [Metryka Koronna, Sigillata 31, lata 1764–1767](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2031/pages/PL_1_4_3-31_0055v.htm) — Archiwum Główne Akt Dawnych w Warszawie. K. 55v, 7 II 1766, pozwolenie dla Kazimierza Raczyńskiego na wyrób towarów leśnych przez sześć lat. Odczyt ze skanu.
+
+279. [Metryka Koronna, Sigillata 33, od 1767 roku](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2033/pages/PL_1_4_3-33_0007.htm) — Archiwum Główne Akt Dawnych w Warszawie. S. 7. 30 I 1768, zgoda na odstąpienie starostwa Aleksandrowi Unruhowi. 12 II 1768, zgoda dla Unruhów na odstąpienie starostwa żelgniewskiego Raczyńskiemu i wspólne prawo do starostwa w Czarnem dla żony Unruha. Odczyt ze skanu.
+
+280. [Amtsblatt der Regierung zu Bromberg, 1830, s. 601](https://www.digitale-sammlungen.de/de/view/bsb10001678?page=663) — Ogłoszenie z 30 VI 1830, podpisał kurator dóbr Lesse. Folwark w Hammerstein i ziemia dworska w Hansfelde do oddania w wieczystą dzierżawę działkami. Odczyt ze skanu.
+
+281. [Amtsblatt der Regierung zu Bromberg, 1833, s. 176](https://www.digitale-sammlungen.de/de/view/bsb10001681?page=184) — Ogłoszenie sądu w Kwidzynie z 6 II 1833 o licytacji dóbr Hammerstein z masy likwidacyjnej landrata Gerdesa. Odczyt ze skanu.

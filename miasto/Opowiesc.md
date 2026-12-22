@@ -2,7 +2,7 @@
 
 Czarne • Hammerstein | 1395–2026
 
-Tekst do czytania na głos · 65 rozdziałów · opracowanie z pomocą AI · 21 XII 2026
+Tekst do czytania na głos · 66 rozdziałów · opracowanie z pomocą AI · 21 XII 2026
 
 ## I. Miasto nad Czernicą
 
@@ -398,9 +398,9 @@ Książę mieszkał na poligonie, w baraku. Po południu chciał zapolować na j
 
 Już w pierwszych dniach się przeziębił. Po ćwiczeniach siedział w pokoju i nikogo nie przyjmował. Obsługiwał go Schröder, fryzjer z miasta, który sam służył kiedyś w przybocznych huzarach. W piątek trzynastego książę przeniósł się do Człuchowa i fryzjerowi kazano jechać za nim. Tego samego popołudnia odprawiono na kolej trumnę. Muszkieter Arens, przed wojskiem pocztylion, zmarł na biwaku. Zawieziono go w rodzinne strony, do Hanoweru.
 
-Dwa lata później do gazety trafił burmistrz. W maju tysiąc dziewięćset czternastego roku sąd w Chojnicach skazał Paula Kaatza na trzy miesiące więzienia za sprzeniewierzenie na urzędzie. Odwołał się. W grudniu, już w czasie wojny, doniesiono, że Sąd Rzeszy odwołanie oddalił. Ile pieniędzy brakowało, notatka nie podaje.
+Dwa lata później do gazety trafił burmistrz. W maju tysiąc dziewięćset czternastego roku sąd w Chojnicach skazał Paula Kaatza na trzy miesiące więzienia. Miał sobie wziąć pięćset marek odsetek, które powierzono mu dla sierocińca z fundacji von Manteuffel. Od dawna był zawieszony, a miastem zarządzał ktoś w zastępstwie. Kaatz się odwołał. Miasto nie czekało. W lipcu radni wysłali do Wejherowa komisję, żeby wypytać o tamtejszego sekretarza miejskiego. Nazywał się Wolwé. Opinie były dobre i wybrano go na dwanaście lat. Zanim objął urząd, wybuchła wojna. Szesnastego października landrat wprowadził go uroczyście w auli szkoły miejskiej. W grudniu doniesiono, że Sąd Rzeszy odwołanie Kaatza oddalił.
 
-_Źródła 148, 149, 150._
+_Źródła 148, 149, 150, 158, 164._
 
 ### 28. Ilu żołnierzy zmieści się w jednej rubryce (1887–1914)
 
@@ -410,9 +410,11 @@ Ile wojska było w Czarnem? Ktoś, kto pamięta przejazd kolumny przez miasto, b
 
 A teraz poszerzmy pole widzenia. W spisie kościelnym trzy lata później mamy przeszło pięć tysięcy ewangelików w całej parafii. Wśród nazw miejscowości i mniejszych osiedli znajduje się dość długi wyraz. Truppenübungsplatz. Plac ćwiczeń wojskowych. Miał osobne miejsce w geografii ludzi stąd. Przy ustalaniu siły garnizonu trzeba by jeszcze sprawdzić, które oddziały przyjeżdżały tylko na ćwiczenia i w jakich dniach. W tysiąc dziewięćset dwunastym roku prasa zapowiedziała, że część wojska zamieszka na poligonie na dłużej niż jedno lato. Przez dwa lata miało tam zabraknąć miejsca dla kawalerii i artylerii polowej przyjeżdżającej na ćwiczenia. Zwykła tabelka ludności niewiele tu pomoże.
 
+Z ludzi, którzy tym placem rządzili, jeden trafił do gazety z powodu wypadku. Pułkownik Menzel został komendantem w kwietniu tysiąc dziewięćsetnego roku. W listopadzie pojechał na polowanie z nagonką do nadleśnictwa Zanderbrück. Trafiły go oba śrutowe strzały z jego własnej strzelby. Zmarł w Hammerstein, najpewniej piętnastego listopada. Korespondent napisał, że przez te kilka miesięcy polubiła go cała ludność.
+
 Najlepiej będzie, jeśli położymy obok niej mapę. Przy mieście drobne prostokąty stoją blisko siebie, obrócone pod różnymi kątami, stosownie do biegu ulicy i kształtu parceli. Dalej uwagę zwracają całe szeregi długich budynków. Taki porządek da się zaprowadzić tam, gdzie jeden gospodarz od początku rozporządza dużą przestrzenią. Wojsko miało pod Czarnem i teren, i przygotowane do przyjęcia wielu ludzi zabudowania. Latem tysiąc dziewięćset czternastego roku gwałtownie wzrosło zapotrzebowanie na jedno i drugie.
 
-_Źródła 6, 3, 19, 24, 22, 77, 79, 86._
+_Źródła 6, 3, 19, 24, 22, 77, 79, 86, 162._
 
 ## IV. Miasto na pograniczu
 
@@ -476,7 +478,7 @@ Na tym się jednak nie skończyło. Trzy lata później w mleczarni pracował Ri
 
 Z ogłoszeń wiemy, co chciano sprzedać. Kto kupił i za ile, nie wiemy. Kilka miesięcy później do dawnego obozu zaczęły przyjeżdżać pociągi z ludźmi. Dla najmłodszych trzeba było ponad trzystu litrów mleka dziennie. To więcej, niż Pahl miał osiem lat wcześniej w całej mleczarni.
 
-_Źródła 151, 152, 153, 154, 155, 94._
+_Źródła 151, 152, 153, 154, 155, 94, 159._
 
 ### 33. Zima uchodźców (Zima 1929/1930)
 
@@ -604,13 +606,17 @@ Numer dwieście dziewięćdziesiąt siedem, Maria Bettin, położna. Dwieście t
 
 Cała sieć zajmuje w książce telefonicznej niespełna dwie kolumny. Sto dwadzieścia siedem wpisów, a w nich także gospodarze z Nadziejewa i innych okolicznych wsi. Można tę listę czytać jak spacer. Przy rynku apteka pod dwudziestym trzecim, obok hotel Pod Łabędziem, dalej drogeria i dentysta. Fryzjer Hoffmann, fotograf Schröder, drukarnia Döringa. Gustav Blum, właściciel mleczarni. Miejscowego browaru w spisie nie ma, jest za to skład browaru z Połczyna.
 
+Zachował się też spis z tysiąc dziewięćset czternastego roku. Był o połowę krótszy, miał sześćdziesiąt jeden wpisów. Browar w nim jest. Należał do F. Schülkego, stał przy Poststraße pod szóstym i miał numer sto czterdzieści jeden. Do mleczarza Hottera dzwoniło się pod siedemnasty. Kupiec Iwan Ruck z rynku miał czterdziestkę. Osiem lat wcześniej, w sierpniową niedzielę, spłonęła jego stodoła i cztery sąsiednie, wszystkie pełne zboża. Był to szósty większy pożar w tamtym roku.
+
+Niektórych ludzi znajdziemy w obu spisach. Doktor Barinowski był w książce przed pierwszą wojną i w czasie drugiej. W rzeźni wciąż urzędował weterynarz Draeske, choć nie wiemy, czy ten sam. Apteka miała kiedyś sto dwadzieścia pięć, teraz trzysta dwadzieścia pięć. Drogeria, sąd, stacja towarowa i kilka innych miejsc też dostały numer większy dokładnie o dwieście. Drukarza Franza Döringa w starym spisie brak, chociaż już w tysiąc osiemset dziewięćdziesiątym szóstym roku przyjmował ogłoszenia dla gazety z Grudziądza.
+
 Potem trzeba przeczytać nazwy ulic. Adolf-Hitler-Straße. Hindenburgstraße. Mackensenstraße. Constantin-Hierl-Straße, od człowieka, który kierował przymusową Służbą Pracy. Pod jednym numerem odbierał warsztat samochodowy Michalowskiego i partyjny oddział zmotoryzowany. Osobny telefon miała partyjna opieka społeczna.
 
 Wojsko łatwo znaleźć. Jest centrala garnizonu i dom oficerski na poligonie. Martha Hinz prowadziła tam kantynę i miała dwa numery. Jest też wpis obóz wspólny, kierownictwo. Nie wiemy, jaki to był obóz. Stalagu osobno nie wymieniono, choć za torami trzymano wtedy tysiące jeńców. Może dzwoniono do niego przez centralę garnizonu. Tego książka nie wyjaśnia.
 
-Najdłużej szuka się tych, których nie ma. W księdze adresowej sprzed pięćdziesięciu siedmiu lat był w mieście kupiec Wolf Hirsch. W tysiąc dziewięćsetnym roku mieszkał tu handlarz koni Tuchler. W książce telefonicznej nie ma ani jednego, ani drugiego nazwiska. Sam brak numeru niczego nie dowodzi, bo ludzie wyprowadzali się stąd już wcześniej. O tym, co stało się z niektórymi, była mowa kilka rozdziałów temu.
+Najdłużej szuka się tych, których nie ma. W księdze adresowej sprzed pięćdziesięciu siedmiu lat był w mieście kupiec Wolf Hirsch. W tysiąc dziewięćsetnym roku mieszkał tu handlarz koni Tuchler. W książce telefonicznej nie ma ani jednego, ani drugiego nazwiska. Nie ma też kupca Neusteina, handlarza zbożem Goldemanna ani Blumenthalów, którzy w tysiąc dziewięćset czternastym roku mieli telefony. Tartak Johannamühle należał wtedy do spółki Blumenthal. W nowym spisie jest przy nim nazwisko Rudolfa Förstera. Sam brak numeru niczego nie dowodzi, bo ludzie wyprowadzali się stąd już wcześniej. O tym, co stało się z niektórymi, była mowa kilka rozdziałów temu.
 
-_Źródła 156, 78, 84._
+_Źródła 156, 78, 84, 159, 160, 161._
 
 ### 42. Fotografia w portfelu (Jesień 1943)
 
@@ -682,13 +688,31 @@ Na noc dostawali przeważnie nieogrzewaną stodołę lub stajnię. Czasem spali 
 
 W końcu w Westertimke część ludzi spotkała tych kolegów, którym w styczniowy ranek kazano zostać w barakach. Oni opuścili Hammerstein dopiero osiemnastego lutego. Pierwszy etap ich podróży trwał zaledwie trzy dni. Dwudziestego ósmego kwietnia do Westertimke dotarli Brytyjczycy.
 
-Kiedy się spotkali, w samym Czarnem od blisko dwóch miesięcy nie było już niemieckiej władzy. O to, którego dokładnie dnia w lutym ustała, do dziś można się spierać.
+Kiedy się spotkali, w samym Czarnem od blisko dwóch miesięcy nie było już niemieckiej władzy.
 
 _Źródła 30, 29._
 
+### 47. Pierwsze masło od trzech tygodni (15–20 lutego 1945)
+
+W czwartek piętnastego lutego w Hammerstein można było kupić masło. Zapisała to kobieta, która od prawie czterech tygodni uciekała spod Bydgoszczy z dwojgiem dzieci i rodziną męża. Był to jej pierwszy taki zakup od trzech tygodni. Dwa dni wcześniej kazano im opuścić Debrzno, bo front został przerwany. Poprzednią noc przespali w Wyczechach. Wieś była prawie pusta. Spali w brudzie, na słomie.
+
+Jej dziennik wydrukowało po trzydziestu kilku latach zachodnioberlińskie pismo kobiece. Podpisano go Anita M. i tak go tu zostawiamy.
+
+Rodzina miała wóz, ale nie wiedziała, gdzie on jest. Woźnica pojechał z bagażami do Bobolic. W Hammerstein działał telefon, więc zadzwoniła tam w południe i jeszcze raz o ósmej wieczorem. Dowiedziała się, że był i już odjechał. W piątek pożyczyła rower i pojechała go szukać z powrotem do Debrzna. Miasto było wymarłe. Zniknęła nawet komendantura. W drodze powrotnej wojskowi nie chcieli jej wierzyć, bo Debrzno miało już leżeć za linią frontu.
+
+W sobotę stali na zmianę przy oknie. W południe woźnica wjechał na plac obok domu. W niedzielę mieli ruszać i nie ruszyli. Człowiek nie wie, co jest słuszne i dokąd właściwie ma iść, zapisała. Tego samego dnia Hammerstein opuszczali jeńcy, którym w styczniu kazano zostać. O obozie w zapiskach z tych dni nie ma ani słowa.
+
+Inna rodzina uciekinierów oddała im kartki żywnościowe na cały okres. Nie pytali, skąd ma ich tyle. W poniedziałek Anita M. poszła z nimi do sklepu i serce jej biło, ale nikt o nic nie zapytał. Woźnica zamienił dwa kucyki na ogiera, o którym nikt dobrze nie wiedział, czyj jest. We wtorek przyszła komisja, żeby konie wycenić. Trzeba było dopłacić dwieście marek.
+
+Wyjechali we wtorek dwudziestego lutego o jedenastej, w stronę Białego Boru. W mieście, które za sześć dni miało być zdobywane, komisja wyceniała jeszcze konie. Anita M. dotarła z dziećmi do matki i siostry w Holsztynie po miesiącu.
+
+Którego dokładnie dnia skończyła się w Hammerstein niemiecka władza, do dziś można się spierać.
+
+_Źródła 163, 30._
+
 ## VI. Powojenne adresy
 
-### 47. Dwie daty w lutym (26–27 lutego 1945)
+### 48. Dwie daty w lutym (26–27 lutego 1945)
 
 W numerze tygodnika Zbliżenia datowanym na dwudziesty szósty lutego tysiąc dziewięćset osiemdziesiątego pierwszego roku Wiktor Zybajło opisał wydarzenia sprzed trzydziestu sześciu lat. W jego relacji ranek dwudziestego szóstego lutego to początek walk o miasto. Jednostki radzieckiej dziewiętnastej armii drugiego Frontu Białoruskiego miały zamknąć Niemcom drogi odwrotu.
 
@@ -706,7 +730,7 @@ Zostawmy więc w kalendarzu oba dni. W miejskim programie opieki nad zabytkami s
 
 _Źródła 33, 34, 35, 29, 3, 101, 102, 157._
 
-### 48. Dziesięć dni ognia (26 lutego – 10 marca 1945)
+### 49. Dziesięć dni ognia (26 lutego – 10 marca 1945)
 
 Bitwa już się skończyła. Front poszedł dalej. Wtedy, pierwszego marca, miasto zaczęło się palić. Płonęło przez dziesięć dni. Tak zapisano w kronice parafialnej, z której skorzystał historyk Stefan Żurawski. Jeśli kronika się nie myli, wielu domów nie zniszczył szturm, lecz to, co nastąpiło po nim.
 
@@ -720,7 +744,7 @@ W końcu czerwca naliczono sześćdziesięciu trzech Polaków i tysiąc dwustu d
 
 _Źródła 102, 33._
 
-### 49. Kto przychodził na obiad (1945–1949)
+### 50. Kto przychodził na obiad (1945–1949)
 
 Jak mogło wyglądać spotkanie dawnych i nowych mieszkańców Czarnego? Zamiast zaczynać od zajmowania konkretnych domów, o których mamy za mało informacji, zajrzyjmy do dwóch stołówek. Razem miały wydawać siedemdziesiąt do osiemdziesięciu obiadów dziennie. Zybajło wymienia tych, którzy z nich korzystali. Kolejarze. Robotnicy. Pracownicy zarządu miasta. Milicjanci. Niemcy zatrudnieni przy porządkowaniu miasta i przy pracy w polu.
 
@@ -734,9 +758,9 @@ Zachował się ślad ich codziennej pracy. Pod numerem siedemdziesiątym trzecim
 
 _Źródła 33, 34, 3, 35, 102, 103._
 
-### 50. O jedenastej w browarze (1947–2001)
+### 51. O jedenastej w browarze (1947–2001)
 
-Właścicieli wzywa się do stawienia w browarze przy Pocztowej pod numerem szóstym. Dwudziestego czwartego listopada tysiąc dziewięćset pięćdziesiątego pierwszego roku, o jedenastej rano. Takie ogłoszenie wydrukował koszaliński dziennik urzędowy. Firma nosiła w nim jeszcze niemiecką nazwę, Brauerei Hammerstein. Wojna skończyła się sześć lat wcześniej. Nieobecność właściciela, zastrzegł urząd, nie wstrzyma spisywania protokołu.
+Właścicieli wzywa się do stawienia w browarze przy Pocztowej pod numerem szóstym. Dwudziestego czwartego listopada tysiąc dziewięćset pięćdziesiątego pierwszego roku, o jedenastej rano. Takie ogłoszenie wydrukował koszaliński dziennik urzędowy. Firma nosiła w nim jeszcze niemiecką nazwę, Brauerei Hammerstein. Wojna skończyła się sześć lat wcześniej. Nieobecność właściciela, zastrzegł urząd, nie wstrzyma spisywania protokołu. W tysiąc dziewięćset czternastym roku browar pod tym samym adresem należał do F. Schülkego.
 
 Z cegielnią zeszło jeszcze dłużej. W czerwcu tysiąc dziewięćset sześćdziesiątego drugiego roku wezwano jej właściciela, Alfreda Rocka. Miejsce zamieszkania nieznane. W książce telefonicznej sprzed dwudziestu lat właściciel cegielni nazywał się Albert Rook. Może to krewny, a może urząd przekręcił nazwisko. Cegielnia od dawna pracowała dla nowych gospodarzy. Papiery dopiero ją doganiały.
 
@@ -748,9 +772,9 @@ Pytanie o właścicieli wróciło po pół wieku. W dwa tysiące pierwszym roku 
 
 Wróćmy jednak do pierwszej jesieni po wojnie. Zanim ktokolwiek zaczął porządkować papiery, trzeba było kogoś posłać do pożaru, a dzieci do szkoły.
 
-_Źródła 128, 129, 102, 130, 131, 132, 156._
+_Źródła 128, 129, 102, 130, 131, 132, 156, 159._
 
-### 51. Trzydzieścioro dzieci na Szczecineckiej (23–29 września 1945)
+### 52. Trzydzieścioro dzieci na Szczecineckiej (23–29 września 1945)
 
 W ciągu jednego wrześniowego tygodnia wydarzyły się dwie rzeczy, które po latach próbuje się datować co do dnia. W niedzielę dwudziestego trzeciego września powstała Ochotnicza Straż Pożarna w Czarnem. W sobotę dwudziestego dziewiątego uroczyście otwarto szkołę. Trzeba było znaleźć wśród niewielkiej jeszcze grupy ludzi kogoś, kto podejmie się wyjechać do pożaru, i kogoś, komu w poniedziałek rano będzie można powierzyć dzieci.
 
@@ -764,7 +788,7 @@ Na początek było ich trzydzieścioro. Stefan Żurawski pisze tylko o osiemnaś
 
 _Źródła 6, 35, 36, 102, 140._
 
-### 52. Kino w sali gimnastycznej (1946–1973)
+### 53. Kino w sali gimnastycznej (1946–1973)
 
 W lipcu tysiąc dziewięćset czterdziestego szóstego roku wojsko radzieckie ewakuowało szpital. Szkołę przekazano w całości. W środku, jak zapamiętali przejmujący, nie było żadnych sprzętów. Wróciła do szkoły kuchnia. Na salę gimnastyczną trzeba było poczekać, bo tam wojsko urządziło sobie kino.
 
@@ -780,7 +804,7 @@ W tym czasie dwa razy zmieniła się administracyjna mapa okolicy. Najpierw poł
 
 _Źródła 36, 39, 40._
 
-### 53. Pierwsze mieszkanki pałacu (1958–2010)
+### 54. Pierwsze mieszkanki pałacu (1958–2010)
 
 Z Parkowej niedaleko znowu do historii zamku. Tylko że tym razem najwięcej opowiedzą nam o niej ludzie, którzy musieli posprzątać pałac. W czwartek dwudziestego pierwszego sierpnia tysiąc dziewięćset pięćdziesiątego ósmego roku do pracy przystąpiły siostry franciszkanki. Dom miał w niedługim czasie przyjąć pierwsze mieszkanki.
 
@@ -794,7 +818,7 @@ Kiedy przyjdzie się tu z dawną pocztówką szukać właściwego miejsca do zro
 
 _Źródła 37, 3._
 
-### 54. Ile znaczy liczba na kamieniu (1946–2022)
+### 55. Ile znaczy liczba na kamieniu (1946–2022)
 
 W październiku tysiąc dziewięćset sześćdziesiątego ósmego roku czytelnicy gazety w Trieście dowiedzieli się o lesie pod Czarnem. Polska komisja badająca zbrodnie nazistowskie ogłosiła, że znalazła w nim masowe groby. Naliczono w nich ponad czterdzieści tysięcy ciał. Blaszek z numerami nie znaleziono. Miejsce wskazał rolnik Antoni Rudziński. W czasie wojny pracował w pobliżu jako robotnik przymusowy. Widział, jak grupy ludzi wchodzą pod strażą do lasu i nie wracają. Widział też ciężarówki z ciałami.
 
@@ -810,7 +834,7 @@ Nie znaczy to, że cmentarz jest pusty. Szukano obok niego. Można wątpić w li
 
 _Źródła 133, 134, 135, 136, 98, 100, 102._
 
-### 55. Za bramą dawnego terenu wojskowego (Od 1958 roku)
+### 56. Za bramą dawnego terenu wojskowego (Od 1958 roku)
 
 W tym samym roku, w którym franciszkanki zaczęły pracę w pałacu, na dawnym terenie wojskowym utworzono Ośrodek Pracy dla Więźniów Pierwszej Klasy. Podlegał Centralnemu Więzieniu w Koszalinie. Od tego roku Służba Więzienna liczy historię dzisiejszego Zakładu Karnego w Czarnem.
 
@@ -822,7 +846,7 @@ Po sześćdziesięciu latach istnienia zakładu podczas jubileuszu w czerwcu dwa
 
 _Źródła 38, 6, 3._
 
-### 56. Ćwiczenia, których nie było (Listopad 1982 – luty 1983)
+### 57. Ćwiczenia, których nie było (Listopad 1982 – luty 1983)
 
 Siedem lat przed tamtym grudniem w Czarnem zamknięto jeszcze innych ludzi. Nie w więzieniu, lecz w koszarach. W listopadzie osiemdziesiątego drugiego roku pod bramę dwudziestego ósmego Pułku Czołgów zjechali mężczyźni między innymi z Lublina, Białegostoku, Warszawy i Kielc. Mieli w ręku wezwania na trzymiesięczne ćwiczenia wojskowe. Jeden z nich bał się, że wcielą go do ZOMO. Odetchnął, gdy zobaczył, że przyjechali sami związkowcy.
 
@@ -838,7 +862,7 @@ Kadra pułku, czytamy w opracowaniu o tych obozach, nie była im niechętna. Wyk
 
 _Źródła 137, 138, 139._
 
-### 57. Pięćdziesiąt złotych za godzinę (1985–2004)
+### 58. Pięćdziesiąt złotych za godzinę (1985–2004)
 
 Zanim przyjdzie grudzień osiemdziesiątego dziewiątego roku, zajrzyjmy do rubryki ogłoszeń Głosu Pomorza. We wrześniu osiemdziesiątego piątego roku jedno z przedsiębiorstw w Czarnem poszukiwało ludzi, od których za kilka tygodni miało zależeć, czy w budynkach będzie ciepło. Potrzebni byli palacze kotłów centralnego ogrzewania. Do pracy zmianowej. Z uprawnieniami.
 
@@ -854,7 +878,7 @@ _Źródła 41, 42, 52, 51._
 
 ## VII. Grudzień za murami
 
-### 58. W oczekiwaniu na wiadomości (Czerwiec – 7 grudnia 1989)
+### 59. W oczekiwaniu na wiadomości (Czerwiec – 7 grudnia 1989)
 
 Wróćmy do czwartku siódmego grudnia tysiąc dziewięćset osiemdziesiątego dziewiątego roku. Żeby zrozumieć, dlaczego tylu ludzi czekało wtedy na wiadomości z Warszawy, trzeba przypomnieć sobie, co przez ostatnie pół roku można było zobaczyć w telewizji.
 
@@ -870,7 +894,7 @@ W czwartek po południu telewizja przekazała wiadomość o tym, co uchwalono. S
 
 _Źródła 43, 48, 47, 49, 104._
 
-### 59. Trzy dni w Czarnem (7–9 grudnia 1989)
+### 60. Trzy dni w Czarnem (7–9 grudnia 1989)
 
 W zakładzie przebywało około półtora tysiąca osób. Kiedy mówimy, że więźniowie przejęli kontrolę nad budynkami, łatwo pomyśleć o całym tym tłumie jak o jednej grupie. Tymczasem w zbiorowości, w której jedni wyłamywali drzwi, inni musieli się zastanawiać, gdzie przed nimi uciec. Po wycofaniu się funkcjonariuszy z zajętej części zakładu ludzie zagrożeni przez współwięźniów zostali z nimi wewnątrz murów.
 
@@ -886,7 +910,7 @@ W opracowaniu Natalii Stankowskiej dotyczącym więziennictwa w latach przemian 
 
 _Źródła 48, 44, 46, 50, 105, 109, 110._
 
-### 60. Cztery, siedem, sześć (Grudzień 1989 – grudzień 1990)
+### 61. Cztery, siedem, sześć (Grudzień 1989 – grudzień 1990)
 
 W sobotę, jeszcze przed szturmem, który zaczął się po jedenastej, w kioskach leżał Głos Pomorza z wiadomością o czterech ofiarach śmiertelnych. W poniedziałek ta sama gazeta pisała o siedmiu zabitych. We wtorek o sześciu. W piątek podała prawdopodobne wyjaśnienie. Różne grupy natknęły się na te same zwłoki i przez radio wyszły z tego trzy ofiary zamiast jednej. Sześć. Ta liczba już się nie zmieni.
 
@@ -900,7 +924,7 @@ Zabrakło ich na dobre. Dwudziestego trzeciego grudnia tysiąc dziewięćset dzi
 
 _Źródła 104, 105, 106, 44, 107, 108, 110, 48._
 
-### 61. 2507 świadków (1993–2005)
+### 62. 2507 świadków (1993–2005)
 
 Osobna sprawa dotyczyła tego, co działo się, kiedy bunt był już stłumiony. Więźniów bito na terenie zakładu i podczas przewożenia do innych więzień. Nazywało się to ścieżką zdrowia. Człowiek musiał przejść między dwoma szeregami funkcjonariuszy z pałkami. Dwudziestego drugiego marca tysiąc dziewięćset dziewięćdziesiątego trzeciego roku do sądu w Człuchowie wpłynął akt oskarżenia przeciwko czterdziestu czterem funkcjonariuszom Służby Więziennej.
 
@@ -914,7 +938,7 @@ Czwartego stycznia dwa tysiące piątego roku sąd umorzył sprawę ostatnich pi
 
 _Źródła 111, 112, 114, 115, 113, 45._
 
-### 62. Kto stał za kamerą (1989–2026)
+### 63. Kto stał za kamerą (1989–2026)
 
 Wróćmy z sądu do pierwszych dni i do ludzi, którzy próbowali je zapisać. W piątek piętnastego grudnia, niecały tydzień po zakończeniu buntu, czytelnik Głosu Pomorza mógł otworzyć gazetę na trzeciej stronie i znaleźć kalendarium dramatu. Podpisał je Ireneusz Wojtkiewicz. Na sąsiedniej stronie gazeta informowała o postępowaniu. Niewiele czasu minęło od wydarzeń. Można było pytać ludzi, którzy właśnie wrócili z zakładu, oglądać skalę zniszczeń, zbierać pierwsze wiadomości ze szpitali. Na wyniki śledztw było za wcześnie.
 
@@ -930,7 +954,7 @@ _Źródła 44, 45, 50, 49, 116._
 
 ## VIII. Powrót na przejazd
 
-### 63. Kto zostaje w mieście (1994–2025)
+### 64. Kto zostaje w mieście (1994–2025)
 
 Wróćmy na przejazd w kierunku Sokola. Jest koniec marca dziewięćdziesiątego czwartego roku. Można sobie wyobrazić człowieka, który jedzie stąd pierwszy raz do pracy w innym mieście. W jego kieszeni leży bilet. W domu zostali ludzie, którzy zapytają go wieczorem, czy dobrze trafił, czy praca jest na dłużej i czy z pociągu daleko trzeba iść pieszo.
 
@@ -944,7 +968,7 @@ Dopiero teraz widać, dlaczego w starym pruskim spisie tyle czasu poświęciliś
 
 _Źródła 51, 6, 3, 53, 54._
 
-### 64. Sześćset lat i telefon na korbkę (1995–1998)
+### 65. Sześćset lat i telefon na korbkę (1995–1998)
 
 Ponad rok po tamtym marcu, w czerwcu tysiąc dziewięćset dziewięćdziesiątego piątego roku, miasto obchodziło sześćsetne urodziny. Odnowiono elewacje, pomalowano krawężniki. Przyjechał marszałek Sejmu Józef Zych i dostał honorowe obywatelstwo. Strażacy odebrali nowy sztandar. W pałacu, w którym mieści się dom pomocy, historycy wygłosili referaty. Takiej widowni, zapewniała gazeta, w amfiteatrze nigdy dotąd nie było. Na koniec strzelały sztuczne ognie.
 
@@ -960,7 +984,7 @@ W jubileuszowej gazetce ktoś zauważył z żalem, że miasto nie doczekało si�
 
 _Źródła 140, 102, 141, 142._
 
-### 65. Po podniesieniu szlabanu (Do 21 grudnia 2026)
+### 66. Po podniesieniu szlabanu (Do 21 grudnia 2026)
 
 Dworcowa, Kolejowa, Południowa i Strzelecka. Można by z tych nazw ułożyć trasę na zakończenie spaceru. W sierpniu dwa tysiące dwudziestego szóstego roku burmistrz Piotr Zabrocki mówił w lokalnym radiu o pozyskaniu na prace przy tych czterech ulicach ponad trzydziestu trzech milionów złotych dofinansowania. W zapowiedzi pojawił się rok dwa tysiące dwudziesty dziewiąty. Na wiadomość o tym, jak ostatecznie będą wyglądać ulice po zakończeniu prac, musimy jeszcze poczekać.
 
@@ -1276,7 +1300,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 149. [„Die Presse” (Toruń) nr 218 z 17 IX 1912 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_218_166716) — Drugi arkusz, „Vom Manöver in Westpreußen”. Wyjazd następcy tronu, fryzjer Schröder, śmierć muszkietera Arensa. Odczyt ze skanu.
 
-150. [„Die Presse” (Toruń) nr 293 z 15 XII 1914 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852) — Drugi arkusz, notatka z Hammersteinu z 9 XII. Wyrok na burmistrza Paula Kaatza i oddalenie rewizji. Znamy tylko tę notatkę, nie akta sprawy. Odczyt ze skanu.
+150. [„Die Presse” (Toruń) nr 293 z 15 XII 1914 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_293_168852) — Drugi arkusz, notatka z Hammersteinu z 9 XII. Wyrok na burmistrza Paula Kaatza i oddalenie rewizji. O samym procesie zob. nr 114 z 16 V. Akt sprawy nie widzieliśmy. Odczyt ze skanu.
 
 151. [„Der Gesellige” (Grudziądz) nr 127 z 2 VI 1900 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_127_260234) — Ogłoszenie nr 8835. Mleczarnia parowa z serowarnią w Hammersteinie szuka ucznia. Odczyt ze skanu.
 
@@ -1291,3 +1315,17 @@ _Źródła 55, 56, 57, 51, 1, 29._
 156. [Reichs-Telefonbuch 1942, t. III, sieć Hammerstein](https://archive.org/details/rtb-1-aach-berlichingen) — S. 1043–1044, w zbiorze plik Drachhausen–Kaprun. Spis obejmuje także okoliczne wsie. Policzono 127 wpisów. Odczyt ze skanu.
 
 157. [A. S. Zawjałow, T. J. Kaladin, Wschodniopomorska operacja zaczepna](http://militera.lib.ru/h/zavialov_kalyadin/04.html) — Moskwa 1960, rozdz. 4, s. 118–120. Natarcie 577. pułku strzelców na Hammerstein 26 II 1945. Radzieckie opracowanie wojskowe, bez słowa o niemieckich mieszkańcach. Czytano przepisany tekst w serwisie Militera, nie skan.
+
+158. [„Die Presse” (Toruń) nr 172, 179 i 248 z 1914 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_248_168806) — Notatki z Hammersteinu z 21 VII, 31 VII i 16 X. Kandydatura, wybór i wprowadzenie na urząd burmistrza Wolwé z Wejherowa. W nr 179 nazwisko wydrukowano jako Wulwee. O poprzedniku nie ma tam słowa. Odsyłacz prowadzi do nr 248. Odczyt ze skanu.
+
+159. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n130/mode/1up) — S. 87, sieć Hammerstein, Kreis Schlochau. Spis obejmuje także okolicę. Policzono 61 wpisów. Odczyt ze skanu.
+
+160. [„Der Gesellige” (Grudziądz) nr 300 z 22 XII 1896 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_300_257868) — Wykaz miejsc, w których przyjmowano ogłoszenia. Hammerstein: Franz Döring, drukarnia. Odczyt ze skanu.
+
+161. [„Thorner Zeitung” nr 190 z 16 VIII 1906 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592333) — Notatka z Hammersteinu z 14 VIII. Pożar pięciu stodół w niedzielę 12 VIII. Odczyt ze skanu.
+
+162. [„Danziger Neueste Nachrichten” nr 270 z 1900 r.](https://archive.org/details/pbc.gda.pl.X_533_2_1900_nr270_108110) — Notatka z Hammersteinu z 15 XI. Śmierć komendanta poligonu, pułkownika Menzla. Odczyt ze skanu.
+
+163. [Anita M., „Wieder ein verlorener Tag”, dziennik ucieczki, 1945](https://archive.org/details/courage_202505/courage_sh03/page/n37/mode/1up) — „Courage” (Berlin Zachodni), Sonderheft 3, „Alltag im 2. Weltkrieg”, s. 32–43, o Hammersteinie s. 38–39. Zeszyt bez daty, najpewniej z końca 1980 r. Autorka podpisana tak jak w druku. Odczyt ze skanu.
+
+164. [„Die Presse” (Toruń) nr 114 z 16 V 1914 r.](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_114_168663) — Korespondencja z Chojnic z 12 V. Proces burmistrza Kaatza: 500 marek odsetek fundacji sierocińca von Manteuffel, zawieszenie w urzędzie, wyrok. Odczyt ze skanu.

@@ -46,7 +46,7 @@
 .grants h3{font-size:25px}
 .grants .what p{font-size:14.5px;color:#565b50;margin-top:4px;line-height:1.45}
 .meter{display:flex;align-items:center;gap:10px}
-.meter span{height:16px;border-radius:3px;background:var(--pine);flex:0 1 auto;min-width:2px}
+.meter span{height:16px;border-radius:3px;background:var(--pine);flex:none;min-width:2px}
 .grants .r .meter span{background:var(--ochre)}
 .meter b{font-size:16px;flex:none}
 .grants .desc{font:15px/1.5 var(--reading);color:#383f36}
@@ -59,7 +59,11 @@
 .sub tbody th{width:24%}
 .sub tbody td:nth-child(2){white-space:nowrap;font-weight:700}
 #majatki tbody td:nth-child(2){font-weight:400}
+#ludnosc table{table-layout:fixed}#ludnosc tbody td:nth-child(2){font-weight:400}
 #majatki tbody td:nth-child(3){white-space:nowrap;font-weight:700}
+.bar{display:flex;align-items:center;gap:9px;min-width:0}
+.bar i{display:block;height:12px;border-radius:0 4px 4px 0;background:var(--pine);flex:none;min-width:2px}
+.bar b{flex:none;font-weight:400;font-variant-numeric:tabular-nums}
 .rail li{display:grid;grid-template-columns:150px 1fr auto;gap:20px;padding:15px 0;border-top:1px solid var(--line);align-items:baseline}
 .rail b{font:700 22px/1.2 var(--display)}
 .rail p{font:16px/1.55 var(--reading);color:#383f36}
@@ -79,6 +83,7 @@
 .sub tbody th,.sub tbody td{border:0;padding:2px 0;white-space:normal!important}
 .sub tbody th{font:700 23px/1.25 var(--display);margin-bottom:4px}
 .sub tbody td:before{content:attr(data-l) ": ";font-weight:400;color:var(--muted)}
+#ludnosc tbody td{display:grid;grid-template-columns:52px 1fr;align-items:center}
 .rail li{grid-template-columns:1fr auto;gap:3px 14px}.rail p{grid-column:1/-1;grid-row:2}
 .findings{padding-left:16px}}
 @media print{.sub .search,.filterinfo,.jump{display:none!important}.surnames,.singles{columns:2}}

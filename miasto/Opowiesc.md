@@ -564,7 +564,7 @@ Pomaga to przy datowaniu starych fotografii. Zdjęcie, na którym widać ten bud
 
 _Źródła 18, 36, 27, 188._
 
-### 34. Milion za zamek i pieniądze na poligon (Luty – marzec 1884)
+### 34. Milion za zamek i pieniądze na poligon (1874–1906)
 
 Dwudziestego czwartego czerwca tysiąc osiemset siedemdziesiątego czwartego roku gdańska gazeta podała, że Hammerstein, około trzydziestu tysięcy mórg, kupił pan von Buchwald. Cena przekraczała dwa miliony marek. Nabywca chciał zadbać o lasy, ostatnio bardzo zniszczone. Niecały miesiąc później folwarki sprzedawano już w imieniu następnego właściciela. Nazywał się Carstenn i budował pod Berlinem eleganckie dzielnice willowe.
 
@@ -632,7 +632,7 @@ Nad Gwdą stał spalony młyn. Został po nim dobry spadek wody. Dwudziestego tr
 
 Nowa firma potrzebowała pewnego odbiorcy. Znalazła go w Hammerstein. Miasto zobowiązało się, że przez dwadzieścia lat będzie brało prąd z tej elektrowni. Ile miało płacić, autor, który opisał umowę, nie podał.
 
-Pierwsze znane nam liczby o sprzedaży prądu są z tysiąc dziewięćset czwartego roku. Kiedy elektrownia ruszyła, źródła podają różnie. Linie szły na drewnianych słupach, co jakieś czterdzieści metrów. Transformatory wieszano na słupach albo stawiano w małych murowanych domkach. Do młócenia były w polu osobne słupy, do których podłączało się maszynę.
+Pierwsze znane nam liczby o sprzedaży prądu są z tysiąc dziewięćset czwartego roku. Według pisma elektrotechnicznego z tysiąc dziewięćset ósmego roku elektrownia ruszyła pierwszego stycznia tysiąc dziewięćset czwartego. Linie szły na drewnianych słupach, co jakieś czterdzieści metrów. Transformatory wieszano na słupach albo stawiano w małych murowanych domkach. Do młócenia były w polu osobne słupy, do których podłączało się maszynę.
 
 Plan sieci z pierwszego lipca tysiąc dziewięćset szóstego roku pokazuje w mieście dwa transformatory po pięćdziesiąt kilowatów. Trzeci, najmniejszy, jest przy dworcu. Czwarty stoi przy obozie barakowym na poligonie. Kiedy dokładnie zaświeciło się pierwsze okno, nie wiemy. Plan nie mówi też, w ilu domach była żarówka.
 
@@ -1110,7 +1110,7 @@ Było wtedy piętnaście zwykłych sal lekcyjnych i sześć specjalnych. Oddzia�
 
 Od końca lat pięćdziesiątych w szkole uczyli się też dorośli. Zajęcia liceum dla pracujących prowadzili nauczyciele z Człuchowa. Chodzili na nie żołnierze i pracownicy jednostek wojskowych.
 
-Miasto miało obsługiwać także wsie. W kwietniu tysiąc dziewięćset sześćdziesiątego siódmego roku wojewódzcy planiści zaliczyli Czarne do ośrodków, w których warto budować urządzenia dla szerszej okolicy. W pobliżu wybrali jeszcze dwie wsie z mniejszym zestawem usług, Wyczechy i Domisław. Wiosną następnego roku ogłoszono, że urząd stanu cywilnego w Czarnem obejmuje miasto oraz gromady Sierpowo i Wyczechy. Gromada była wtedy najmniejszą jednostką administracji na wsi.
+Miasto miało obsługiwać także wsie. W kwietniu tysiąc dziewięćset sześćdziesiątego siódmego roku wojewódzcy planiści zaliczyli Czarne do ośrodków, w których warto budować urządzenia dla szerszej okolicy. W pobliżu wybrali jeszcze dwie wsie z mniejszym zestawem usług, Wyczechy i Domisław. Urząd stanu cywilnego w Czarnem od pierwszego stycznia sześćdziesiątego roku miał obejmować miasto oraz gromady Sierpowo i Wyczechy. Wiosną sześćdziesiątego ósmego ogłoszono to ponownie. Gromada była wtedy najmniejszą jednostką administracji na wsi.
 
 W tym czasie dwa razy zmieniła się administracyjna mapa okolicy. We wrześniu tysiąc dziewięćset siedemdziesiątego pierwszego roku uchwalono połączenie gromad Sierpowo i Wyczechy w gromadę Czarne. W grudniu następnego roku w uchwale o gminach zapisano nazwy sołectw nowej gminy Czarne. Rok później w nazwie szkoły pojawiło się słowo gminna. Zmieniła się także rada. W sześćdziesiątym dziewiątym roku miejska miała dwudziestu pięciu członków. Jesienią siedemdziesiątego trzeciego roku miastu i gminie wyznaczono już jedną, wspólną. Miały w niej zasiadać trzydzieści dwie osoby.
 
@@ -1140,7 +1140,7 @@ _Źródła 35, 102, 6._
 
 Po śmierci proboszcza Franciszka Rissa parafię prowadził dotychczasowy wikary, Alojzy Körner. To on odprawił mszę na otwarcie polskiej szkoły. W tysiąc dziewięćset czterdziestym siódmym roku urząd bezpieczeństwa i milicja zmusiły go do wyjazdu do Niemiec. Parafianie poprosili o nowego księdza. Przyjechał Teodor Jankowiak, a po dwóch miesiącach zastąpił go Edmund Malich.
 
-Do pierwszej komunii w czterdziestym szóstym roku przystąpiło dwadzieścioro siedmioro dzieci. Dwa lata później biskup Edmund Nowicki bierzmował sześćset dwadzieścia dziewięć osób. Miasto miało wtedy niewiele ponad dziewięciuset mieszkańców, ale parafia obejmowała także okoliczne wsie. Kościoły filialne były w Międzyborzu, Raciniewie, Radziejowie i Sierpowie.
+Do pierwszej komunii w czterdziestym szóstym roku przystąpiło dwadzieścioro siedmioro dzieci. Dwa lata później biskup Edmund Nowicki bierzmował sześćset dwadzieścia dziewięć osób. Miasto miało wtedy niewiele ponad dziewięciuset mieszkańców, ale parafia obejmowała także okoliczne wsie. Jako kościoły filialne Stefan Żurawski wymienia Międzybórz, Raciniewo, Radziejowo i Sierpowo. Sierpowo inne źródła łączą w tych latach z parafią w Uniechowie.
 
 Trzydziestego kwietnia pięćdziesiątego pierwszego roku zakazano nauki religii w szkole. Życie parafii zamknęło się w kościele. W listopadzie urządzono w nim koncert organowy, potem były wieczory kolęd. W lipcu pięćdziesiątego czwartego roku przyjechały siostry ze Zgromadzenia Najświętszego Serca Pana Jezusa. Uczyły religii i dbały o wystrój kościoła. Do szkoły religia wróciła w październiku pięćdziesiątego szóstego roku, po zmianie władzy w kraju. Na jak długo, Stefan Żurawski nie pisze.
 
@@ -1258,7 +1258,7 @@ _Źródła 244, 245, 240, 241, 242, 243._
 
 ### 77. Bloki, wodociąg i kolejka po mieszkanie (1945–1992)
 
-Polskie władze przejęły miasto zniszczone mniej więcej w czterdziestu procentach. Nie było wodociągu ani kanalizacji. Najpierw zabezpieczano i naprawiano domy, które wymagały niewiele pracy, a ruiny rozbierano. Sprzedano i wywieziono ponad czterysta siedemdziesiąt cztery tysiące cegieł i siedem i pół tysiąca dachówek. W tysiąc dziewięćset pięćdziesiątym roku w Czarnem było dwieście pięćdziesiąt pięć mieszkań. Po dwudziestu latach już tysiąc dwadzieścia siedem.
+Polskie władze przejęły miasto zniszczone mniej więcej w czterdziestu procentach. Nie było wodociągu ani kanalizacji. Najpierw zabezpieczano i naprawiano domy, które wymagały niewiele pracy, a ruiny rozbierano. Cegły i siedem i pół tysiąca dachówek sprzedano i wywieziono. W tysiąc dziewięćset pięćdziesiątym roku w Czarnem było dwieście pięćdziesiąt pięć mieszkań. Po dwudziestu latach już tysiąc dwadzieścia siedem.
 
 W sześćdziesiątym roku jedynym udogodnieniem w domach był prąd. W sześćdziesiątym piątym rada zabiegała o wodociąg i kanalizację. Bez nich trudno było budować bloki. Władze województwa w Koszalinie tych starań nie poparły. W siedemdziesiątym roku cała sieć kanalizacyjna miała niecałe półtora kilometra. Z dwudziestu jeden kilometrów jezdni ulepszoną nawierzchnię miały niecałe cztery.
 
@@ -1478,7 +1478,7 @@ Odpowiedzi wojewody nie znamy. Nie wiemy też, czy pociąg się zatrzymywał ani
 
 _Źródła 266, 275, 274._
 
-### 91. Sześćset lat i telefon na korbkę (1995–1998)
+### 91. Sześćset lat i telefon na korbkę (1995–2026)
 
 W czerwcu tysiąc dziewięćset dziewięćdziesiątego piątego roku miasto obchodziło sześćsetne urodziny. Odnowiono elewacje, pomalowano krawężniki. Przyjechał marszałek Sejmu Józef Zych i dostał honorowe obywatelstwo. Strażacy odebrali nowy sztandar. W pałacu, w którym mieści się dom pomocy, historycy wygłosili referaty. Takiej widowni, zapewniała gazeta, w amfiteatrze nigdy dotąd nie było. Na koniec strzelały sztuczne ognie.
 

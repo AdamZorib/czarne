@@ -8,6 +8,7 @@ Balkow
 Balso
 Bartelsche
 Bartz
+Becker # Płatnik z Wyczech w 1570 roku i osoby z XX wieku. Pokrewieństwa nic nie dowodzi.
 Beer # Ród z podania o przywileju Bińcza i rodzina garbarza z Czarnego. Nic nie wskazuje na związek między nimi.
 Behling
 Behlke
@@ -19,6 +20,7 @@ Berg !Raciniewo !Czarne !Bińcze !Biernatka !Wyczechy !Łoża !Krzemieniewo !Dom
 Bernkows
 Bernsten
 Betner
+Beyer !Bińcze !Krzemieniewo
 Bleck
 Blum
 Bohnstedt
@@ -63,6 +65,7 @@ Ehrenwerth
 Ephraim
 Eymann
 Fabricius # Joachim w 1591 roku został pastorem Domisławia i Nadziejewa. Johann z Bińcza działał ponad sześćdziesiąt lat później.
+Fahrenheid
 Fetkenauer
 Feuerbach
 Flehmer
@@ -92,6 +95,7 @@ Hartwich
 Hass
 Heise !Bińcze
 Heller
+Hertzberg
 Hinte, Kinte|Hinte|Kinte
 Hinz
 Hirsch # Dwaj różni ludzie: kupiec z Czarnego i pośrednik w handlu ziemią spoza okolicy.
@@ -101,6 +105,7 @@ Hollatz
 Holtz
 Holzenbach
 Hoppa
+Hoppe
 Hotter
 Hutt
 Ingwer
@@ -123,6 +128,7 @@ Kohlmeier
 Kollin
 Konarski|Konarsk|Konarsc
 Konig, König|Konig|König
+Kopischke
 Kopke
 Korthals
 Kramm
@@ -167,13 +173,16 @@ Petzin
 Pfefferkorn
 Pich
 Polnitz, von|Polnitz
+Pommerening
 Priebe
 Przytarski|Przytarsk|Przytarsc
 Przywidzki|Przywidzk|Przycvidsk
 Pukall
 Puttkammer
 Putzwaldt
+Raddatz
 Ramel
+Raschke
 Raytz
 Reddies # Gospodarz przy hucie w 1896 roku i właściciel gospody w Bińczu w 1942 roku. Czy to jedna rodzina, nie wiemy.
 Rehbronn
@@ -205,6 +214,7 @@ Schütz
 Semcro, Simero|Semcro|Simero
 Semerau
 Semronn
+Sengpiel
 Senkpiel
 Sommer
 Somnitz
@@ -238,6 +248,7 @@ Wernick
 Wiese
 Wilckens, Wilkens|Wilckens|Wilkens
 Willisen, Willissen|Willisen|Willissen
+Winter|Winterów|Winterow|Winterami # Właściciele części Bińcza w XVI wieku.
 Wohlgemuth
 Zabel
 Zart

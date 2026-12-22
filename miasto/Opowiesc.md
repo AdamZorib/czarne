@@ -276,13 +276,17 @@ Opisał to Johann Friedrich Goldbeck w wielkiej topografii Prus. Cech miał wła
 
 W tej samej książce znajdziemy dalszy ciąg historii Aleksandra Unruha. Po rozbiorze w zamku urządzono urząd królewskich dóbr. Dawny starosta umiał jednak udowodnić, że część majątku kupił za własne pieniądze. W tysiąc siedemset osiemdziesiątym siódmym roku król mu ją oddał, razem z zamkiem.
 
+Kilka stron dalej Goldbeck wylicza, co należało do tych dóbr. Siedemnaście miejscowości i sto dwadzieścia trzy dymy, czyli zamieszkane domostwa. Są tam grunt zamkowy i folwark, wsie Sokole i Nadziejewo, a do tego małe nowe osady, na przykład Eschenriege, Faulwiese i Fernheide. Osobno wymienia Domisław, który miał tego samego właściciela. Dawna królewska domena stała się prywatnym majątkiem hrabiego. W wykazie miejscowości z tej samej książki Sokole i Nadziejewo są jednak nadal wsiami królewskimi. Skąd ta różnica, nie wiemy.
+
+Podział na miasto i majątek widać też w słowniku miejscowości z tysiąc osiemset dwudziestego pierwszego roku. Miasto ma w nim tysiąc dwustu sześćdziesięciu trzech mieszkańców i dwa kościoły parafialne. Osobny wiersz dostał majątek zamkowy, w którym mieszkało sto sześćdziesiąt jeden osób.
+
 Dwadzieścia lat później inny urzędnik wydrukował tabelę wszystkich miast tej części Prus. Przy Hammerstein w rubryce kotłów do pędzenia wódki stoi dziewiętnaście. W Gdańsku, trzydzieści razy większym, osiemnaście. Do tego sto dwadzieścia trzy domy z prawem warzenia piwa. Nie znaczy to, że w każdym warzono. Pokazuje jednak, o co przed rozbiorem toczył się spór ze starostą.
 
 Potem sukno zaczęło przegrywać. W tysiąc osiemset drugim roku pracowało jeszcze pięćdziesiąt warsztatów. Autor opisu Prus z lat trzydziestych tego stulecia pisze, że rzemiosło, tak jak w sąsiednich miasteczkach, bardzo podupadło. Przyczyny nie podaje. Zajrzyjmy na koniec do książki adresowej z tysiąc osiemset osiemdziesiątego piątego roku. Są w niej trzej kupcy handlujący suknem i dwie farbiarnie. Jest piwowar Gutzmann i drukarz Zorl. Sukiennika nie ma żadnego. Książka mogła kogoś pominąć, ale pięćdziesięciu czterech mistrzów trudno przeoczyć.
 
 Między sklepem z galanterią a handlarzem szkła wpisano w niej jeszcze garbarza. Nazywał się Jacob Beer. O nim samym prawie nic nie wiemy, za to o jednym z jego synów będzie w tej opowieści osobny rozdział. Tymczasem miasteczko, w którym zamilkły krosna, czekało na kolej. Zanim przyjechał pierwszy pociąg, niektórzy zdążyli zmienić wyznanie, a inni wyjechać za ocean.
 
-_Źródła 120, 121, 122, 78, 7._
+_Źródła 120, 121, 122, 78, 7, 185, 186._
 
 ### 20. Chrzest przy księżycu (1842–1867)
 
@@ -1449,3 +1453,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 183. [The New York Times, 30 VII 1881, s. 1](https://archive.org/details/sim_new-york-times_1881-07-30_30_9327) — Depesza z Berlina z 29 VII o nocnych demonstracjach w Hammersteinie. Odczyt ze skanu.
 
 184. [The New York Times, 29 XI i 4 XII 1929, depesze z Hammersteinu](https://archive.org/details/sim_new-york-times_1929-11-29_79_26242_0) — Przygotowanie baraków dla uchodźców i przyjazd pierwszej grupy. Odnośnik w tytule prowadzi do numeru z 29 XI. [Numer z 4 XII](https://archive.org/details/sim_new-york-times_1929-12-04_79_26247/page/n12). Odczyt ze skanu.
+
+185. [Johann Friedrich Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. II, s. 77](https://archive.org/details/10000859bsb/page/n92/mode/1up) — Marienwerder 1789, część opisowa, punkt 5: dobra hamersztyńskie hrabiego Unruha. Inaczej w wykazie miejscowości tej samej książki: na s. 52 i 74 Sokole i Nadziejewo to jeszcze wsie królewskie. Odczyt ze skanu.
+
+186. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des preussischen Staats, t. 2](https://archive.org/details/10000946bsb/page/n136/mode/1up) — Halle 1821, s. 131, poz. 791 (miasto, 1263 mieszkańców, dwa kościoły parafialne) i poz. 792 (majątek zamkowy, 161 mieszkańców). Odczyt ze skanu.

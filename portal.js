@@ -40,7 +40,7 @@ function locate(s,term,at=0){
  if(term==='loza')while(j>=0&&(/[a-z]/.test(s.charAt(j-1))||/[a-z]/.test(s.charAt(j+4))))j=s.indexOf(term,j+1);
  return j;
 }
-const data=rows.concat(dates.map(([,i,t,desc,a])=>[i,'t',a,t,desc])).map(([i,type,anchor,title,s],seq)=>{
+const data=rows.concat(dates.map(([,i,t,desc,a])=>[i,'t',a,t,desc])).map(([i,type,anchor,title,s=''],seq)=>{
  const key=type==='w'?'w-'+i:[type,places[i].id,anchor,(type==='p'||type==='t')?title:'',type==='t'?s.slice(0,40):''].join('|');
  return {i,type,title,s,seq,key,link:url(i,anchor,type==='o'||(type==='p'&&places[i].id==='czarne')),ft:fold(title),fc:fold(s),aliases:fold(places[i].name+' '+places[i].de+' '+german(places[i].de))};
 });
@@ -112,7 +112,7 @@ function toggleSaved(btn){
 }
 paintSaved();
 function openModal(label,what){
- mode=what;$('#dialogTitle').textContent=label;
+ mode=what;$('#dialogTitle').textContent=label;loadTexts();
  $('#searchBox').hidden=what!=='search';
  $('#moreHits').hidden=true;
  $('#results').innerHTML='';
@@ -140,6 +140,25 @@ modal.addEventListener('close',()=>{
  mode='';returnFocus?.focus?.({preventScroll:true})});
 // Jedna wyszukiwarka dla obu formatów kronik, kalendarza i katalogu.
 let found=[],shown=0,terms=[];
+// Na start wystarczą tytuły. Pełne teksty kronik pobieramy dopiero wtedy, gdy ktoś szuka.
+let texts='';
+function loadTexts(){
+ if(texts)return;
+ texts='wait';
+ const tag=document.createElement('script');
+ tag.src='indeks.js'+(document.querySelector('script[src^="indeks-start.js"]')?.getAttribute('src').match(/\?.*/)?.[0]||'');
+ tag.onload=()=>{
+  const full=window.KRONIKI.rows;
+  if(full.length!==rows.length||full.some((r,n)=>r[2]!==rows[n][2])){tag.onerror();return}
+  full.forEach((r,n)=>{data[n].s=r[4];data[n].fc=fold(r[4])});
+  texts='ok';
+  if(modal.open&&mode==='search')refresh();
+  if(modal.open&&mode==='saved')savedList();
+ };
+ tag.onerror=()=>{texts='';tag.remove();if(modal.open)$('#hitcount').textContent='Szukam tylko w tytułach. Nie udało się pobrać tekstów kronik.'};
+ document.head.append(tag);
+}
+$('#query').addEventListener('focus',loadTexts,{once:true});
 function fragment(s,limit){
  const x=fold(s);const starts=terms.map(t=>locate(x,t)).filter(n=>n>=0);
  const start=Math.max(0,(starts.length?Math.min(...starts):0)-70);
@@ -218,7 +237,7 @@ function refresh(){
  }
  scored.sort((a,b)=>b.points-a.points||a.r.seq-b.r.seq);
  found=scored.map(a=>a.r);shown=0;
- $('#hitcount').textContent=countText();
+ $('#hitcount').textContent=countText()+(texts==='wait'?' · wczytuję teksty kronik…':'');
  if(canShare){
    const h=searchHash();
    if(location.hash!==h)history.replaceState(null,'',h);

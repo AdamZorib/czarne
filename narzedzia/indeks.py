@@ -123,6 +123,13 @@ def build(cache):
     print('Razem',len(dates),dict(Counter(r[1] for r in rows)))
     return dict(places=places,rows=rows,dates=dates)
 
+def write_start(data):
+    """Lekki indeks na start strony: tytuły bez tekstów. Pełny indeks.js przeglądarka pobiera dopiero przy szukaniu."""
+    light=dict(data,rows=[r[:4] for r in data['rows']])
+    temp=ROOT/'indeks-start.tmp'
+    temp.write_text('window.KRONIKI='+json.dumps(light,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf-8')
+    temp.replace(ROOT/'indeks-start.js')
+
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--cache',type=Path,help='Lokalny katalog kopii slug.html oraz slug-o.html')
@@ -140,4 +147,5 @@ if __name__=='__main__':
         temp=dest.with_suffix('.tmp')
         temp.write_text(text,encoding='utf-8')
         temp.replace(dest)
+        write_start(data)
 

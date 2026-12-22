@@ -18,6 +18,8 @@ def verify(cache=None):
     check(raw.startswith('window.KRONIKI=') and raw.endswith(';'), 'indeks.js')
     data = json.loads(raw.split('=', 1)[1][:-1])
     datetime.date.fromisoformat(data['updated'])
+    start = json.loads((ROOT / 'indeks-start.js').read_text(encoding='utf-8').strip().split('=', 1)[1][:-1])
+    check(start == dict(data, rows=[r[:4] for r in data['rows']]), 'indeks-start.js nie pasuje do indeks.js')
     page = html.fromstring((ROOT / 'index.html').read_text(encoding='utf-8'))
     ids = page.xpath('//*[@id]/@id')
     check(len(set(ids)) == len(ids), 'powtórzone identyfikatory HTML')

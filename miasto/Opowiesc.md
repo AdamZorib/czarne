@@ -2,7 +2,7 @@
 
 Czarne • Hammerstein | 1395–2026
 
-Tekst do czytania na głos · 83 rozdziały · opracowanie z pomocą AI · 21 XII 2026
+Tekst do czytania na głos · 92 rozdziały · opracowanie z pomocą AI · 21 XII 2026
 
 ## I. Miasto nad Czernicą
 
@@ -1058,6 +1058,8 @@ Jak mogło wyglądać spotkanie dawnych i nowych mieszkańców Czarnego? Zamiast
 
 Na tej krótkiej liście są ludzie, dla których Czarne dopiero miało zostać domem, i ludzie, którym przyszło własny dom opuścić. Część niemieckich mieszkańców uciekła przed frontem. Po wojnie następowały przymusowe wysiedlenia za Odrę. W mieście pod polską administracją osiedlali się przybysze, wśród nich ludzie z niedalekich miejscowości po przedwojennej polskiej stronie granicy. Byli też tacy, których wojna przyprowadziła w te okolice wbrew ich woli, do niewoli albo na roboty.
 
+Wiktor Zybajło napisał, skąd przyjeżdżali. Najwięcej osób było z województwa bydgoskiego, a pierwsi z sąsiedniego powiatu chojnickiego. Pierwsze polskie życie w mieście organizowali razem z byłymi jeńcami stalagu. Potem przyjechali repatrianci ze wschodu i przesiedleńcy z południowej Polski. Ilu było jednych i drugich, Zybajło nie podaje. W marcu działał już posterunek milicji, w kwietniu poczta, nadleśnictwo i stacja kolejowa. W artykule z tysiąc dziewięćset osiemdziesiątego pierwszego roku przy pierwszych osadnikach wydrukowano marzec czterdziestego szóstego roku. To najpewniej pomyłka, bo reszta tekstu i drugi artykuł autora mówią o czterdziestym piątym.
+
 We wrześniu tysiąc dziewięćset czterdziestego piątego roku według relacji Zybajły mieszkały tu tysiąc trzysta czterdzieści trzy osoby. Wśród nich trzystu dziewiętnastu Polaków. W miejskim opracowaniu pod rokiem następnym widnieje zaledwie osiemset pięćdziesięciu mieszkańców. Stefan Żurawski ma przy tym roku tysiąc czterysta pięćdziesiąt trzy osoby, a dopiero przy kolejnym dziewięćset trzydzieści siedem. Przed wojną było ich ponad cztery tysiące. Za tymi liczbami kryją się jednoczesne przyjazdy i wyjazdy. Same nie powiedzą, ilu ludzi każdą z tych dróg przebyło. W samym kwietniu i maju tysiąc dziewięćset czterdziestego szóstego roku wyjechało ośmiuset pięćdziesięciu siedmiu Niemców. W grudniu tego roku nazwę Czarne ogłoszono urzędowo w Monitorze Polskim.
 
 Pierwsze polskie władze organizowały się wiosną. Pierwszego maja działał już Zarząd Miejski. Pierwszym burmistrzem był Henryk Juściński. Według Zybajły w połowie lipca zastąpił go inżynier Leopold Grudziński. W sierpniu powołano Tymczasową Radę Doradczą. Archiwiści, którzy porządkowali akta miasta, powstanie Miejskiej Rady Narodowej, czyli rady miasta w powojennym ustroju, datują w przybliżeniu na połowę następnego roku.
@@ -1080,7 +1082,21 @@ Na początek było ich trzydzieścioro. Stefan Żurawski pisze tylko o osiemnaś
 
 _Źródła 6, 35, 36, 102, 140._
 
-### 66. Kino w sali gimnastycznej (1946–1973)
+### 66. Cztery województwa (1945–1975)
+
+Przez trzydzieści lat po wojnie Czarne należało kolejno do czterech województw. W marcu tysiąc dziewięćset czterdziestego piątego roku rząd włączył powiat człuchowski do okręgu Pomorze Zachodnie. W lipcu przeniósł go do województwa pomorskiego, ze stolicą w Bydgoszczy. W maju następnego roku powiat trafił do województwa szczecińskiego.
+
+Powiatowe władze protestowały. Trzydziestego pierwszego marca czterdziestego dziewiątego roku rada powiatowa w Człuchowie uchwaliła, że chce wrócić do województwa bydgoskiego. Powoływała się na historię, gospodarkę i układ dróg. Do Bydgoszczy było też bliżej. Prośby nie spełniono. Rok później utworzono województwo koszalińskie i powiat człuchowski znalazł się w nim. W tysiąc dziewięćset siedemdziesiątym piątym roku powiaty zniesiono, a Czarne weszło do nowego województwa słupskiego.
+
+Zmieniały się także granice samego miasta. We wrześniu pięćdziesiątego trzeciego roku ogłoszono rozporządzenie, które odłączyło od Czarnego cztery obręby, czyli części ewidencji gruntów: Borowinę, Mokrzenicę, Sokole Leśne i Zbychowo. Odłączono też zachodnie części dwóch obrębów o nazwie Czarne. Wszystko to dostała gmina Szczecinek w sąsiednim powiecie. Powodu rozporządzenie nie podaje.
+
+Dwie z tych nazw znamy z wcześniejszych rozdziałów. Prawa do Mokrzenicy miasto dostało w tysiąc czterysta trzynastym roku. Borowina to nazwa nadana po wojnie dawnej leśniczówce miejskiej Hardelbruch. Czy obręby z pięćdziesiątego trzeciego roku pokrywały się z dawną wsią i leśniczówką, bez map nie sprawdzimy.
+
+Miasto i wsie przez większość tego czasu rządziły się osobno. Od stycznia siedemdziesiątego trzeciego roku miały już wspólną radę.
+
+_Źródła 102, 309, 310, 194, 40._
+
+### 67. Kino w sali gimnastycznej (1946–1989)
 
 W lipcu tysiąc dziewięćset czterdziestego szóstego roku wojsko radzieckie ewakuowało szpital, który zajmował szkołę przy Parkowej. Budynek przekazano w całości. W środku, jak zapamiętali przejmujący, nie było żadnych sprzętów. Wróciła do szkoły kuchnia. Na salę gimnastyczną trzeba było poczekać, bo tam wojsko urządziło sobie kino.
 
@@ -1092,13 +1108,49 @@ Przez kilka lat liczba uczniów rosła tak szybko, że żaden pojedynczy rocznik
 
 Było wtedy piętnaście zwykłych sal lekcyjnych i sześć specjalnych. Oddziałów dwadzieścia dziewięć. Zanim choćby jeden nauczyciel wszedł na lekcję, ktoś musiał rozłożyć te klasy między poranek i popołudnie, dopilnować wolnej pracowni, a potem jeszcze uzgodnić to z planami trzydziestu pięciu nauczycieli. W siedemdziesiątym drugim roku oddano do użytku salę gimnastyczną o powierzchni ponad trzystu metrów kwadratowych.
 
+Od końca lat pięćdziesiątych w szkole uczyli się też dorośli. Zajęcia liceum dla pracujących prowadzili nauczyciele z Człuchowa. Chodzili na nie głównie żołnierze i pracownicy wojska.
+
 Miasto miało obsługiwać także wsie. W kwietniu tysiąc dziewięćset sześćdziesiątego siódmego roku wojewódzcy planiści zaliczyli Czarne do ośrodków, w których warto budować urządzenia dla szerszej okolicy. W pobliżu wybrali jeszcze dwie wsie z mniejszym zestawem usług, Wyczechy i Domisław. Wiosną następnego roku ogłoszono, że urząd stanu cywilnego w Czarnem obejmuje miasto oraz gromady Sierpowo i Wyczechy. Gromada była wtedy najmniejszą jednostką administracji na wsi.
 
 W tym czasie dwa razy zmieniła się administracyjna mapa okolicy. We wrześniu tysiąc dziewięćset siedemdziesiątego pierwszego roku uchwalono połączenie gromad Sierpowo i Wyczechy w gromadę Czarne. W grudniu następnego roku w uchwale o gminach zapisano nazwy sołectw nowej gminy Czarne. Rok później w nazwie szkoły pojawiło się słowo gminna. Zmieniła się także rada. W sześćdziesiątym dziewiątym roku miejska miała dwudziestu pięciu członków. Jesienią siedemdziesiątego trzeciego roku miastu i gminie wyznaczono już jedną, wspólną. Miały w niej zasiadać trzydzieści dwie osoby.
 
-_Źródła 36, 39, 40, 246, 247, 248, 249._
+W maju siedemdziesiątego piątego albo siedemdziesiątego szóstego roku szkoła dostała imię marszałka Konstantego Rokossowskiego. Pierwszą datę podaje Stefan Żurawski, drugą strona szkoły. Na uroczystość przyjechała siostra marszałka, Helena. Na początku lat dziewięćdziesiątych rada pedagogiczna zrezygnowała z tego patrona.
 
-### 67. Spis bez gospodarzy (1947)
+Uczniów było wciąż za dużo na jeden budynek. W maju osiemdziesiątego czwartego roku powstał komitet rozbudowy. Budowę nowego skrzydła uroczyście rozpoczęto we wrześniu osiemdziesiątego siódmego roku, choć Żurawski podaje maj następnego. Dwanaście nowych sal było gotowych w osiemdziesiątym dziewiątym roku.
+
+_Źródła 36, 39, 40, 246, 247, 248, 249, 102._
+
+### 68. Dom Ludowy, biblioteka i kino (1945–1991)
+
+W pierwszych latach po wojnie najczęstszą rozrywką były zabawy taneczne. Urządzały je partie, organizacje społeczne i młodzież. Miasto miało Dom Ludowy ze świetlicą. Śpiewał w niej chór Stanisława Łosińskiego, miejscowego organisty. Dwunastoosobowym zespołem teatralnym kierował Czesław Florczak, a przedstawienia reżyserował Heliodor Domek. Z zachowanych planów pracy widać, że świetlica długo starała się o radio.
+
+Zabawy odbywały się też w szkole. W październiku tysiąc dziewięćset czterdziestego ósmego roku miejska rada zakazała ich w sali gimnastycznej przy Parkowej. Nie wolno było tam również składować zboża.
+
+Miejską bibliotekę otwarto w czterdziestym dziewiątym roku. Prowadziła ją Jadwiga Szymańska. Na początku było w niej osiemset pięćdziesiąt trzy albo osiemset pięćdziesiąt pięć książek, zależnie od autora. Wiktor Zybajło uważał, że mogła powstać wcześniej. Po obozie jenieckim zostało w Czarnem sporo polskich książek. W czterdziestym piątym roku wywiózł je jednak do swojego miasta burmistrz Połczyna Zdroju.
+
+Potem książek szybko przybywało. W pięćdziesiątym piątym roku było ich cztery tysiące czterysta pięćdziesiąt, a czytelników trzystu dziewięćdziesięciu. W osiemdziesiątym roku biblioteka miała dziewiętnaście i pół tysiąca tomów i tysiąc trzynastu czytelników. Każdy wypożyczał przeciętnie prawie trzydzieści siedem książek rocznie, dwa razy więcej niż średnio w województwie słupskim.
+
+Do kina chodziło się jeszcze częściej. W siedemdziesiątym piątym roku miało sto siedemdziesiąt sześć miejsc i sprzedało bilety trzydziestu sześciu tysiącom dziewięciuset widzom. Osiem lat później działały dwa kina. Wyświetliły osiemset osiemdziesiąt trzy seanse, na które przyszło sześćdziesiąt osiem tysięcy czterystu widzów. Miasto miało wtedy niecałe sześć tysięcy mieszkańców. W dziewięćdziesiątym pierwszym roku widzów było już tylko dwadzieścia siedem tysięcy czterystu.
+
+Miejski Ośrodek Kultury długo nie miał gdzie pracować. Pomieszczenia dla niego przerobiono dopiero w połowie lat siedemdziesiątych. W siedemdziesiątym trzecim roku powstało koło turystyczne PTTK „Husaria”, a dziesięć lat później zespół ludowy „Pomorzanki”.
+
+_Źródła 35, 102, 6._
+
+### 69. Parafia po wojnie (1946–1991)
+
+Po śmierci proboszcza Franciszka Rissa parafię prowadził dotychczasowy wikary, Alojzy Körner. To on odprawił mszę na otwarcie polskiej szkoły. W tysiąc dziewięćset czterdziestym siódmym roku urząd bezpieczeństwa i milicja zmusiły go do wyjazdu do Niemiec. Parafianie poprosili o nowego księdza. Przyjechał Teodor Jankowiak, a po dwóch miesiącach zastąpił go Edmund Malich.
+
+Do pierwszej komunii w czterdziestym szóstym roku przystąpiło dwadzieścioro siedmioro dzieci. Dwa lata później biskup Edmund Nowicki bierzmował sześćset dwadzieścia dziewięć osób. Miasto miało wtedy niewiele ponad dziewięciuset mieszkańców, ale parafia obejmowała także okoliczne wsie. Kościoły filialne były w Międzyborzu, Raciniewie, Radziejowie i Sierpowie.
+
+Trzydziestego kwietnia pięćdziesiątego pierwszego roku zakazano nauki religii w szkole. Życie parafii zamknęło się w kościele. W listopadzie urządzono w nim koncert organowy, potem były wieczory kolęd. W lipcu pięćdziesiątego czwartego roku przyjechały siostry ze Zgromadzenia Najświętszego Serca Pana Jezusa. Uczyły religii i dbały o wystrój kościoła. Do szkoły religia wróciła w październiku pięćdziesiątego szóstego roku, po zmianie władzy w kraju. Na jak długo, Stefan Żurawski nie pisze.
+
+W lipcu siedemdziesiątego siódmego roku przebudowano prezbiterium, czyli część kościoła przy ołtarzu, według zasad nowej liturgii. Od kwietnia osiemdziesiątego pierwszego roku wolno było odprawiać msze w Zakładzie Karnym. Przychodziło na nie zwykle około dwustu pięćdziesięciu osób.
+
+Stary kościół stawał się za mały. W październiku osiemdziesiątego piątego roku złożono wniosek o pozwolenie na budowę nowego. Kamień węgielny położono osiemnastego października następnego roku. Budowa trwała kilka lat, a kościół konsekrowano w tysiąc dziewięćset dziewięćdziesiątym pierwszym roku.
+
+_Źródła 102._
+
+### 70. Spis bez gospodarzy (1947)
 
 Cofnijmy się do zimy tysiąc dziewięćset czterdziestego siódmego roku. Urzędnicy spisywali wtedy zakłady, a przy nich nazwiska dawnych właścicieli. Wykazy drukował Szczeciński Dziennik Wojewódzki. Obejmowały przedsiębiorstwa, które przechodziły na własność państwa. Każde dostawało numer. Przy niektórych była ulica, przy innych tylko nazwisko, a przy cegielniach nawet jego zabrakło.
 
@@ -1114,7 +1166,7 @@ Na piętnasty września czterdziestego dziewiątego roku wyznaczono spisanie pro
 
 _Źródła 220, 221, 222, 198, 201, 156._
 
-### 68. O jedenastej w browarze (1947–2001)
+### 71. O jedenastej w browarze (1947–2001)
 
 Właścicieli wzywa się do stawienia w browarze przy Pocztowej pod numerem szóstym. Dwudziestego czwartego listopada tysiąc dziewięćset pięćdziesiątego pierwszego roku, o jedenastej rano. Takie ogłoszenie wydrukował koszaliński dziennik urzędowy. Firma nosiła w nim jeszcze niemiecką nazwę, Brauerei Hammerstein. Wojna skończyła się sześć lat wcześniej. Nieobecność właściciela, zastrzegł urząd, nie wstrzyma spisywania protokołu. W tysiąc dziewięćset czternastym roku browar pod tym samym adresem należał do F. Schülkego.
 
@@ -1134,7 +1186,61 @@ Pytanie o właścicieli wróciło po pół wieku. W dwa tysiące pierwszym roku 
 
 _Źródła 128, 129, 102, 130, 131, 132, 156, 159, 198, 199, 200, 201, 202._
 
-### 69. Kury przy Dworcowej (1962–1969)
+### 72. Gdzie pracowano (1945–1988)
+
+W tysiąc dziewięćset czterdziestym piątym roku uruchomiono w Czarnem tylko młyn wodny i zakład stolarski. Trzy tartaki, dwie cegielnie, mleczarnia, rzeźnia i browar stały zniszczone, a z części wywieziono maszyny. Szybciej ruszył handel. W sierpniu działały trzy piekarnie, trzy sklepy spożywcze, dwie piwiarnie i jadłodajnia. Rok później sklepów spożywczych było dziewięć, a do tego dwa mięsne i drogeria.
+
+W styczniu czterdziestego siódmego roku w mieście pracowało dwóch fryzjerów, dwóch kowali, dwóch krawców i szewc. Były też cztery piekarnie, dwie rzeźnie, zakład stolarski, wytwórnia wód mineralnych i rozlewnia piwa. W latach pięćdziesiątych prywatne sklepy i warsztaty przejęło państwo. Handel i usługi prowadziła prawie wyłącznie Gminna Spółdzielnia „Samopomoc Chłopska”. W pięćdziesiątym czwartym roku miała w mieście dziesięć sklepów i zatrudniała sześćdziesięciu trzech ludzi.
+
+Przemysłu było niewiele. W sześćdziesiątym piątym roku osiem zakładów zatrudniało razem sto siedemdziesiąt osób. Najwięcej, pięćdziesiąt dwie, zakład drzewny. Trzydzieści pięć pracowało w cegielni, dwadzieścia siedem przy prefabrykatach, dwadzieścia w piekarni. We młynie pracowały trzy osoby. Planowano wtedy trzy duże zakłady, w tym przetwórnię ziemniaków dla trzystu dwudziestu ludzi. Wśród zakładów, które w Czarnem powstały, Stefan Żurawski ich nie wymienia.
+
+Powstawały mniejsze. W sześćdziesiątym siódmym roku w pomieszczeniach cegielni zaczęto wyplatać z wikliny. Pracowało tam piętnaście kobiet, a większość wyrobów szła do Stanów Zjednoczonych i Niemiec Zachodnich. Spółdzielnia Inwalidów z Człuchowa robiła w Czarnem wieszaki i deski do prasowania. Od sześćdziesiątego piątego roku produkowała szczotki i dawała pracę kilkudziesięciu ociemniałym. W siedemdziesiątym trzecim roku ruszył zakład „Elmor” z wyrobami elektrycznymi dla stoczni. Pracowało w nim około pięćdziesięciu osób. Rozlewnię piwa i wytwórnię wód gazowanych zamknięto w połowie lat siedemdziesiątych, bo się nie opłacały.
+
+W osiemdziesiątym roku w gospodarce uspołecznionej, czyli państwowej i spółdzielczej, pracowało dwa tysiące dziewięćdziesiąt osiem osób. Osiem lat później dwa tysiące siedemset osiemdziesiąt jeden, z tego ponad połowa w przemyśle. Kobiet było wśród nich niewiele, sześćset sześćdziesiąt jeden. W dziewięćdziesiątym roku pracę w mieście miało już tylko tysiąc pięćset siedemdziesiąt siedem osób.
+
+_Źródła 33, 102._
+
+### 73. Pola w granicach miasta (1945–1975)
+
+Po wojnie część mieszkańców Czarnego żyła z ziemi. Piętnastego września tysiąc dziewięćset czterdziestego piątego roku powołano komitet, który miał dopilnować jesiennych siewów. Na jego czele stał burmistrz. Naliczono trzysta pięćdziesiąt sześć hektarów pól, trzydzieści koni i trzy siewniki. Według Wiktora Zybajły ziarno na siew dały stacjonujące w mieście oddziały Armii Czerwonej.
+
+Zybajło przepisał też z dokumentów stan z października. Koni było trzydzieści cztery, krów i innego bydła trzydzieści dwie sztuki, kóz pięćdziesiąt pięć. Kozy zastępowały wtedy krowy. Cztery lata później w mieście stały już dziewięćdziesiąt cztery konie, dwieście cztery sztuki bydła i trzysta trzy świnie.
+
+W pięćdziesiątym drugim roku miejska rada założyła spółdzielnię produkcyjną, czyli wspólne gospodarstwo wzorowane na radzieckim kołchozie. Istniała kilka lat. Po październiku pięćdziesiątego szóstego roku ją rozwiązano, a w następnym roku powstało kółko rolnicze. W sześćdziesiątym drugim roku miało trzy traktory, dwie snopowiązałki i dwie młocarnie.
+
+Gospodarstwa były małe. W sześćdziesiątym piątym roku sto czterdzieści jeden miało najwyżej dwa hektary, a tylko dziewięć więcej niż dziesięć. W siedemdziesiątym piątym roku założono Spółdzielnię Kółek Rolniczych. Wynajmowała maszyny i uprawiała ziemię należącą do Państwowego Funduszu Ziemi.
+
+_Źródła 33, 102._
+
+### 74. Burmistrzowie, przewodniczący i naczelnicy (1945–1988)
+
+Zaraz po zajęciu miasta radziecka komendantura wyznaczyła na burmistrza niemieckiego komunistę o nazwisku Litz. Pierwszego maja tysiąc dziewięćset czterdziestego piątego roku zastąpił go Henryk Juściński, a w połowie lipca Leopold Grudziński. W styczniu następnego roku Juściński wrócił na urząd. Dwudziestego trzeciego listopada burmistrzem został Władysław Kwieciński. To on ostatecznie przejął miasto od wojsk radzieckich.
+
+Na przełomie lipca i sierpnia czterdziestego szóstego roku powstała Miejska Rada Narodowa. Kierował nią Edward Rot. Byli w niej ludzie z kilku partii, także z opozycyjnego Polskiego Stronnictwa Ludowego, do którego należał Juściński. Potem stronnictwo usuwano z życia politycznego w całym kraju. W czterdziestym ósmym roku w piętnastoosobowej radzie nie było już nikogo z PSL.
+
+W tysiąc dziewięćset pięćdziesiątym roku zniesiono zarządy miast. Burmistrza zastąpił przewodniczący prezydium rady. Pierwszym został w czerwcu Władysław Hajnas. Po nim funkcję tę objęła Teresa Wenta, ale daty nie znamy. W grudniu pięćdziesiątego czwartego roku wybrano Grzegorza Dytiuka, wcześniej pierwszego sekretarza miejskiego komitetu partii. W kwietniu sześćdziesiątego pierwszego roku wrócił Władysław Kwieciński, powojenny burmistrz. Następni byli Mieczysław Głębocki i Alfons Grędzicki.
+
+W tysiąc dziewięćset sześćdziesiątym pierwszym roku głosowano na kandydatów Frontu Jedności Narodu. W radzie wybranej w grudniu siedemdziesiątego trzeciego roku przewodniczącym był pierwszy sekretarz miejsko-gminnego komitetu partii. Bieżącymi sprawami zajmował się naczelnik. Pierwszym był od stycznia siedemdziesiątego czwartego roku Józef Wojtaszek, po nim Jan Zieniuk, a w połowie lat osiemdziesiątych Wojciech Michalski.
+
+Rady przez całe lata zajmowały się tymi samymi sprawami. Brakowało mieszkań, kanalizacji i oczyszczalni ścieków. Miasto umiało się jednak pokazać. W siedemdziesiątym piątym roku zajęło pierwsze miejsce w województwie w konkursie na gminę mistrza gospodarności. W następnym roku było drugie w kraju, a w siedemdziesiątym ósmym wygrało.
+
+_Źródła 102._
+
+### 75. Telefony w 1954 roku (1954)
+
+W spisie telefonów na tysiąc dziewięćset pięćdziesiąty czwarty rok Czarne zajmuje jedną kolumnę. Najwyższy numer to pięćdziesiąt dwa. Spis mówi tylko, kto miał telefon. Sklep albo warsztat bez aparatu nie trafił na listę, choć mógł działać.
+
+Numer jeden miało prezydium Miejskiej Rady Narodowej, numer dwa milicja. Z urzędów i instytucji telefon miały jeszcze komitet partii, poczta, nadleśnictwo, szkoła podstawowa i parafia. Była też miejska przychodnia, izba porodowa i państwowa lecznica dla zwierząt.
+
+Gminna Spółdzielnia „Samopomoc Chłopska” miała kilka aparatów. Oprócz biura wymieniono jej gospodę, rzeźnię, składy i dział skupu. Osobne numery miały gminna kasa spółdzielcza, ośrodek maszynowy i młyn. Z telefonu korzystała baza transportowa Państwowej Centrali Drzewnej i rozdzielnia prądu.
+
+Na dworcu działał bufet kolejowych zakładów gastronomicznych. W mieście budowano. Telefon miała rzemieślnicza spółdzielnia budowlana „Odbudowa” i Zjednoczenie Budownictwa Miejskiego, które prowadziło tu hotel. Najpewniej mieszkali w nim robotnicy, ale spis tego nie wyjaśnia.
+
+Z centrali w Czarnem korzystały też wsie. Pod miejskim nagłówkiem zapisano sołectwa Nadziejewo, Łoża i Sokole oraz państwowe gospodarstwo rolne, zespół Wyczechy, z numerami w Idaszewie i w dwóch gospodarstwach w Sokolu.
+
+_Źródła 312, 102._
+
+### 76. Kury przy Dworcowej (1962–1969)
 
 W październiku tysiąc dziewięćset sześćdziesiątego siódmego roku powiat zajął się kurami. Zakazał trzymania drobiu i zwierząt futerkowych w środku Czarnego. Zakaz objął Dworcową, Kolejową, Kościuszki, Młyńską, Moniuszki, Ogrodową, Zamkową i plac Wolności. Wszystkie wcześniejsze zezwolenia na hodowlę w tej strefie unieważniono. Na likwidację hodowli drobiu i zwierząt gospodarskich dano trzydzieści dni.
 
@@ -1148,7 +1254,23 @@ Od stycznia sześćdziesiątego siódmego roku miejska rada miała też prowadzi
 
 _Źródła 244, 245, 240, 241, 242, 243._
 
-### 70. Pierwsze mieszkanki pałacu (1958–2010)
+### 77. Bloki, wodociąg i kolejka po mieszkanie (1945–1992)
+
+Polskie władze przejęły miasto zniszczone mniej więcej w czterdziestu procentach. Nie było wodociągu ani kanalizacji. Najpierw rozbierano ruiny. Sprzedano i wywieziono ponad czterysta siedemdziesiąt cztery tysiące cegieł i siedem i pół tysiąca dachówek. W tysiąc dziewięćset pięćdziesiątym roku w Czarnem było dwieście pięćdziesiąt pięć mieszkań. Po dwudziestu latach już tysiąc dwadzieścia siedem.
+
+W sześćdziesiątym roku jedynym udogodnieniem w domach był prąd. W sześćdziesiątym piątym rada zabiegała o wodociąg i kanalizację. Bez nich trudno było budować bloki. Władze województwa w Koszalinie tych starań nie poparły. W siedemdziesiątym roku cała sieć kanalizacyjna miała niecałe półtora kilometra. Z dwudziestu jeden kilometrów jezdni ulepszoną nawierzchnię miały niecałe cztery.
+
+Różnicę widać w spisie powszechnym z siedemdziesiątego ósmego roku. W mieszkaniach z bieżącą wodą żyło w Czarnem sześćdziesiąt jeden procent ludzi. W żadnym innym mieście województwa słupskiego nie było ich tak mało. W Człuchowie i Debrznie miało ją ponad dziewięćdziesiąt siedem procent. Dziesięć lat później w Czarnem było to już dziewięćdziesiąt sześć procent.
+
+Dane z następnych lat trudno z tym pogodzić. Według rocznika statystycznego w dziewięćdziesiątym drugim roku z sieci wodociągowej korzystała tylko jedna trzecia mieszkańców. Spis mógł liczyć także domy z własnym ujęciem wody, a rocznik samą sieć miejską. To jednak nasze przypuszczenie.
+
+Po mieszkanie w bloku czekało się latami. Najpierw mieszkańcy Czarnego zapisywali się do spółdzielni w Człuchowie. W marcu osiemdziesiątego trzeciego roku powstała w mieście własna, o nazwie „Zgoda”. Pod koniec osiemdziesiątego ósmego roku miała dwieście dwadzieścia jeden mieszkań i trzystu siedemdziesięciu dziewięciu członków. Stu dwunastu z nich czekało dłużej niż siedem lat. Sto dwadzieścia siedem osób czekało dopiero na przyjęcie do spółdzielni.
+
+Budowę oczyszczalni ścieków zaczęto w osiemdziesiątym szóstym roku. Równocześnie przygotowywano działki pod domy na Zatorzu. Mimo nowych bloków z trzystu siedemdziesięciu jeden budynków, które naliczono w grudniu osiemdziesiątego ósmego roku, dwieście pięćdziesiąt pięć pochodziło jeszcze sprzed końca wojny.
+
+_Źródła 102, 311._
+
+### 78. Pierwsze mieszkanki pałacu (1958–2010)
 
 Wróćmy na wzgórze zamkowe, do pałacu. Tym razem najwięcej opowiedzą nam o nim ludzie, którzy musieli go posprzątać. W czwartek dwudziestego pierwszego sierpnia tysiąc dziewięćset pięćdziesiątego ósmego roku do pracy przystąpiły siostry franciszkanki. Dom miał w niedługim czasie przyjąć pierwsze mieszkanki.
 
@@ -1162,7 +1284,21 @@ Kiedy przyjdzie się tu z dawną pocztówką szukać właściwego miejsca do zro
 
 _Źródła 37, 3, 239._
 
-### 71. Ile znaczy liczba na kamieniu (1946–2022)
+### 79. Ośrodek zdrowia i przedszkole (1945–1993)
+
+Latem tysiąc dziewięćset czterdziestego piątego roku wśród niemieckich mieszkańców Czarnego panowały tyfus i błonica. Brakowało żywności i leków. W mieście był tymczasowy szpital, ale z braku pieniędzy go zamknięto. Potem leczyli lekarze przyjmujący prywatnie.
+
+W pięćdziesiątym pierwszym roku otwarto punkt lekarski, do którego dojeżdżali lekarze z Człuchowa. Rok później powstał ośrodek zdrowia. Miał ciasne pomieszczenia i mało sprzętu. W spisie telefonów z pięćdziesiątego czwartego roku są miejska przychodnia i izba porodowa. W latach siedemdziesiątych działały przychodnia rejonowa, izba porodowa i apteka. Własne ambulatoria miały Zakład Karny, przedsiębiorstwo prefabrykacji i zakład drzewny.
+
+W osiemdziesiątym trzecim roku pracowało w mieście dziewięciu lekarzy, dwóch dentystów i czterdzieści trzy pielęgniarki. Dziesięć lat później mieszkańców leczył jeden lekarz. Czterej inni byli zatrudnieni w Zakładzie Karnym i w domu pomocy.
+
+Przedszkole, nazywane wtedy ochronką, ruszyło w czterdziestym piątym roku z piętnaściorgiem dzieci. Wizytator z kuratorium w Toruniu, który kontrolował je w pierwszych latach, nie był zadowolony. Nie było umywalni, boiska ani ogródka, brakowało mebli i pomocy do zajęć. Miasto miało to poprawić.
+
+Miejsc brakowało jeszcze długo. W sześćdziesiątym piątym roku było ich sześćdziesiąt pięć, a dzieci w wieku przedszkolnym czterysta dwadzieścia pięć. Do przedszkola chodziło co siódme. Nowy budynek postawiono dopiero w drugiej połowie lat osiemdziesiątych. W osiemdziesiątym ósmym roku przedszkole i ogniska, czyli mniejsze oddziały, przyjęły dwieście czterdzieści dwoje dzieci.
+
+_Źródła 102, 35, 312._
+
+### 80. Ile znaczy liczba na kamieniu (1946–2022)
 
 W październiku tysiąc dziewięćset sześćdziesiątego ósmego roku czytelnicy gazety w Trieście dowiedzieli się o lesie pod Czarnem. Polska komisja badająca zbrodnie nazistowskie ogłosiła, że znalazła w nim masowe groby z czasów wojny. Naliczono w nich ponad czterdzieści tysięcy ciał. Blaszek z numerami nie znaleziono. Miejsce wskazał rolnik Antoni Rudziński. W czasie wojny pracował w pobliżu jako robotnik przymusowy. Widział, jak grupy ludzi wchodzą pod strażą do lasu i nie wracają. Widział też ciężarówki z ciałami.
 
@@ -1178,13 +1314,17 @@ Nie znaczy to, że cmentarz jest pusty. Szukano obok niego. Niepewna jest liczba
 
 _Źródła 133, 134, 135, 136, 98, 100, 102._
 
-### 72. Za bramą dawnego terenu wojskowego (Od 1958 roku)
+### 81. Za bramą dawnego terenu wojskowego (Od 1958 roku)
 
 W tysiąc dziewięćset pięćdziesiątym ósmym roku na dawnym terenie wojskowym utworzono Ośrodek Pracy dla Więźniów Pierwszej Klasy. Podlegał Centralnemu Więzieniu w Koszalinie. Od tego roku Służba Więzienna liczy historię dzisiejszego Zakładu Karnego w Czarnem.
 
 Przy tej dacie warto się na chwilę zatrzymać. Gdy ktoś przyjezdny pyta o obóz i więzienie, w odpowiedzi kilka razy usłyszy o tym samym wielkim terenie, który zajmowało wojsko. Można wrócić z takiej rozmowy z przekonaniem, że instytucja, o którą pytał, istniała przez wszystkie te lata pod kolejnymi nazwami. A przecież dzieli je także czas. Od wyjścia ostatnich opisanych przez Amerykanów kolumn jenieckich do powstania ośrodka pracy minęło trzynaście lat.
 
 W powojennym Czarnem wojsko i więziennictwo należały do najważniejszych pracodawców. Dla miejscowej rodziny brama zakładu mogła być miejscem, za którym zaczynał się zwykły dzień służby ojca albo matki. Dla innej rodziny, która do Czarnego przyjechała pociągiem z daleka, ta sama brama oznaczała początek wyczekiwanego widzenia. W rozkładzie jazdy obie szukały godziny powrotu do domu.
+
+Do koszar po wojskach radzieckich polskie wojsko przyszło jesienią czterdziestego szóstego roku. Które to były oddziały, Stefan Żurawski nie pisze. Najdłużej znamy dwudziesty ósmy Pułk Czołgów Średnich. Jego akta w archiwum Instytutu Pamięci Narodowej opisano latami tysiąc dziewięćset pięćdziesiąt jeden do tysiąc dziewięćset dziewięćdziesiąt.
+
+Więzienie i wojsko budowały w mieście mieszkania. W latach sześćdziesiątych zakład karny pomagał utrzymać porządek na ulicach.
 
 Jeszcze w dwa tysiące piątym roku miasto miało przedszkole wojskowe. Chodziło do niego czterdzieścioro czworo dzieci. Kilkanaście lat po likwidacji miejscowej brygady trzystu mieszkańców gminy zapytano, co jest szansą na rozwój. Każdy mógł wskazać najwyżej trzy rzeczy. Sześćdziesiąt procent wybrało jednostkę wojskową, prawie pięćdziesiąt siedem procent zakład karny. Lasy wskazała ponad połowa pytanych.
 
@@ -1194,9 +1334,9 @@ Jak duży jest to sąsiad, widać w rachunkach miejskiej spółki wodnej. W dwa 
 
 Kiedy cofniemy się do grudnia tysiąc dziewięćset osiemdziesiątego dziewiątego roku, napotkamy w gazetach inne liczby, inny układ zabudowań i pytanie, które zadawano po buncie więźniów. Dlaczego w jednym miejscu zamknięto tak wielu ludzi?
 
-_Źródła 38, 6, 3, 265, 266, 273, 54._
+_Źródła 38, 6, 3, 265, 266, 273, 54, 102, 313._
 
-### 73. Ćwiczenia, których nie było (Listopad 1982 – luty 1983)
+### 82. Ćwiczenia, których nie było (Listopad 1982 – luty 1983)
 
 W Czarnem zamykano ludzi nie tylko w więzieniu. Przez trzy miesiące trzymano ich także w koszarach. Był listopad tysiąc dziewięćset osiemdziesiątego drugiego roku. Stan wojenny trwał już blisko rok. Pod bramę dwudziestego ósmego Pułku Czołgów zjechali mężczyźni między innymi z Lublina, Białegostoku, Warszawy i Kielc. Mieli w ręku wezwania na trzymiesięczne ćwiczenia wojskowe. Jeden z nich bał się, że wcielą go do ZOMO, czyli oddziałów milicji używanych do rozpędzania demonstracji. Odetchnął, gdy zobaczył, że przyjechali sami związkowcy.
 
@@ -1212,7 +1352,7 @@ Kadra pułku, czytamy w opracowaniu o tych obozach, nie była im niechętna. Wyk
 
 _Źródła 137, 138, 139._
 
-### 74. Pięćdziesiąt złotych za godzinę (1985–2004)
+### 83. Pięćdziesiąt złotych za godzinę (1985–2004)
 
 Zajrzyjmy do rubryki ogłoszeń Głosu Pomorza. We wrześniu tysiąc dziewięćset osiemdziesiątego piątego roku jedno z przedsiębiorstw w Czarnem poszukiwało ludzi, od których za kilka tygodni miało zależeć, czy w budynkach będzie ciepło. Potrzebni byli palacze kotłów centralnego ogrzewania. Do pracy zmianowej. Z uprawnieniami.
 
@@ -1228,7 +1368,7 @@ _Źródła 41, 42, 52, 51._
 
 ## VII. Grudzień za murami
 
-### 75. W oczekiwaniu na wiadomości (Czerwiec – 7 grudnia 1989)
+### 84. W oczekiwaniu na wiadomości (Czerwiec – 7 grudnia 1989)
 
 W czwartek siódmego grudnia tysiąc dziewięćset osiemdziesiątego dziewiątego roku w Zakładzie Karnym w Czarnem zaczął się bunt. Żeby zrozumieć, dlaczego więźniowie czekali tego dnia na wiadomości z Warszawy, trzeba przypomnieć sobie, co przez ostatnie pół roku można było zobaczyć w telewizji.
 
@@ -1244,7 +1384,7 @@ W czwartek po południu telewizja przekazała wiadomość o tym, co uchwalono. S
 
 _Źródła 43, 48, 47, 49, 104._
 
-### 76. Trzy dni w Czarnem (7–9 grudnia 1989)
+### 85. Trzy dni w Czarnem (7–9 grudnia 1989)
 
 W zakładzie przebywało około półtora tysiąca osób. Kiedy mówimy, że więźniowie przejęli kontrolę nad budynkami, łatwo pomyśleć o całym tym tłumie jak o jednej grupie. Tymczasem w zbiorowości, w której jedni wyłamywali drzwi, inni musieli się zastanawiać, gdzie przed nimi uciec. Po wycofaniu się funkcjonariuszy z zajętej części zakładu ludzie zagrożeni przez współwięźniów zostali z nimi wewnątrz murów.
 
@@ -1260,7 +1400,7 @@ W opracowaniu Natalii Stankowskiej dotyczącym więziennictwa w latach przemian 
 
 _Źródła 48, 44, 46, 50, 105, 109, 110._
 
-### 77. Cztery, siedem, sześć (Grudzień 1989 – grudzień 1990)
+### 86. Cztery, siedem, sześć (Grudzień 1989 – grudzień 1990)
 
 W sobotę dziewiątego grudnia tysiąc dziewięćset osiemdziesiątego dziewiątego roku, jeszcze przed szturmem na zbuntowane więzienie, który zaczął się po jedenastej, w kioskach leżał Głos Pomorza z wiadomością o czterech ofiarach śmiertelnych. W poniedziałek ta sama gazeta pisała o siedmiu zabitych. We wtorek o sześciu. W piątek podała prawdopodobne wyjaśnienie. Różne grupy natknęły się na te same zwłoki i przez radio wyszły z tego trzy ofiary zamiast jednej. Liczba sześciu zabitych już się potem nie zmieniła.
 
@@ -1274,7 +1414,7 @@ Do aktu oskarżenia za te strzały nie doszło. Dwudziestego trzeciego grudnia t
 
 _Źródła 104, 105, 106, 44, 107, 108, 110, 48._
 
-### 78. 2507 świadków (1993–2005)
+### 87. 2507 świadków (1993–2005)
 
 Osobna sprawa dotyczyła tego, co działo się w grudniu tysiąc dziewięćset osiemdziesiątego dziewiątego roku, kiedy bunt w więzieniu był już stłumiony. Więźniów bito na terenie zakładu i podczas przewożenia do innych więzień. Nazywało się to ścieżką zdrowia. Człowiek musiał przejść między dwoma szeregami funkcjonariuszy z pałkami. Dwudziestego drugiego marca tysiąc dziewięćset dziewięćdziesiątego trzeciego roku do sądu w Człuchowie wpłynął akt oskarżenia przeciwko czterdziestu czterem funkcjonariuszom Służby Więziennej.
 
@@ -1288,7 +1428,7 @@ Czwartego stycznia dwa tysiące piątego roku sąd umorzył sprawę ostatnich pi
 
 _Źródła 111, 112, 114, 115, 113, 45._
 
-### 79. Kto stał za kamerą (1989–2026)
+### 88. Kto stał za kamerą (1989–2026)
 
 Wróćmy z sądu do pierwszych dni po buncie i do ludzi, którzy próbowali je zapisać. W piątek piętnastego grudnia tysiąc dziewięćset osiemdziesiątego dziewiątego roku, niecały tydzień po zakończeniu buntu, czytelnik Głosu Pomorza mógł otworzyć gazetę na trzeciej stronie i znaleźć kalendarium dramatu. Podpisał je Ireneusz Wojtkiewicz. Na sąsiedniej stronie gazeta informowała o postępowaniu. Niewiele czasu minęło od wydarzeń. Można było pytać ludzi, którzy właśnie wrócili z zakładu, oglądać skalę zniszczeń, zbierać pierwsze wiadomości ze szpitali. Na wyniki śledztw było za wcześnie.
 
@@ -1304,7 +1444,7 @@ _Źródła 44, 45, 50, 49, 116._
 
 ## VIII. Powrót na przejazd
 
-### 80. Kto zostaje w mieście (1994–2025)
+### 89. Kto zostaje w mieście (1994–2025)
 
 Wróćmy na przejazd w kierunku Sokola. Jest koniec marca tysiąc dziewięćset dziewięćdziesiątego czwartego roku. Można sobie wyobrazić człowieka, który jedzie stąd pierwszy raz do pracy w innym mieście. W jego kieszeni leży bilet. W domu zostali ludzie, którzy zapytają go wieczorem, czy dobrze trafił, czy praca jest na dłużej i czy z pociągu daleko trzeba iść pieszo.
 
@@ -1326,7 +1466,7 @@ Przy takich liczbach trzeba zawsze przeczytać nagłówek tabeli. Pruski rachmis
 
 _Źródła 51, 6, 3, 53, 54, 265, 266, 267, 268, 269, 270, 271, 272._
 
-### 81. Prośba o jedną minutę (2016–2019)
+### 90. Prośba o jedną minutę (2016–2019)
 
 Czego chcieli mieszkańcy? W lutym dwa tysiące szesnastego roku rada przyjęła strategię na lata do dwa tysiące dwudziestego drugiego. Przedtem zapytano o zdanie trzystu osób z całej gminy. Z siedmiu zamierzeń najwyżej oceniły przejęcie i zagospodarowanie budynku dworca. Dostało średnio cztery i czterdzieści dwie setne w pięciostopniowej skali. W tym samym dokumencie wśród zagrożeń zapisano likwidację kolejnych pociągów pasażerskich.
 
@@ -1338,7 +1478,7 @@ Odpowiedzi wojewody nie znamy. Nie wiemy też, czy pociąg się zatrzymywał ani
 
 _Źródła 266, 275, 274._
 
-### 82. Sześćset lat i telefon na korbkę (1995–1998)
+### 91. Sześćset lat i telefon na korbkę (1995–1998)
 
 W czerwcu tysiąc dziewięćset dziewięćdziesiątego piątego roku miasto obchodziło sześćsetne urodziny. Odnowiono elewacje, pomalowano krawężniki. Przyjechał marszałek Sejmu Józef Zych i dostał honorowe obywatelstwo. Strażacy odebrali nowy sztandar. W pałacu, w którym mieści się dom pomocy, historycy wygłosili referaty. Takiej widowni, zapewniała gazeta, w amfiteatrze nigdy dotąd nie było. Na koniec strzelały sztuczne ognie.
 
@@ -1360,7 +1500,7 @@ W jubileuszowej gazetce ktoś zauważył z żalem, że miasto nie doczekało si�
 
 _Źródła 140, 102, 141, 142, 250, 251, 252, 256, 265, 54._
 
-### 83. Po podniesieniu szlabanu (Do 21 grudnia 2026)
+### 92. Po podniesieniu szlabanu (Do 21 grudnia 2026)
 
 Dworcowa, Kolejowa, Południowa i Strzelecka. Można by z tych nazw ułożyć trasę na zakończenie spaceru. W sierpniu dwa tysiące dwudziestego szóstego roku burmistrz Piotr Zabrocki mówił w lokalnym radiu o pozyskaniu na prace przy tych czterech ulicach ponad trzydziestu trzech milionów złotych dofinansowania. W zapowiedzi pojawił się rok dwa tysiące dwudziesty dziewiąty. Na wiadomość o tym, jak ostatecznie będą wyglądać ulice po zakończeniu prac, musimy jeszcze poczekać.
 
@@ -1446,7 +1586,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 34. [Zarząd Miejski w Czarnem, opis zespołu w Szukaj w Archiwach](https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/76962) — Historia twórcy i wykaz jednostek 71–76. Odmienna data zajęcia miasta. Wykorzystano opis archiwalny, bez przypisywania nazwisk do domów na jego podstawie.
 
-35. [Wiktor Zybajło, Oświata i kultura w Czarnem w latach 1945–1950](https://bibliotekacyfrowa.eu/Content/26/PDF/gryf8311_001.pdf#page=9) — „Gryf”, 1983, s. 7, obraz 9. Początki nauczania i ochronki. Inaczej datuje osiągnięcie liczby 60 dzieci niż szkolna synteza.
+35. [Wiktor Zybajło, Oświata i kultura w Czarnem w latach 1945–1950](https://bibliotekacyfrowa.eu/Content/26/PDF/gryf8311_001.pdf#page=9) — „Gryf”, 1983, s. 7–8, obrazy 9 i 10. Pochodzenie osadników, początki nauczania i ochronki, Dom Ludowy, biblioteka. Inaczej datuje osiągnięcie liczby 60 dzieci niż szkolna synteza. Porównano ze skanem.
 
 36. [Szkoła Podstawowa w Czarnem, Historia szkoły](https://czarnesp.pl/historia-szkoly%2C129%2Cpl) — Własna historia szkoły oparta m.in. na kronice. Adresy, pedagodzy, wykorzystanie sal po wojnie i liczebność klas. Za nią przyjęto pisownię nazwiska Federski.
 
@@ -1580,7 +1720,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 101. [„Prawda” nr 50, 28 II 1945](https://archive.org/details/194550_6300) — Rozkaz z 27 II 1945 r. Hammerstein wśród pięciu zdobytych miast, salut w Moskwie o 22. Porównano ze skanem.
 
-102. [Stefan Żurawski, Problemy rozwoju społeczno-gospodarczego Czarnego po II wojnie światowej](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s201-225.pdf) — „Słupskie Studia Historyczne” 5, 1997, s. 201–225. Pożar po zajęciu miasta według Kroniki Parafii Czarne, ludność, władze, odgruzowanie, szkoła.
+102. [Stefan Żurawski, Problemy rozwoju społeczno-gospodarczego Czarnego po II wojnie światowej](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1997-tom-5/slupskie_studia_historyczne-r1997-t5-s201-225.pdf) — „Słupskie Studia Historyczne” 5, 1997, s. 201–225. Pożar po zajęciu miasta według Kroniki Parafii Czarne, ludność, władze, odgruzowanie, szkoła, praca, mieszkania, kultura i parafia. Strony 201–219, 222 i 223 porównano ze skanem.
 
 103. [Rozporządzenie z 12 XI 1946 r. o przywróceniu i ustaleniu urzędowych nazw miejscowości](https://eli.gov.pl/eli/MP/1946/262/ogl/pol/pdf#page=4) — Monitor Polski 1946 nr 142, poz. 262, s. 4. Wiersz „Czarne”, dopełniacz „-ego”, przymiotnik „czarniański”, dawna nazwa Hammerstein.
 
@@ -1993,3 +2133,13 @@ _Źródła 55, 56, 57, 51, 1, 29._
 307. [Max Bär, Der Adel und der adlige Grundbesitz in Polnisch-Preussen](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/114) — Lipsk 1911, nr 1241 Bärenwalde (Bińcze), s. 103–104. Wypis z ksiąg hipotecznych: starosta Franz v. Weiher i jego dzieci. Odczyt ze skanu.
 
 308. [Metryka Koronna, Sigillata 15, cz. 2](http://agadd.home.net.pl/metrykalia/4/3/sygn.%2015/pages/PL_1_4_3-15-2_0197.htm) — Archiwum Główne Akt Dawnych w Warszawie. S. 197, 31 V 1702 (dzień z poprzedniego wpisu, rok z nagłówka na s. 146), starostwo hamersztyńskie dla Franciszka Weyhera po śmierci matki, Zofii Weyherowej. Odczyt ze skanu.
+
+309. [Stefan Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) — „Słupskie Studia Historyczne” 2, 1993, s. 155–162. Przynależność powiatu do województw, uchwała z 31 III 1949 r., granice z 1953 r. Strony 155–157 porównano ze skanem.
+
+310. [Rozporządzenie Rady Ministrów z 22 VIII 1953 r. o granicach powiatów człuchowskiego, szczecineckiego i złotowskiego](https://api.sejm.gov.pl/eli/acts/DU/1953/194/text.pdf) — Dziennik Ustaw 1953 nr 41, poz. 194, s. 311–312. Obręby wyłączone z miasta Czarne w § 1 pkt 3. Odczyt ze skanu.
+
+311. [GUS, Struktura demograficzna i zawodowa oraz warunki mieszkaniowe ludności miejskiej w latach 1978–1988](https://statlibr.stat.gov.pl/exlibris/aleph/a22_1/apache_media/RQ1U9XAX48KJJDQ54QSAFQKQ6AK6GS.pdf) — Wyniki spisów powszechnych. Tabl. 5, s. 229: ludność i źródła utrzymania. Tabl. 10, s. 323: wodociąg i łazienka w mieszkaniach. Odczyt ze skanu.
+
+312. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) — Warszawa, Wydawnictwa Komunikacyjne, s. 52, obraz n30. Sieć Czarne k. Szczecinka. Odczyt ze skanu w zbiorze CIA. Prywatnych abonentów pominięto.
+
+313. [Archiwum IPN, zespół „28 Saski Pułk Czołgów Średnich w Czarnem 1951–1990”](https://inwentarz.ipn.gov.pl/print/pdf/node/3344498) — Opis katalogowy jednostki IPN BU 3402/27, rozkaz dzienny z 6 XI 1982 r. Lata 1951–1990 podaje nazwa zespołu. Samych akt nie czytano.

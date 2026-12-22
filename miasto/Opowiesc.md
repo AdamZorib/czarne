@@ -1060,7 +1060,7 @@ Dla jednych Czarne dopiero miało zostać domem, inni musieli swój dom opuści�
 
 Wiktor Zybajło napisał, skąd przyjeżdżali. Najwięcej osób było z województwa bydgoskiego, a pierwsi z sąsiedniego powiatu chojnickiego. Pierwsze polskie życie w mieście organizowali razem z byłymi jeńcami stalagu. Potem przyjechali repatrianci ze wschodu i przesiedleńcy z południowej Polski. Ilu było jednych i drugich, Zybajło nie podaje. W marcu działał już posterunek milicji, w kwietniu poczta, nadleśnictwo i stacja kolejowa. W artykule z tysiąc dziewięćset osiemdziesiątego pierwszego roku przy pierwszych osadnikach wydrukowano marzec czterdziestego szóstego roku. To najpewniej pomyłka, bo reszta tekstu i drugi artykuł autora mówią o czterdziestym piątym.
 
-We wrześniu tysiąc dziewięćset czterdziestego piątego roku według relacji Zybajły mieszkały tu tysiąc trzysta czterdzieści trzy osoby. Wśród nich trzystu dziewiętnastu Polaków. W miejskim opracowaniu pod rokiem następnym widnieje zaledwie osiemset pięćdziesięciu mieszkańców. Stefan Żurawski ma przy tym roku tysiąc czterysta pięćdziesiąt trzy osoby, a dopiero przy kolejnym dziewięćset trzydzieści siedem. Przed wojną było ich ponad cztery tysiące. Za tymi liczbami kryją się jednoczesne przyjazdy i wyjazdy. Same nie powiedzą, ilu ludzi każdą z tych dróg przebyło. W samym kwietniu i maju tysiąc dziewięćset czterdziestego szóstego roku wyjechało ośmiuset pięćdziesięciu siedmiu Niemców. W grudniu tego roku nazwę Czarne ogłoszono urzędowo w Monitorze Polskim.
+We wrześniu tysiąc dziewięćset czterdziestego piątego roku według relacji Zybajły mieszkały tu tysiąc trzysta czterdzieści trzy osoby. Wśród nich trzystu dziewiętnastu Polaków. Stefan Żurawski na koniec tego miesiąca podaje dwustu trzydziestu pięciu. W miejskim opracowaniu pod rokiem następnym widnieje zaledwie osiemset pięćdziesięciu mieszkańców. Żurawski ma przy tym roku tysiąc czterysta pięćdziesiąt trzy osoby, a dopiero przy kolejnym dziewięćset trzydzieści siedem. Przed wojną było ich ponad cztery tysiące. Za tymi liczbami kryją się jednoczesne przyjazdy i wyjazdy. Same nie powiedzą, ilu ludzi każdą z tych dróg przebyło. W samym kwietniu i maju tysiąc dziewięćset czterdziestego szóstego roku wyjechało ośmiuset pięćdziesięciu siedmiu Niemców. W grudniu tego roku nazwę Czarne ogłoszono urzędowo w Monitorze Polskim.
 
 Pierwsze polskie władze organizowały się wiosną. Pierwszego maja działał już Zarząd Miejski. Pierwszym burmistrzem był Henryk Juściński. Według Zybajły w połowie lipca zastąpił go inżynier Leopold Grudziński. W sierpniu powołano Tymczasową Radę Doradczą. Archiwiści, którzy porządkowali akta miasta, powstanie Miejskiej Rady Narodowej, czyli rady miasta w powojennym ustroju, datują w przybliżeniu na połowę następnego roku.
 
@@ -1088,15 +1088,15 @@ Przez trzydzieści lat po wojnie Czarne należało kolejno do czterech wojewódz
 
 Powiatowe władze protestowały. Trzydziestego pierwszego marca czterdziestego dziewiątego roku rada powiatowa w Człuchowie uchwaliła, że chce wrócić do województwa bydgoskiego. Powoływała się na historię, gospodarkę i układ dróg. Do Bydgoszczy było też bliżej. Prośby nie spełniono. Rok później utworzono województwo koszalińskie i powiat człuchowski znalazł się w nim. W tysiąc dziewięćset siedemdziesiątym piątym roku powiaty zniesiono, a Czarne weszło do nowego województwa słupskiego.
 
-Zmieniały się także granice samego miasta. We wrześniu pięćdziesiątego trzeciego roku ogłoszono rozporządzenie, które odłączyło od Czarnego cztery obręby, czyli części ewidencji gruntów: Borowinę, Mokrzenicę, Sokole Leśne i Zbychowo. Odłączono też zachodnie części dwóch obrębów o nazwie Czarne. Wszystko to dostała gmina Szczecinek w sąsiednim powiecie. Powodu rozporządzenie nie podaje.
+Zmieniały się także granice samego miasta. We wrześniu pięćdziesiątego trzeciego roku ogłoszono rozporządzenie, które odłączyło od Czarnego cztery obręby, czyli jednostki, na które dzieli się grunty w ewidencji: Borowinę, Mokrzenicę, Sokole Leśne i Zbychowo. Odłączono też zachodnie części dwóch obrębów o nazwie Czarne. Wszystko to dostała gmina Szczecinek w sąsiednim powiecie. Powodu rozporządzenie nie podaje.
 
 Dwie z tych nazw znamy z wcześniejszych rozdziałów. Prawa do Mokrzenicy miasto dostało w tysiąc czterysta trzynastym roku. Borowina to nazwa nadana po wojnie dawnej leśniczówce miejskiej Hardelbruch. Czy obręby z pięćdziesiątego trzeciego roku pokrywały się z dawną wsią i leśniczówką, bez map nie sprawdzimy.
 
 Miasto i wsie przez większość tego czasu rządziły się osobno. Od stycznia siedemdziesiątego trzeciego roku miały już wspólną radę.
 
-_Źródła 102, 309, 310, 194, 40._
+_Źródła 102, 309, 310, 194, 40, 1._
 
-### 67. Kino w sali gimnastycznej (1946–1989)
+### 67. Kino w sali gimnastycznej (1946–1992)
 
 W lipcu tysiąc dziewięćset czterdziestego szóstego roku wojsko radzieckie ewakuowało szpital, który zajmował szkołę przy Parkowej. Budynek przekazano w całości. W środku, jak zapamiętali przejmujący, nie było żadnych sprzętów. Wróciła do szkoły kuchnia. Na salę gimnastyczną trzeba było poczekać, bo tam wojsko urządziło sobie kino.
 
@@ -1108,7 +1108,7 @@ Przez kilka lat liczba uczniów rosła tak szybko, że żaden pojedynczy rocznik
 
 Było wtedy piętnaście zwykłych sal lekcyjnych i sześć specjalnych. Oddziałów dwadzieścia dziewięć. Zanim choćby jeden nauczyciel wszedł na lekcję, ktoś musiał rozłożyć te klasy między poranek i popołudnie, dopilnować wolnej pracowni, a potem jeszcze uzgodnić to z planami trzydziestu pięciu nauczycieli. W siedemdziesiątym drugim roku oddano do użytku salę gimnastyczną o powierzchni ponad trzystu metrów kwadratowych.
 
-Od końca lat pięćdziesiątych w szkole uczyli się też dorośli. Zajęcia liceum dla pracujących prowadzili nauczyciele z Człuchowa. Chodzili na nie głównie żołnierze i pracownicy wojska.
+Od końca lat pięćdziesiątych w szkole uczyli się też dorośli. Zajęcia liceum dla pracujących prowadzili nauczyciele z Człuchowa. Chodzili na nie żołnierze i pracownicy jednostek wojskowych.
 
 Miasto miało obsługiwać także wsie. W kwietniu tysiąc dziewięćset sześćdziesiątego siódmego roku wojewódzcy planiści zaliczyli Czarne do ośrodków, w których warto budować urządzenia dla szerszej okolicy. W pobliżu wybrali jeszcze dwie wsie z mniejszym zestawem usług, Wyczechy i Domisław. Wiosną następnego roku ogłoszono, że urząd stanu cywilnego w Czarnem obejmuje miasto oraz gromady Sierpowo i Wyczechy. Gromada była wtedy najmniejszą jednostką administracji na wsi.
 
@@ -1116,13 +1116,13 @@ W tym czasie dwa razy zmieniła się administracyjna mapa okolicy. We wrześniu 
 
 W maju siedemdziesiątego piątego albo siedemdziesiątego szóstego roku szkoła dostała imię marszałka Konstantego Rokossowskiego. Pierwszą datę podaje Stefan Żurawski, drugą strona szkoły. Na uroczystość przyjechała siostra marszałka, Helena. Na początku lat dziewięćdziesiątych rada pedagogiczna zrezygnowała z tego patrona.
 
-Uczniów było wciąż za dużo na jeden budynek. W maju osiemdziesiątego czwartego roku powstał komitet rozbudowy. Budowę nowego skrzydła uroczyście rozpoczęto we wrześniu osiemdziesiątego siódmego roku, choć Żurawski podaje maj następnego. Dwanaście nowych sal było gotowych w osiemdziesiątym dziewiątym roku.
+Uczniów było wciąż za dużo na jeden budynek. W maju osiemdziesiątego czwartego roku powstał komitet rozbudowy. Budowę nowego skrzydła uroczyście rozpoczęto we wrześniu osiemdziesiątego siódmego roku, choć Żurawski podaje maj następnego. Dwanaście nowych sal było gotowych według Żurawskiego w osiemdziesiątym dziewiątym roku, a według strony szkoły oddano je dopiero w dziewięćdziesiątym drugim.
 
 _Źródła 36, 39, 40, 246, 247, 248, 249, 102._
 
 ### 68. Dom Ludowy, biblioteka i kino (1945–1991)
 
-W pierwszych latach po wojnie najczęstszą rozrywką były zabawy taneczne. Urządzały je partie, organizacje społeczne i młodzież. Miasto miało Dom Ludowy ze świetlicą. Śpiewał w niej chór Stanisława Łosińskiego, miejscowego organisty. Dwunastoosobowym zespołem teatralnym kierował Czesław Florczak, a przedstawienia reżyserował Heliodor Domek. Z zachowanych planów pracy widać, że świetlica długo starała się o radio.
+W pierwszych latach po wojnie najczęstszą rozrywką były zabawy taneczne. Urządzały je partie, organizacje społeczne i młodzież. Miasto miało Dom Ludowy ze świetlicą. Śpiewał w niej chór Stanisława Łosińskiego, miejscowego organisty. Dwunastoosobowym zespołem teatralnym kierował Czesław Florczak, a przedstawienia reżyserował Heliodor Domek. Z zachowanych planów pracy widać, że jednym z ważniejszych zadań było zdobycie radia do świetlicy.
 
 Zabawy odbywały się też w szkole. W październiku tysiąc dziewięćset czterdziestego ósmego roku miejska rada zakazała ich w sali gimnastycznej przy Parkowej. Nie wolno było tam również składować zboża.
 
@@ -1130,7 +1130,7 @@ Miejską bibliotekę otwarto w czterdziestym dziewiątym roku. Prowadziła ją J
 
 Potem książek szybko przybywało. W pięćdziesiątym piątym roku było ich cztery tysiące czterysta pięćdziesiąt, a czytelników trzystu dziewięćdziesięciu. W osiemdziesiątym roku biblioteka miała dziewiętnaście i pół tysiąca tomów i tysiąc trzynastu czytelników. Każdy wypożyczał przeciętnie prawie trzydzieści siedem książek rocznie, dwa razy więcej niż średnio w województwie słupskim.
 
-Do kina chodziło się jeszcze częściej. W siedemdziesiątym piątym roku miało sto siedemdziesiąt sześć miejsc i sprzedało bilety trzydziestu sześciu tysiącom dziewięciuset widzom. Osiem lat później działały dwa kina. Wyświetliły osiemset osiemdziesiąt trzy seanse, na które przyszło sześćdziesiąt osiem tysięcy czterystu widzów. Miasto miało wtedy niecałe sześć tysięcy mieszkańców. W dziewięćdziesiątym pierwszym roku widzów było już tylko dwadzieścia siedem tysięcy czterystu.
+Popularne było też kino. W siedemdziesiątym piątym roku miało sto siedemdziesiąt sześć miejsc, a na seanse przyszło trzydzieści sześć tysięcy dziewięciuset widzów. Osiem lat później działały dwa kina. Wyświetliły osiemset osiemdziesiąt trzy seanse, na które przyszło sześćdziesiąt osiem tysięcy czterystu widzów. Miasto miało wtedy niecałe sześć tysięcy mieszkańców. W dziewięćdziesiątym pierwszym roku widzów było już tylko dwadzieścia siedem tysięcy czterystu.
 
 Miejski Ośrodek Kultury długo nie miał gdzie pracować. Pomieszczenia dla niego przerobiono dopiero w połowie lat siedemdziesiątych. W siedemdziesiątym trzecim roku powstało koło turystyczne PTTK „Husaria”, a dziesięć lat później zespół ludowy „Pomorzanki”.
 
@@ -1148,7 +1148,7 @@ W lipcu siedemdziesiątego siódmego roku przebudowano prezbiterium, czyli czę�
 
 Stary kościół stawał się za mały. W październiku osiemdziesiątego piątego roku złożono wniosek o pozwolenie na budowę nowego. Kamień węgielny położono osiemnastego października następnego roku. Budowa trwała kilka lat, a kościół konsekrowano w tysiąc dziewięćset dziewięćdziesiątym pierwszym roku.
 
-_Źródła 102._
+_Źródła 102, 36._
 
 ### 70. Spis bez gospodarzy (1947)
 
@@ -1186,7 +1186,7 @@ Pytanie o właścicieli wróciło po pół wieku. W dwa tysiące pierwszym roku 
 
 _Źródła 128, 129, 102, 130, 131, 132, 156, 159, 198, 199, 200, 201, 202._
 
-### 72. Gdzie pracowano (1945–1988)
+### 72. Gdzie pracowano (1945–1990)
 
 W tysiąc dziewięćset czterdziestym piątym roku uruchomiono w Czarnem tylko młyn wodny i zakład stolarski. Trzy tartaki, dwie cegielnie, mleczarnia, rzeźnia i browar stały zniszczone, a z części wywieziono maszyny. Szybciej ruszył handel. W sierpniu działały trzy piekarnie, trzy sklepy spożywcze, dwie piwiarnie i jadłodajnia. Rok później sklepów spożywczych było dziewięć, a do tego dwa mięsne i drogeria.
 
@@ -1228,7 +1228,7 @@ _Źródła 102._
 
 ### 75. Telefony w 1954 roku (1954)
 
-W spisie telefonów na tysiąc dziewięćset pięćdziesiąty czwarty rok Czarne zajmuje jedną kolumnę. Najwyższy numer to pięćdziesiąt dwa. Spis mówi tylko, kto miał telefon. Sklep albo warsztat bez aparatu nie trafił na listę, choć mógł działać.
+W spisie telefonów na tysiąc dziewięćset pięćdziesiąty czwarty rok Czarne zajmuje większą część jednej kolumny. Najwyższy numer to pięćdziesiąt dwa. Spis mówi tylko, kto miał telefon. Sklep albo warsztat bez aparatu nie trafił na listę, choć mógł działać.
 
 Numer jeden miało prezydium Miejskiej Rady Narodowej, numer dwa milicja. Z urzędów i instytucji telefon miały jeszcze komitet partii, poczta, nadleśnictwo, szkoła podstawowa i parafia. Była też miejska przychodnia, izba porodowa i państwowa lecznica dla zwierząt.
 
@@ -1256,7 +1256,7 @@ _Źródła 244, 245, 240, 241, 242, 243._
 
 ### 77. Bloki, wodociąg i kolejka po mieszkanie (1945–1992)
 
-Polskie władze przejęły miasto zniszczone mniej więcej w czterdziestu procentach. Nie było wodociągu ani kanalizacji. Najpierw rozbierano ruiny. Sprzedano i wywieziono ponad czterysta siedemdziesiąt cztery tysiące cegieł i siedem i pół tysiąca dachówek. W tysiąc dziewięćset pięćdziesiątym roku w Czarnem było dwieście pięćdziesiąt pięć mieszkań. Po dwudziestu latach już tysiąc dwadzieścia siedem.
+Polskie władze przejęły miasto zniszczone mniej więcej w czterdziestu procentach. Nie było wodociągu ani kanalizacji. Najpierw zabezpieczano i naprawiano domy, które wymagały niewiele pracy, a ruiny rozbierano. Sprzedano i wywieziono ponad czterysta siedemdziesiąt cztery tysiące cegieł i siedem i pół tysiąca dachówek. W tysiąc dziewięćset pięćdziesiątym roku w Czarnem było dwieście pięćdziesiąt pięć mieszkań. Po dwudziestu latach już tysiąc dwadzieścia siedem.
 
 W sześćdziesiątym roku jedynym udogodnieniem w domach był prąd. W sześćdziesiątym piątym rada zabiegała o wodociąg i kanalizację. Bez nich trudno było budować bloki. Władze województwa w Koszalinie tych starań nie poparły. W siedemdziesiątym roku cała sieć kanalizacyjna miała niecałe półtora kilometra. Z dwudziestu jeden kilometrów jezdni ulepszoną nawierzchnię miały niecałe cztery.
 
@@ -1314,9 +1314,9 @@ Nie znaczy to, że cmentarz jest pusty. Szukano obok niego. Niepewna jest liczba
 
 _Źródła 133, 134, 135, 136, 98, 100, 102._
 
-### 81. Za bramą dawnego terenu wojskowego (Od 1958 roku)
+### 81. Za bramą dawnego terenu wojskowego (Od 1946 roku)
 
-Do koszar po wojskach radzieckich polskie wojsko przyszło jesienią tysiąc dziewięćset czterdziestego szóstego roku. Które to były oddziały, Stefan Żurawski nie pisze. Najdłużej znamy dwudziesty ósmy Pułk Czołgów Średnich. Jego akta w archiwum Instytutu Pamięci Narodowej opisano latami tysiąc dziewięćset pięćdziesiąt jeden do tysiąc dziewięćset dziewięćdziesiąt.
+Do koszar po wojskach radzieckich polskie wojsko przyszło jesienią tysiąc dziewięćset czterdziestego szóstego roku. Które to były oddziały, Stefan Żurawski nie pisze. Z nazwy znamy późniejszy dwudziesty ósmy Pułk Czołgów Średnich. Jego akta w archiwum Instytutu Pamięci Narodowej opisano latami tysiąc dziewięćset pięćdziesiąt jeden do tysiąc dziewięćset dziewięćdziesiąt.
 
 W tysiąc dziewięćset pięćdziesiątym ósmym roku na dawnym terenie wojskowym utworzono Ośrodek Pracy dla Więźniów Pierwszej Klasy. Podlegał Centralnemu Więzieniu w Koszalinie. Od tego roku Służba Więzienna liczy historię dzisiejszego Zakładu Karnego w Czarnem.
 

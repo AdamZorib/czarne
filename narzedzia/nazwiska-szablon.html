@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pl" id="start">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nazwiska w kronikach gminy Czarne · Ziemia Czarne</title>
+<meta name="description" content="Wspólny skorowidz nazwisk z dwunastu kronik gminy Czarne. Sprawdź, w których wsiach pojawia się ta sama rodzina, i przejdź do źródła.">
+<meta name="theme-color" content="#faf7ef">
+<link rel="canonical" href="https://adamzorib.github.io/czarne/nazwiska.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:site_name" content="Ziemia Czarne">
+<meta property="og:title" content="Nazwiska — wspólny skorowidz dwunastu kronik">
+<meta property="og:description" content="Wspólny skorowidz nazwisk z dwunastu kronik gminy Czarne. Sprawdź, w których wsiach pojawia się ta sama rodzina, i przejdź do źródła.">
+<meta property="og:url" content="https://adamzorib.github.io/czarne/nazwiska.html">
+<meta property="og:image" content="https://adamzorib.github.io/czarne/assets/udostepnij.jpg">
+<meta property="og:image:alt" content="Ilustracja inspirowana dawnym krajobrazem Pomorza">
+<link rel="icon" type="image/svg+xml" href="assets/znak.svg">
+<link rel="stylesheet" href="portal.css?v=20261222-watki">
+<link rel="stylesheet" href="podstrony.css?v=20261222-watki">
+<script src="podstrony.js?v=20261222-watki" defer></script>
+<noscript><style>#burger,.js{display:none!important}</style></noscript>
+</head>
+<body class="sub">
+<svg width="0" height="0" class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="i-menu" viewBox="0 0 24 24"><path d="M2 5h20M2 12h20M2 19h20"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m5 5 14 14m0-14L5 19"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol><symbol id="i-up" viewBox="0 0 24 24"><path d="M12 21V3M5 10l7-7 7 7"/></symbol><symbol id="i-find" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="7.5"/><path d="m16 16 5.2 5.2"/></symbol></svg>
+<a class="skip" href="#tresc">Przejdź do treści</a>
+<header class="top"><div class="wrap top-in">
+<a class="brand" href="index.html"><img src="assets/znak.svg" alt="" width="58" height="50">Ziemia Czarne</a>
+<nav id="menu" aria-label="Nawigacja główna"><a href="index.html#kroniki">Kroniki</a><a href="index.html#mapa">Mapa</a><a href="index.html#czas">Oś czasu</a><a href="nazwiska.html" aria-current="page">Nazwiska</a><a href="porownania.html">Porównania</a><a href="index.html#odkrycia">Odkrycia</a><a href="index.html#postacie">Postacie</a></nav>
+<div class="actions"><button type="button" id="burger" aria-controls="menu" aria-expanded="false" aria-label="Menu"><svg class="icon"><use href="#i-menu"/></svg></button></div>
+</div></header>
+<main id="tresc">
+<div class="wrap lead-in">
+<p class="eyebrow"><span class="orn"></span>Wspólny skorowidz</p>
+<h1>Nazwiska</h1>
+<p class="lead">To samo nazwisko wraca czasem w kilku wsiach, nieraz w innej pisowni. Tu można sprawdzić nazwisko we wszystkich dwunastu kronikach naraz. {{ILE_WIELE}} nazwisk pojawia się w więcej niż jednej miejscowości.</p>
+<div class="search js" role="search"><svg class="icon"><use href="#i-find"/></svg><input type="search" id="filtr" placeholder="Wpisz nazwisko…" aria-label="Filtruj nazwiska" autocomplete="off" maxlength="60"></div>
+<p class="filterinfo js" id="ile" role="status"></p>
+</div>
+<section class="wrap block" id="wspolne"><h2>W kilku miejscowościach</h2>
+<p class="sectionlead">To samo nazwisko nie dowodzi pokrewieństwa. Jest wskazówką, gdzie szukać dalej. Pod nazwą wsi jest zdanie z kroniki, a przypisy ze źródłami znajdziesz po kliknięciu.</p>
+<div class="surnames">
+{{WIELE}}
+</div></section>
+<section class="wrap block" id="pojedyncze"><h2>W jednej kronice</h2>
+<p class="sectionlead">{{ILE_JEDNA}} nazwisk właścicieli, gospodarzy, nauczycieli, pastorów i robotników.</p>
+<ul class="singles">
+{{JEDNA}}
+</ul></section>
+<section class="wrap block how" id="zasady"><h2>Jak czytać skorowidz</h2>
+<div class="cols"><div><h3>Kogo tu znajdziesz</h3><p>Osoby z dokumentów sprzed 1950 roku. Pomijamy ludzi żyjących oraz autorów opracowań. Lista jest wyborem z kronik, nie spisem mieszkańców.</p></div>
+<div><h3>Pisownia</h3><p>Zachowujemy zapis ze źródła. Indeks pruskiego katastru z lat 1772–1773 powstał po kilku przepisaniach, dlatego Dittmar, Dittmer i Ditmer stoją pod jednym hasłem. Spróbuj też krótszej formy nazwiska.</p></div>
+<div><h3>Nie ma nazwiska?</h3><p>Sprawdź <a href="index.html#szukaj">pełną wyszukiwarkę</a>. Obejmuje również opowieści, podpisy skanów i bibliografię. Ostatnia aktualizacja skorowidza: {{DATA}}.</p></div></div></section>
+
+</main>
+<footer><div class="wrap">
+<div><a class="brand" href="index.html"><img src="assets/znak.svg" width="48" height="42" alt="">Ziemia Czarne</a><p>Niezależny portal historyczny gminy Czarne<br>Adam Birosz · opracowanie z pomocą AI</p></div>
+<nav aria-label="Dalej"><a href="index.html">Strona główna</a><a href="#start">Na górę <svg class="icon"><use href="#i-up"/></svg></a></nav>
+</div></footer>
+<script data-goatcounter="https://ziemiaczarne.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>

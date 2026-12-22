@@ -1,0 +1,84 @@
+/* Wspólne style podstron nazwiska.html i porownania.html. Barwy i kroje pochodzą z portal.css. */
+.sub .top nav a[aria-current=page]{font-weight:700}
+.sub .top nav a[aria-current=page]:after{right:0}
+.lead-in{padding-block:clamp(38px,5vw,76px) 12px}
+.sub h1{font-size:clamp(46px,6vw,92px);white-space:normal;margin:14px 0 18px}
+.lead{font:clamp(18px,1.4vw,22px)/1.62 var(--reading);color:#363e34;max-width:40em;text-wrap:pretty}
+.block{padding-block:clamp(34px,4vw,60px)}
+.block+.block{border-top:1px solid var(--line)}
+.block h2{margin:8px 0 14px}
+.sectionlead,.findings p{font:17px/1.65 var(--reading);color:#363e34;max-width:44em;text-wrap:pretty}
+.sectionlead{margin-bottom:28px}
+.fine{font-size:14px;line-height:1.6;color:var(--muted);max-width:56em;margin-top:22px}
+.sub main p a,.sub main h3 a,.sub table a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.sub main a:hover{color:#814e16}
+.filterinfo{font-size:14px;color:var(--muted);margin-top:12px;min-height:22px}
+/* Skorowidz */
+.surnames{columns:3 330px;column-gap:26px}
+.surname{break-inside:avoid;background:#fffdf7;border:1px solid #dcd7ca;border-radius:11px;padding:20px 22px;margin:0 0 22px}
+.surname h3{font-size:29px}
+.surname ul,.singles{list-style:none;margin:0;padding:0}
+.surname li{border-top:1px solid var(--line);padding:12px 0 2px;margin-top:12px}
+.surname .place{font-weight:700;color:#735626}
+.surname li p,.singles p{font:15px/1.55 var(--reading);color:#383f36;margin-top:4px;overflow-wrap:anywhere}
+.surname .note{font-size:14px;line-height:1.5;color:var(--muted);margin-top:8px}
+.surname li .more{font:13.5px/1.5 DM,Arial,sans-serif;color:var(--muted)}
+.singles{columns:3 330px;column-gap:26px}
+.singles li{break-inside:avoid;padding:12px 0;border-top:1px solid var(--line)}
+.singles a{display:flex;justify-content:space-between;gap:12px;align-items:baseline}
+.singles b{font:700 21px/1.2 var(--display);letter-spacing:-.02em}
+.singles span{font-size:14px;color:#735626;flex:none}
+.how h2{font-size:clamp(30px,2.8vw,44px)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px}
+.cols h3{font-size:24px;margin-bottom:9px}
+.cols p{line-height:1.65;color:#474b44}
+/* Zestawienia */
+.jump{display:flex;flex-wrap:wrap;gap:9px;margin-top:26px}
+.jump a{font-size:14px;border:1px solid #cfcbbd;border-radius:24px;padding:9px 17px}
+.jump a:hover{border-color:var(--pine)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 24px;font-size:14px;margin-bottom:14px}
+.legend span:before{content:"";display:inline-block;width:13px;height:13px;border-radius:3px;margin-right:8px;vertical-align:-1px;background:var(--pine)}
+.legend .r:before{background:var(--ochre)}
+.grants,.rail{list-style:none;margin:0;padding:0}
+.grants li{display:grid;grid-template-columns:112px minmax(190px,1.1fr) minmax(200px,1.5fr) minmax(220px,1.7fr);gap:8px 26px;align-items:center;padding:17px 0;border-top:1px solid var(--line)}
+.grants .when b{display:block;font:700 25px/1.1 var(--display)}
+.grants .when span{font-size:13.5px;color:var(--muted)}
+.grants h3{font-size:25px}
+.grants .what p{font-size:14.5px;color:#565b50;margin-top:4px;line-height:1.45}
+.meter{display:flex;align-items:center;gap:10px}
+.meter span{height:16px;border-radius:3px;background:var(--pine);flex:0 1 auto;min-width:2px}
+.grants .r .meter span{background:var(--ochre)}
+.meter b{font-size:16px;flex:none}
+.grants .desc{font:15px/1.5 var(--reading);color:#383f36}
+.findings{display:grid;gap:13px;margin-top:30px;padding-left:22px;border-left:3px solid var(--ochre)}
+.tablebox{border:1px solid var(--line);border-radius:11px;overflow:hidden;background:#fffdf7}
+.sub table{width:100%;border-collapse:collapse;font-size:15.5px}
+.sub caption{text-align:left;font-size:14px;color:var(--muted);padding:15px 20px 8px}
+.sub thead th{font-size:13px;color:var(--gold);text-align:left;padding:8px 20px 10px;vertical-align:bottom}
+.sub tbody th,.sub tbody td{text-align:left;vertical-align:top;padding:13px 20px;border-top:1px solid var(--line);line-height:1.45}
+.sub tbody th{width:24%}
+.sub tbody td:nth-child(2){white-space:nowrap;font-weight:700}
+#majatki tbody td:nth-child(2){font-weight:400}
+#majatki tbody td:nth-child(3){white-space:nowrap;font-weight:700}
+.rail li{display:grid;grid-template-columns:150px 1fr auto;gap:20px;padding:15px 0;border-top:1px solid var(--line);align-items:baseline}
+.rail b{font:700 22px/1.2 var(--display)}
+.rail p{font:16px/1.55 var(--reading);color:#383f36}
+.rail a{font-size:14px;font-weight:700;color:#735626;text-decoration:underline;text-underline-offset:3px}
+/* Zaproszenie na stronie głównej */
+.crossways{padding-block:52px 4px}
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.ways a{display:block;background:#fffdf7;border:1px solid #dcd7ca;border-radius:11px;padding:28px 30px}
+.ways a:hover{border-color:#b1ac97;box-shadow:0 7px 18px #412e1612}
+.ways h3{margin:9px 0 10px}
+.ways p{color:#474b44;line-height:1.6;margin-bottom:16px;max-width:52ch}
+@media(max-width:900px){.grants li{grid-template-columns:84px 1fr;gap:6px 18px}.grants .meter,.grants .desc{grid-column:2}.cols{grid-template-columns:1fr;gap:22px}}
+@media(max-width:680px){.ways{grid-template-columns:1fr;gap:14px}.ways a{padding:22px}
+.sub thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.sub table,.sub tbody,.sub tr,.sub tbody th,.sub tbody td,.sub caption{display:block;width:auto}
+.sub tbody tr{border-top:1px solid var(--line);padding:14px 18px}
+.sub tbody th,.sub tbody td{border:0;padding:2px 0;white-space:normal!important}
+.sub tbody th{font:700 23px/1.25 var(--display);margin-bottom:4px}
+.sub tbody td:before{content:attr(data-l) ": ";font-weight:400;color:var(--muted)}
+.rail li{grid-template-columns:1fr auto;gap:3px 14px}.rail p{grid-column:1/-1;grid-row:2}
+.findings{padding-left:16px}}
+@media print{.sub .search,.filterinfo,.jump{display:none!important}.surnames,.singles{columns:2}}

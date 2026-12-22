@@ -5,7 +5,7 @@ from urllib.parse import unquote, urlsplit
 from collections import Counter
 import argparse, datetime, json, re
 from lxml import html
-from indeks import ROOT, PAGES, PLACES, NAMES, read_page
+from indeks import ROOT, PAGES, PLACES, NAMES, ERAS, read_page
 
 
 def check(ok, label):
@@ -39,7 +39,7 @@ def verify(cache=None):
     dates = data['dates']
     check(len(dates) > 0 and [d[0] for d in dates] == sorted(d[0] for d in dates), 'kolejność lat')
     for year, i, title, caption, key in dates:
-        check(title and caption and key and str(year) in title, (year, title))
+        check(title and caption and key and (str(year) in title or ERAS.get(title) == year), (year, title))
         anchor(i, False, key)
     rows = data['rows']
     seen = set()
@@ -75,7 +75,7 @@ def verify(cache=None):
             elif ref.fragment:
                 check(unquote(ref.fragment) in ids, dest)
     # Sprawdź również lokalne dokumenty, skany i odsyłacze między rozdziałami.
-    pages = {f.resolve(): html.fromstring(f.read_text(encoding='utf-8')) for f in ROOT.rglob('*.html')}
+    pages = {f.resolve(): html.fromstring(f.read_text(encoding='utf-8')) for f in ROOT.rglob('*.html') if f.parent.name != 'narzedzia'}
     anchors = {}
     for path, doc in pages.items():
         labels = doc.xpath('//*[@id]/@id')
@@ -88,7 +88,8 @@ def verify(cache=None):
                 continue
             linked = (path.parent / unquote(ref.path)).resolve() if ref.path else path
             check(linked.is_file(), f'{path.name} → {dest}')
-            if ref.fragment and linked in anchors:
+            # #szukaj obsługuje portal.js, nie ma takiego elementu na stronie
+            if ref.fragment and linked in anchors and ref.fragment.split('?')[0] != 'szukaj':
                 check(unquote(ref.fragment) in anchors[linked], f'{path.name} → {dest}')
     for name in set(files):
         path = ROOT / name

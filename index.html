@@ -18,10 +18,11 @@
 <link rel="canonical" href="https://adamzorib.github.io/czarne/">
 <link rel="icon" type="image/svg+xml" href="assets/znak.svg">
 <link rel="preload" href="assets/panorama.webp" as="image">
-<link rel="stylesheet" href="portal.css?v=20261221-gab03">
+<link rel="stylesheet" href="portal.css?v=20261222-watki">
 <link rel="stylesheet" href="panske/postacie.css">
-<script src="indeks.js?v=20261221-gab03" defer></script>
-<script src="portal.js?v=20261221-gab03" defer></script>
+<link rel="stylesheet" href="podstrony.css?v=20261222-watki">
+<script src="indeks.js?v=20261222-watki" defer></script>
+<script src="portal.js?v=20261222-watki" defer></script>
 <noscript><style>.js,button,.toolset,#czas,#dzis,#menu{display:none!important}.grid{display:grid!important}</style></noscript>
 </head>
 <body id="start">
@@ -50,8 +51,9 @@
 <a href="#kroniki">Kroniki</a>
 <a href="#mapa">Mapa</a>
 <a href="#czas">Oś czasu</a>
+<a href="nazwiska.html">Nazwiska</a>
+<a href="porownania.html">Porównania</a>
 <button type="button" data-archive="d">Archiwum</button>
-<a href="#odkrycia">Odkrycia</a>
 <a href="#postacie">Postacie</a>
 <button type="button" data-about>O projekcie</button>
 </nav>
@@ -174,19 +176,25 @@
 <div class="daylabel"><svg class="icon"><use href="#i-book"/></svg><div class="eyebrow">Z kart kronik</div><h2>Ciekawostka dnia</h2></div>
 <div class="daybody" aria-live="polite" id="fact"></div><button id="shuffle" aria-label="Kolejna ciekawostka" title="Kolejna ciekawostka"><svg class="icon"><use href="#i-arrow"/></svg></button>
 </div></div>
+<section class="wrap crossways" id="watki" aria-labelledby="watki-tytul">
+<div class="section-head"><h2 id="watki-tytul">Dwanaście kronik razem</h2></div>
+<div class="ways">
+<a href="nazwiska.html"><div class="eyebrow">Wspólny skorowidz</div><h3>Nazwiska</h3><p>Rieck był w Wyczechach i w Łoży, Retzlaff w Sokolu i Domisławiu. Sprawdź, gdzie jeszcze pojawia się nazwisko, którego szukasz.</p><span class="textlink">Otwórz skorowidz <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+<a href="porownania.html"><div class="eyebrow">Cztery zestawienia</div><h3>Wsie obok siebie</h3><p>Komu zakon oddawał słabą ziemię? Ilu uczniów miał jeden nauczyciel? Ile kosztował majątek i dlaczego pociąg mijał Domisław?</p><span class="textlink">Porównaj miejscowości <svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+</div></section>
 <section class="wrap discoveries" id="odkrycia">
 <div class="section-head"><h2>Ostatnie odkrycia</h2><button class="textlink" data-archive="d">Całe archiwum <svg class="icon"><use href="#i-arrow"/></svg></button></div>
 <div class="features">
-<a href="https://adamzorib.github.io/krzemieniewo/#rachunek"><div class="scan"><img loading="lazy" src="assets/kronika-krzemieniewo.jpg" alt="Liczba uczniów w trzech szkołach gminy Czarne" style="object-position:50% 24%"></div><div class="eyebrow">Krzemieniewo · 2025</div><h3>Ile dzieci chodziło do szkoły?</h3><p>W dwóch dokumentach gminy pojawiają się liczby 28 i 35. Różnicę wyjaśnia jedna kolumna w tabeli z podziałem na klasy.</p><span class="textlink">Czytaj w kronice <svg class="icon ext" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+<a href="https://adamzorib.github.io/kijno/#kumm"><div class="scan"><img loading="lazy" src="assets/odkrycie-kijno.webp" alt="Wiadomość z grudnia 1912 roku o sprzedaży dóbr Marienhof"></div><div class="eyebrow">Kijno · 1912</div><h3>450 000 marek pod choinkę</h3><p>Toruńska gazeta podała nazwiska sprzedającego i kupującego. Przy powierzchni majątku zecer najpewniej dołożył jedno zero.</p><span class="textlink">Czytaj w kronice <svg class="icon ext" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+<a href="https://adamzorib.github.io/kijno/#urna"><div class="scan"><img loading="lazy" src="assets/odkrycie-urna.webp" alt="Popielnica z nosem na szyjce, ilustracja z leksykonu Maxa Eberta" style="object-position:50% 0"></div><div class="eyebrow">Kijno · wczesna epoka żelaza</div><h3>Urna z nosem</h3><p>Najstarszy ślad na wspólnej osi czasu trafił z Marienhof do muzeum w Gdańsku. Razem z nim żelazna pęseta.</p><span class="textlink">Czytaj w kronice <svg class="icon ext" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
+<a href="https://adamzorib.github.io/sokole/#limburski"><div class="scan"><img loading="lazy" src="assets/odkrycie-ser.webp" alt="Ogłoszenie serowarni Kuntza z Falkenwalde"></div><div class="eyebrow">Sokole · 1921</div><h3>Limburski z Falkenwalde</h3><p>Hugo Kuntz miał co tydzień kilka cetnarów sera do sprzedania. Skrzynie musiał przysłać kupujący.</p><span class="textlink">Czytaj w kronice <svg class="icon ext" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
 <a href="https://adamzorib.github.io/nadziejewo/#debrzno"><div class="scan"><img loading="lazy" src="assets/kronika-nadziejewo.jpg" alt="Walter Dogs i Walter Drechsler w spisie uczniów z Debrzna" style="object-position:50% 24%"></div><div class="eyebrow">Nadziejewo · 1896</div><h3>Dwaj Walterowie, jedna litera</h3><p>Program odczytał nazwisko chłopca z Hansfelde jako Bogs. W następnym wierszu jest inny Walter. Co widać po powiększeniu obu nazwisk?</p><span class="textlink">Czytaj w kronice <svg class="icon ext" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
-<a href="https://adamzorib.github.io/kijno/#studnie"><div class="scan"><img loading="lazy" src="assets/kronika-kijno.jpg" alt="Drogi do zakładu w Kijnie i do Sokola II w wykazie z 1988 roku" style="object-position:50% 24%"></div><div class="eyebrow">Kijno · 1964–1988</div><h3>Dokąd prowadzi droga do Sokola II?</h3><p>W tabelach geologów obie studnie mają ten sam adres. W spisie dróg Kijno i Sokole II pojawiają się w dwóch kolejnych wierszach.</p><span class="textlink">Czytaj w kronice <svg class="icon ext" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
 <a href="https://adamzorib.github.io/sokole/#dominas"><div class="scan"><img loading="lazy" src="assets/kronika-sokole.webp" alt="Staw i drogi na mapie Falkenwalde" style="object-position:50% 24%"></div><div class="eyebrow">Sokole · 1946</div><h3>Kto znalazł szkolne drzwi?</h3><p>Klementyna Dominas zapamiętała brakujące skrzydło drzwi, zebranie na werandzie sołtysa i osiemnaścioro dzieci zapisanych do szkoły.</p><span class="textlink">Czytaj w kronice <svg class="icon ext" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
 <a href="https://adamzorib.github.io/domislaw/#balon"><div class="scan"><img loading="lazy" src="assets/kronika-domislaw.jpg" alt="Niemiecka notatka prasowa o wypadku przy majątku Domslaff" style="object-position:50% 24%"></div><div class="eyebrow">Domisław · 1901</div><h3>Czterej oficerowie w balonie</h3><p>Gdzie balon zahaczył o słup telegraficzny? Nazwę majątku czytelnicy niemieckiej gazety poznali dopiero po odwróceniu kartki.</p><span class="textlink">Czytaj w kronice <svg class="icon ext" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
 <a href="https://adamzorib.github.io/sierpowo/#park1915"><div class="scan"><img loading="lazy" src="assets/kronika-sierpowo.jpg" alt="Relacja prasowa z Chojnic w gazecie z 11 grudnia 1915 roku" style="object-position:50% 24%"></div><div class="eyebrow">Sierpowo · 1915</div><h3>Śpiew w parku majątku</h3><p>Dzięki relacji z sądu w Chojnicach wiemy, co spotkało jednego z rosyjskich jeńców w Breitenfelde. Jego nazwiska nadal szukamy.</p><span class="textlink">Czytaj w kronice <svg class="icon ext" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>
 
 <a href="https://adamzorib.github.io/nadziejewo/#doc-p135"><div class="scan"><img loading="lazy" src="assets/pismo.webp" alt="Fragment wydania przywileju dla Nadziejewa"></div><div class="eyebrow">Nadziejewo · 1374</div><h3>Dwa skreślenia przy nazwisku sołtysa</h3><p>Jak miał na nazwisko Petir? Wydawca przywileju wyjaśnił w przypisie, co pisarz poprawiał na marginesie rękopisu.</p><span class="textlink">Otwórz dokument <svg class="icon ext" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
 <a href="https://adamzorib.github.io/bincze/#doc-beczka"><div class="scan"><img loading="lazy" src="assets/znalezisko.webp" alt="Wycinek niemieckiej gazety z lipca 1887 roku"></div><div class="eyebrow">Bińcze · 1887</div><h3>Co kryła beczka na dnie stawu?</h3><p>Pod torfem i mułem znaleziono trzy ołowiane dzbany, mosiężną misę i grot włóczni. O odkryciu donosiła gazeta z Torunia.</p><span class="textlink">Przeczytaj doniesienie <svg class="icon ext" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
-<a href="https://adamzorib.github.io/domislaw/#doc-rozklad"><div class="scan"><img loading="lazy" src="assets/kolej.webp" alt="Rozkład kolejowy z przystankiem Domslaff"></div><div class="eyebrow">Domisław · 1899</div><h3>Porannym pociągiem do Chojnic</h3><p>O 6.47 w Czarnem, o 7.02 w Domisławiu. Zajrzyj do rozkładu z jesieni 1899 roku i sprawdź, co oznaczały krzyżyki przy godzinach.</p><span class="textlink">Sprawdź rozkład <svg class="icon ext" aria-hidden="true"><use href="#i-ext"/></svg></span></a>
 </div></section>
 <section id="postacie" aria-label="Postacie z historii regionu" class="wrap people-intro">
 <a href="paul-panske.html">

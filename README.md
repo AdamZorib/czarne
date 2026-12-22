@@ -47,6 +47,14 @@ Przenieś do katalogu głównego repozytorium `adamzorib/czarne` pliki wymienion
 Dokumenty są reprodukcjami wydań z 1921 i 1935 roku. Nazwy plików odnoszą się do stron drukowanych. Strony 24, 162 i 163 pokazano we fragmentach, strony 116, 117 i 51 w całości. Obraz 69 z wydania toruńskiego pochodzi bezpośrednio z Kujawsko-Pomorskiej Biblioteki Cyfrowej. Fotografia, fragment życiorysu i karta tytułowa zostały odczytane z artykułu Jerzego Szwankowskiego. Dane bibliograficzne i odsyłacze znajdują się pod koniec opowieści. Portret jest fotografią archiwalną. Współczesny montaż okładkowy wykorzystuje także mapę oraz fragment druku. Przy przenoszeniu strony zachowaj podpisy, odnośniki i pliki licencji.
 
 
+## Nazwiska i porównania · 22 grudnia 2026
+
+`nazwiska.html` tworzy polecenie `python3 -B narzedzia/nazwiska.py`. Uruchom je po każdym odświeżeniu indeksu. Program bierze zdania z `indeks.js`, listę nazwisk z `narzedzia/nazwiska.txt`, a wygląd strony z `narzedzia/nazwiska-szablon.html`. Nie poprawiaj ręcznie `nazwiska.html`, bo zmiany znikną. Na liście są osoby z dokumentów sprzed 1950 roku. Nie dopisuj osób żyjących ani autorów opracowań. Po dopisaniu nazwiska sprawdź, czy program nie znalazł zwykłego słowa albo nazwy miejscowości. Takie trafienia wyłącza się znakiem `!`.
+
+`porownania.html` jest pisana ręcznie. Po zmianie liczby lub daty w kronice trzeba ją poprawić także tutaj. Obie strony korzystają z `podstrony.css` i `podstrony.js`.
+
+Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny rok w słowniku ERAS w `narzedzia/indeks.py`.
+
 ## Jak korzystać
 
 - Wpisz „Helena Patalas”, „Dumke”, „Baerenhuette” albo „huta szkła”. Wyszukiwarkę otwiera też Ctrl + K lub ⌘ + K. Zaznacz miejscowość i wybierz rodzaj materiału. Nazwa wsi jako zapytanie uwzględnia całą jej kronikę oraz wzmianki w pozostałych.
@@ -58,16 +66,16 @@ Dokumenty są reprodukcjami wydań z 1921 i 1935 roku. Nazwy plików odnoszą si
 
 ## Zawartość po dodaniu Czarnego
 
-Indeks z 21 grudnia 2026 r. obejmuje 24 strony, po dwie dla każdej miejscowości. W portalu można wyszukać 3075 pozycji i 750 wpisów kalendarium z lat 1342–2026. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 22 grudnia 2026 r. obejmuje 24 strony, po dwie dla każdej miejscowości. W portalu można wyszukać 3177 pozycji i 783 wpisy kalendarium, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
 | Miejscowości | 12 |
-| Części kronik | 536 |
+| Części kronik | 550 |
 | Rozdziały opowieści | 350 |
-| Indeksy osób | 416 |
-| Dokumenty i ilustracje | 506 |
-| Bibliografie | 1255 |
+| Indeksy osób | 430 |
+| Dokumenty i ilustracje | 515 |
+| Bibliografie | 1320 |
 
 ## Odświeżanie po zmianach w kronikach
 

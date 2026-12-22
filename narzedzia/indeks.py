@@ -13,6 +13,8 @@ PLACES = 'biernatka bincze domislaw kijno krzemieniewo loza nadziejewo raciniewo
 NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Raciniewo Sierpowo Sokole Wyczechy Czarne'.split()
 # Pozycje rozpoznane na złożonych arkuszach, w pikselach podglądu 1260 x 859
 PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127)]
+# Epoki bez roku w kalendariach. Liczba służy tylko do ustawienia kolejności na osi czasu.
+ERAS = {'Wczesna epoka żelaza': -600}
 
 def read_page(job):
     slug, story, cache = job
@@ -98,7 +100,9 @@ def build(cache):
             when = first(el,'./a|./th')
             desc = first(el,'./span|./td')
             target = el.xpath('./a/@href')
-            yr = int(re.search(r'(?:1[3-9]|20)\d\d',when)[0])
+            found = re.search(r'(?:1[3-9]|20)\d\d',when)
+            if not found and when not in ERAS: raise ValueError(f'Nieznana data {slug} {when}')
+            yr = int(found[0]) if found else ERAS[when]
             dest=anchor(target[0] if target else 'kalendarium')
             dates.append([yr,i,when,desc,dest])
         counts=Counter(r[1] for r in rows if r[0]==i)

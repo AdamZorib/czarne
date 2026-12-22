@@ -235,7 +235,7 @@ const mobile=matchMedia('(max-width:580px)');
 function hint(){ $('#findType').querySelector('[value=d]').textContent=mobile.matches?'Czytelnia':types.d; $('#query').placeholder=innerWidth<360?'Szukaj w kronikach':mobile.matches?'Nazwisko lub temat…':'Nazwisko, miejscowość lub temat…' }
 hint();window.addEventListener('resize',hint);
 // Wspólne kalendarium
-const periods=[['Cała historia',0,3000],['Do 1771',0,1771],['1772–1918',1772,1918],['1919–1944',1919,1944],['1945–1989',1945,1989],['Od 1990',1990,3000]];
+const periods=[['Cała historia',-9999,3000],['Do 1771',-9999,1771],['1772–1918',1772,1918],['1919–1944',1919,1944],['1945–1989',1945,1989],['Od 1990',1990,3000]];
 $('#epochs').innerHTML=periods.map(([s],i)=>'<button data-epoch="'+i+'">'+s+'</button>').join('');
 let epoch=0,page=0,filtered=[];
 function eventRow([,i,when,what,target]){
@@ -399,6 +399,7 @@ $$('[data-about]').forEach(b=>b.onclick=()=>info('O projekcie',
  '<h3>Jak szukać?</h3><p>Wpisz nazwisko, dawną nazwę lub rok. Możesz pominąć polskie znaki i użyć pisowni „Baerenhuette”. Skrót Ctrl + K lub ⌘ + K otwiera wyszukiwarkę. Wybierz rodzaj wyniku i miejscowość, żeby zawęzić poszukiwania. Na stronie internetowej przyciskiem „Kopiuj link” udostępnisz cały wynik wraz z filtrami. Zakładki pozostają w tej przeglądarce.</p>'+
  '<p>Indeks z '+date+' obejmuje '+dates.length+' dat w kalendarium, '+countType('p')+' wpisów w indeksach osób, '+countType('d')+' materiałów w czytelniach oraz '+countType('z')+' pozycji bibliograficznych. Źródła i nazwiska mogą się powtarzać. Wyszukiwarka obejmuje treść rozdziałów, opisy skanów i bibliografię. Nie odczytuje liter z obrazów.</p>'+
  '<h3>Skąd pochodzą informacje?</h3><p>Wyniki prowadzą do odpowiednich części kronik, gdzie znajdziesz numerowane przypisy. Przy poszukiwaniach genealogicznych sprawdź nazwę powiatu i datę dokumentu. Zbieżność nazwisk sama w sobie nie dowodzi pokrewieństwa.</p>'+
+ '<p><a href="nazwiska.html">Skorowidz nazwisk</a> zbiera osoby z dokumentów sprzed 1950 roku. <a href="porownania.html">Porównania</a> zestawiają nadania, szkoły, ceny majątków i dzieje kolei. Każda pozycja prowadzi do rozdziału z przypisami.</p>'+
  '<p>Oś czasu łączy kalendaria miejscowości. Daty mogą oznaczać wydanie źródła lub datę znaną z późniejszego przekazu. „Ciekawostka dnia” pochodzi z tych kalendariów i zmienia się o północy czasu polskiego. „Ostatnie odkrycia” to wybór redakcyjny z bieżącego wydania.</p>'+
  '<div><button class="outline" data-archive="z">Przeglądaj bibliografię</button></div>'));
 
@@ -409,5 +410,5 @@ $$('[data-cover]').forEach(b=>b.onclick=()=>info('Ilustracje i licencje',
  '<h3>Okładki miejscowości</h3><p>Miniatury pochodzą z dwunastu kronik Adama Birosza. Ich autor wykorzystał AI. Okładka Czarnego jest interpretacją malarską, z wyobrażoną zabudową. W miniaturach dopasowano kadry. Przy części okładek za wzór posłużyły fotografie albo widokówka. Źródła i licencje przedstawiamy za opisami kronik.</p><ul>'+
  credits.map(([i,by,link,lic])=>'<li>'+nameOf(i)+' · '+by+' · <a href="'+esc(link)+'">materiał źródłowy</a> · '+(lic?'<a href="https://creativecommons.org/licenses/by-sa/'+lic+'/">CC BY-SA '+lic.replace('/pl',' PL')+'</a> (także ilustracja)':'fotografia w domenie publicznej')+'</li>').join('')+
  '</ul><h3>Mapa</h3><p>Archiwum Map WIG, seria Meßtischblatt 1∶25 000. Po lewej <a href="'+mapSource+'2367_Hammerstein_1935_300dpi_AMPG.jpg">2367 Hammerstein</a>, AMPG, z poprawkami z 1935 roku. Po prawej <a href="'+mapSource+'2368_(976)_Ruthenberg_1934_IfL.jpg">2368 Ruthenberg</a>, wydanie 1934 z uzupełnieniami z 1935 r., Leibniz-Institut für Länderkunde w Lipsku. Zestawiono i dopasowano wycinki dwóch skanów. Kolor papieru i czytelność obu arkuszy różnią się. Współczesne etykiety są orientacyjne.</p>'+
- '<h3>Dokumenty</h3><p>Fragmenty w dziale odkryć prowadzą do reprodukcji w kronikach. Są to wydanie przywilejów Paula Panskego z 1921 roku, <i>Thorner Ostdeutsche Zeitung</i> z 24 lipca 1887 roku oraz rozkład jazdy z 1899 roku. Oryginały są opisane przy skanach.</p>'));
+ '<h3>Dokumenty</h3><p>Fragmenty w dziale odkryć prowadzą do reprodukcji w kronikach. Obok wycinków prasowych są wśród nich strona z wydania przywilejów Paula Panskego z 1921 roku, mapa okolic Sokola i popielnica z leksykonu Maxa Eberta. Oryginały są opisane przy skanach.</p>'));
 })();

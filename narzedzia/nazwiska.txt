@@ -1,0 +1,223 @@
+# Nazwiska do wspólnego skorowidza (nazwiska.html). Wiersz: Nazwisko|odmianka|odmianka !wyjątek # uwaga
+# Wyjątek to nazwa miejscowości albo slug:kotwica. Pomija trafienie, które nie jest nazwiskiem mieszkańca.
+# Wpisujemy osoby z dokumentów sprzed 1950 roku. Nie dopisujemy osób żyjących ani autorów opracowań.
+Anclam, Tylike von|Tylike
+Auanten
+Bakso
+Balkow
+Balso
+Bartelsche
+Bartz
+Beer # Ród z podania o przywileju Bińcza i rodzina garbarza z Czarnego. Nic nie wskazuje na związek między nimi.
+Behlke
+Benda
+Benfke
+Berend, Berent|Berend|Berent
+Berg !Raciniewo !Czarne !Bińcze !Biernatka !Wyczechy !Łoża !Krzemieniewo !Domisław !Nadziejewo !Sierpowo !Kijno
+Bernkows
+Bernsten
+Betner
+Bleck
+Bohnstedt
+Borcherth|Borcherth|Borchewth
+Born, von Born, Borna|Born|Borne|Bornego|Borna|Bornowie
+Böse
+Broh
+Brun
+Brunn
+Bryhllin
+Bubock
+Buchholz !Krzemieniewo !Raciniewo
+Buth
+Büttner
+Butzken, von Butzkendorff|Butzken|Butzkendorff
+Caminer
+Carstenn
+Dallmann
+Damerow
+Damrau
+Dieckmann # Pastor z Olszanowa. Nadzorował szkoły w trzech wsiach.
+Dietz
+Dittmer, Dittmar|Dittmer|Dittmar|Ditmer # Dwaj mieszkańcy sąsiednich wsi przyjęli obywatelstwo Gdańska, jeden w 1727, drugi w 1746 roku.
+Doeke
+Dogs
+Domsin, Fomsin|Domsin|Fomsin
+Donner
+Dorau
+Doring
+Dorpowski|Dorpowsk
+Dörschlag
+Draheim
+Drat
+Dumke, Dumcke|Dumke|Dumcke|Dumske
+Dumkow
+Ehrenwerth
+Ephraim
+Eymann
+Fabricius # Joachim w 1591 roku został pastorem Domisławia i Nadziejewa. Johann z Bińcza działał ponad sześćdziesiąt lat później.
+Fetkenauer
+Flehmer
+Foytke
+Franck, Frank|Franck|Frank
+Galimski|Galimsk
+Gamp
+Gause
+Gehrke !Łoża # Nauczyciel z Sokola uczył także dzieci z Kijna.
+Gerdtke
+Gerwin
+Götzendorff, von|Gotzendorff|Götzendorf|Götzendorff !Sierpowo
+Goltz
+Gottschalk
+Greger
+Grelle
+Griemacher
+Grohe
+Grossmann|Grossmann|Grossmanin
+Groth, Grothe|Groth|Grothe
+Grunewald
+Grützmacher
+Gutzke
+Gutzmann
+Hartwich
+Hass
+Heller
+Hinte, Kinte|Hinte|Kinte
+Hinz
+Hirsch # Dwaj różni ludzie: kupiec z Czarnego i pośrednik w handlu ziemią spoza okolicy.
+Hoffmann # Nazwisko pospolite. W kronikach noszą je różni ludzie.
+Holder-Egger
+Hollatz
+Holtz
+Holzenbach
+Hoppa
+Hutt
+Ingwer
+Jaffé
+Janke
+Kaul
+Ketzell
+Kiełpiński|Kiełpińsk
+Kleist
+Klettke
+Klutsche
+Knut, Kasper|Knut
+Koch
+Kofahl
+Kohlmeier
+Konarski|Konarsk|Konarsc
+Konig, König|Konig|König
+Kopke
+Korthals
+Kramm
+Kranz
+Krause # Nazwisko pospolite. W kronikach noszą je różni ludzie.
+Kretschmer
+Kropp
+Krull, Kroll|Krull|Kroll
+Kruse
+Kumerow
+Kumm
+Kuntz
+Kutz
+Larrau
+Lindenblatt
+Lisitzki|Lisitzk
+Löscher
+Mackensen
+Manke
+Manteuffel|Manteuff|Manteufel|Mantenfel
+Marun
+Maske|Maske|Maskke
+Mehling
+Meier
+Miethke
+Molkenthin
+Müller !Wyczechy !domislaw:kaplica # Nazwisko pospolite. W kronikach noszą je różni ludzie.
+Neidel
+Neumann, Neuman|Neumann|Neuman
+Nitz !Raciniewo
+Orthmann
+Paetz
+Pahl
+Pankenin, Panknin|Pankenin|Panknin
+Panske !Biernatka !Bińcze !Kijno !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sierpowo !Sokole !Wyczechy !Domisław
+Patzwal
+Pauly
+Petzin
+Pfefferkorn
+Pich
+Polnitz, von|Polnitz
+Priebe
+Przytarski|Przytarsk|Przytarsc
+Przywidzki|Przywidzk|Przycvidsk
+Pukall
+Puttkammer
+Putzwaldt
+Ramel
+Raytz
+Rehbronn
+Retzlaff
+Rieck
+Rock
+Roeglien
+Ross
+Rost
+Rudnick
+Ruskj
+Russ
+Rutz
+Saleske
+Salinger
+Schacht
+Schalow
+Schenrog
+Schikorra
+Schmidt # Nazwisko pospolite. W kronikach noszą je różni ludzie.
+Schreiber
+Schröder
+Schülke, Schulke|Schülke|Schulke
+Schultz, Schulz|Schultz|Schulz|Szulc # Nazwisko pospolite. W kronikach noszą je różni ludzie.
+Schutsak
+Schütz
+Semcro, Simero|Semcro|Simero
+Semronn
+Senkpiel
+Sommer
+Somnitz
+Spann
+Splettstößer
+Spohn
+Stahlke
+Stark, Sztark|Stark|Sztark
+Steffen
+Steinhaus
+Stendell
+Stolpmann
+Tetzlaff
+Tulichius
+Unruh
+Utke
+Viehstaedt|Viehstaedt|Viehstädt
+Villmann
+Vogler
+Wachtman
+Walde, a / von dem|Walde
+Warncke, Warnske|Warncke|Warnske
+Wassermann
+Weck
+Wejher, Weiher|Wejher|Weiher
+Wentzlaff
+Werner !Czarne
+Wernick
+Wiese
+Wilckens, Wilkens|Wilckens|Wilkens
+Willisen, Willissen|Willisen|Willissen
+Wohlgemuth
+Zabel
+Zart
+Ziegenhagen
+Zihm
+Zill
+Zimerman|Zimerman|Zimmerman
+Zitzewitz
+Zühlsdorff

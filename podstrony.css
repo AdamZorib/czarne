@@ -109,3 +109,4 @@
 #relacje tbody td{white-space:normal;font-weight:400}
 @media(max-width:800px){.battle{grid-template-columns:1fr}.battle figure{max-width:270px}}
 @media(max-width:680px){.days li{grid-template-columns:1fr;gap:6px}.days b{display:inline}.days span{display:inline;margin-left:10px}.days p{grid-row:auto}.flag{display:inline-flex}}
+.prose p:not(.eyebrow){max-width:68ch;margin:0 0 14px;font:17px/1.7 var(--reading);color:#363e34}

@@ -2,7 +2,7 @@
 
 Czarne • Hammerstein | 1395–2026
 
-Tekst do czytania na głos · 72 rozdziały · opracowanie z pomocą AI · 21 XII 2026
+Tekst do czytania na głos · 74 rozdziały · opracowanie z pomocą AI · 21 XII 2026
 
 ## I. Miasto nad Czernicą
 
@@ -166,7 +166,7 @@ _Źródła 3, 7._
 
 Spróbujmy umówić się w Czarnem przed kościołem. Nawet przy znajomości miejscowych ulic można się rozminąć. Dzisiaj dobrze byłoby podać wezwanie. Na początku siedemnastego wieku należałoby jeszcze ustalić, o którym roku rozmawiamy i na czyje nabożeństwo czekamy.
 
-Reformacja dotarła na ziemię człuchowską w szesnastym wieku. Znamy imię duchownego, który miał służyć tutejszej wspólnocie. W starym wykazie ordynacji, którego wypis udostępnił historyk Hermann Freytag, pod piętnastym kwietnia tysiąc pięćset siedemdziesiątego szóstego roku pojawia się Kaspar Funcke. Pochodził z okolicy Sławna. Przy jego nazwisku wskazano kościół w Hammerstein.
+Reformacja dotarła na ziemię człuchowską w szesnastym wieku. Znamy imię duchownego, który miał służyć tutejszej wspólnocie. W starym wykazie ordynacji, którego wypis udostępnił historyk Hermann Freytag, pod piętnastym kwietnia tysiąc pięćset siedemdziesiątego szóstego roku pojawia się Kaspar Funcke. Pochodził z okolicy Sławna. Przy jego nazwisku wskazano kościół w Hammerstein. Freytag przypuszczał, że pastor nazywał się naprawdę Francke i że to Caspar Franck z Darłowa, który studiował w Wittenberdze i w Królewcu. Około tysiąc pięćset siedemdziesiątego dziewiątego roku objął parafię w Crangen koło Sławna. Jego córka Judith wyszła za pastora Petera Hille. To zapewne on przejął kościół w Hammerstein po teściu.
 
 Tutejsi ewangelicy przez pewien czas korzystali z kościoła Mariackiego. W tysiąc sześćset dziesiątym roku go utracili. Zanim zdobyli pozwolenie, żeby spotykać się w ratuszu, upłynęły dwa lata. W ciągu tygodnia mieszkańcy przychodzili tam w sprawach miejskich. Teraz mieli wracać także na modlitwę.
 
@@ -174,7 +174,7 @@ Dla katolików dzieje parafii też mają więcej niż jeden początek. Średniow
 
 Ratusz miał jeszcze wielokrotnie powracać w sporach o prawo do odprawiania nabożeństw. Wcześniej jednak z północy nadeszła wiadomość o zbliżających się żołnierzach. I nagle dla mieszkańców ważniejsze od miejsca niedzielnego spotkania mogło się stać miejsce, w którym dałoby się bezpiecznie przechować zapas żywności.
 
-_Źródła 8, 23, 13, 65._
+_Źródła 8, 23, 13, 65, 195._
 
 ### 13. Czterdzieści jeden kilometrów do Czarnego (Kwiecień 1627)
 
@@ -234,11 +234,13 @@ W tysiąc sześćset siedemdziesiątym szóstym roku ewangelicy poświęcili ko�
 
 Po drodze miejska historia zdążyła dopisać tyle nieszczęść, że łatwo zgubić rachubę. Pożar w tysiąc sześćset sześćdziesiątym piątym roku, najpewniej ten sam, który gminne opracowanie kładzie dziesięć lat wcześniej. Następny siódmego marca tysiąc sześćset dziewięćdziesiątego trzeciego. W czasie wojny północnej rekwizycje. W tysiąc siedemset dziewiątym roku zaraza. Później jeden z tych krótkich odstępów między budową i stratą, które musiały mieszkańcom szczególnie zapadać w pamięć. Dwa lata po wzniesieniu w tysiąc siedemset szesnastym roku kościół spłonął. Odbudowa zajęła dłużej, niż budowla stała. Tak mówi gminne opracowanie. Goedtke zapisał z tych lat dwudziesty czwarty lipca tysiąc siedemset dziewiętnastego roku, kiedy pastor Ulrich Troles wyniósł z ognia tylko podręczną Biblię.
 
+Inne książki mają inne daty. Goldbeck napisał w tysiąc siedemset osiemdziesiątym dziewiątym roku, że miasto spłonęło całkowicie trzy razy. W tysiąc sześćset siedemdziesiątym trzecim, tysiąc siedemset dwudziestym i tysiąc siedemset pięćdziesiątym piątym. Pierwszej z tych dat nie znaleźliśmy nigdzie indziej. Druga różni się o rok od zapisu Goedtkego. Leksykon z tysiąc osiemset czterdziestego piątego roku zna tylko jeden pożar i kładzie go na rok tysiąc siedemset szesnasty. Kto miał rację, nie wiemy.
+
 Z połowy osiemnastego wieku mamy w Czarnem pamiątkę, której wciąż można się przyjrzeć z bliska. To katolicki kościół Wniebowzięcia Najświętszej Maryi Panny. W różnych miejscach przeczytamy o roku pięćdziesiątym szóstym albo siódmym. Diecezjalny opis obejmuje budową oba te lata. Drewniane belki wyznaczają pola ścian. Więźbę osłania gont, a zwieńczenie wieży ma kształt baniastego hełmu z latarnią.
 
 W środku warto poszukać rzeczy, którą da się przenieść z jednego kościoła do drugiego, choć potrzeba do tego kilku silnych rąk. Kamienną chrzcielnicę opisuje się jako gotycką. Jej datowanie na czternasty wiek jest przypuszczeniem. Już sama możliwość, że jest starsza od ścian o kilka stuleci, pozwala inaczej pomyśleć o słowie „ocalało”.
 
-_Źródła 23, 3, 13, 14, 63, 64._
+_Źródła 23, 3, 13, 14, 63, 64, 120, 190._
 
 ### 17. Kto mógł wziąć drzewo z lasu (1764–1819)
 
@@ -266,15 +268,17 @@ W pierwszym wierszu naliczono dwa tysiące pięćset siedemnaście osób. W drug
 
 Ta sama książka zna też małe osady, które łatwo przeoczyć. Miastu podlegało ich sześć. W Heinrichsburgu mieszkało dziewiętnaście osób, w Louisenhöh piętnaście, w Neumannshof czternaście. Hardelbruch był leśniczówką miejską, na sześć osób. W Bürgershof żyło pięcioro ludzi. Szósta osada to Walkmühle, czyli folusz. Jeden dom i sześć osób. Prawie osiemdziesiąt lat wcześniej Goldbeck pisał o foluszu sukienników ćwierć mili od miasta, czyli niecałe dwa kilometry. To najpewniej to samo miejsce, choć podręcznik nie mówi, czy jeszcze coś tam folowano. Leśniczówka Jägersberg, z dziewięciorgiem mieszkańców, należała już do majątku.
 
+Po wojnie osady dostały polskie nazwy. Urzędowy wykaz z dwudziestego ósmego kwietnia tysiąc dziewięćset czterdziestego siódmego roku zmienia Jägersberg na Sarniak, Neumannshof na Śliwin, Hardelbruch na Borowinę, a Louisenhöh na Przysnobórz. Tartak Johannamühle to w nim Zapaść. Walkmühle nazwano Trawno, ale tu trzeba uważać. Wykaz obejmuje cały powiat i nie mówi, gdzie leży która osada. Folusz był dawniej także pod Białym Borem.
+
 Obok liczb widnieją nazwy instytucji. W sprawach szkolnych i kościelnych obie części mają do siebie bardzo blisko. Na papierze wystarczyło kilka centymetrów, żeby urzędnik rozdzielił ludzi, którzy mogli każdego dnia spotykać się na tej samej ulicy.
 
-_Źródła 3, 15, 4, 185, 120._
+_Źródła 3, 15, 4, 185, 120, 194._
 
 ### 19. Pięćdziesięciu czterech sukienników (1780–1885)
 
 Z czego żyli ludzie z pierwszej kartki, tej podpisanej słowem miasto? Zacznijmy sto lat wcześniej. W tysiąc siedemset osiemdziesiątym roku w Hammerstein było sto trzydzieści osiem domów i ośmiuset siedemdziesięciu sześciu mieszkańców. Wśród nich pięćdziesięciu czterech mistrzów sukienniczych. Jeden na szesnaście osób, licząc razem z niemowlętami. Pamiętamy siedmiu ludzi od sukna z rejestru poborowego. Przez dwa stulecia cech urósł do wielkości małej armii.
 
-Opisał to Johann Friedrich Goldbeck w wielkiej topografii Prus. Cech miał własny folusz na strumieniu, który nazywano Leniwą Strugą. Sukno sprzedawano przeważnie do Chojnic. Ziemia pod miastem była piaszczysta i licha, więc okoliczni ludzie wypalali smołę i trzymali pszczoły w barciach. Goldbeck zanotował też, że jak sięga pamięć, nie było tu nigdy pomoru bydła. Przypisywano to zdrowej wodzie z rzeki.
+Opisał to Johann Friedrich Goldbeck w wielkiej topografii Prus. Cech miał własny folusz na strumieniu, który nazywano Leniwą Strugą. Na rzece, w samym mieście, pracował młyn zbożowy, a przy nim tartak i młyn do mielenia kory. Sukno sprzedawano przeważnie do Chojnic. Ziemia pod miastem była piaszczysta i licha, więc okoliczni ludzie wypalali smołę i trzymali pszczoły w barciach. Goldbeck zanotował też, że jak sięga pamięć, nie było tu nigdy pomoru bydła. Przypisywano to zdrowej wodzie z rzeki.
 
 W tej samej książce znajdziemy dalszy ciąg historii Aleksandra Unruha. Po rozbiorze w zamku urządzono urząd królewskich dóbr. Dawny starosta umiał jednak udowodnić, że część majątku kupił za własne pieniądze. W tysiąc siedemset osiemdziesiątym siódmym roku król mu ją oddał, razem z zamkiem.
 
@@ -284,13 +288,31 @@ Podział na miasto i majątek widać też w słowniku miejscowości z tysiąc os
 
 Dwadzieścia lat później inny urzędnik wydrukował tabelę wszystkich miast tej części Prus. Przy Hammerstein w rubryce kotłów do pędzenia wódki stoi dziewiętnaście. W Gdańsku, trzydzieści razy większym, osiemnaście. Do tego sto dwadzieścia trzy domy z prawem warzenia piwa. Nie znaczy to, że w każdym warzono. Pokazuje jednak, o co przed rozbiorem toczył się spór ze starostą.
 
-Potem sukno zaczęło przegrywać. W tysiąc osiemset drugim roku pracowało jeszcze pięćdziesiąt warsztatów. Autor opisu Prus z lat trzydziestych tego stulecia pisze, że rzemiosło, tak jak w sąsiednich miasteczkach, bardzo podupadło. Przyczyny nie podaje. Zajrzyjmy na koniec do książki adresowej z tysiąc osiemset osiemdziesiątego piątego roku. Są w niej trzej kupcy handlujący suknem i dwie farbiarnie. Jest piwowar Gutzmann i drukarz Zorl. Sukiennika nie ma żadnego. Książka mogła kogoś pominąć, ale pięćdziesięciu czterech mistrzów trudno przeoczyć.
+Potem sukno zaczęło przegrywać. W tysiąc osiemset drugim roku pracowało jeszcze pięćdziesiąt warsztatów. W tysiąc osiemset pięćdziesiątym ósmym książka adresowa naliczyła trzydziestu jeden sukienników. Autor opisu Prus z lat trzydziestych tego stulecia pisze, że rzemiosło, tak jak w sąsiednich miasteczkach, bardzo podupadło. Przyczyny nie podaje. Zajrzyjmy na koniec do książki adresowej z tysiąc osiemset osiemdziesiątego piątego roku. Są w niej trzej kupcy handlujący suknem i dwie farbiarnie. Jest piwowar Gutzmann i drukarz Zorl. Sukiennika nie ma żadnego. Książka mogła kogoś pominąć, ale pięćdziesięciu czterech mistrzów trudno przeoczyć.
 
 Między sklepem z galanterią a handlarzem szkła wpisano w niej jeszcze garbarza. Nazywał się Jacob Beer. O nim samym prawie nic nie wiemy, za to o jednym z jego synów będzie w tej opowieści osobny rozdział. Tymczasem miasteczko, w którym zamilkły krosna, czekało na kolej. Zanim przyjechał pierwszy pociąg, niektórzy zdążyli zmienić wyznanie, a inni wyjechać za ocean.
 
-_Źródła 120, 121, 122, 78, 7, 185, 186._
+_Źródła 120, 121, 122, 78, 7, 185, 186, 189._
 
-### 20. Chrzest przy księżycu (1842–1867)
+### 20. Osiemdziesięciu sześciu szewców (1858)
+
+Osiemdziesięciu sześciu szewców. Tylu naliczyła w Hammerstein książka adresowa Prus Zachodnich z tysiąc osiemset pięćdziesiątego ósmego roku. Miasto miało dwa tysiące dwustu osiemdziesięciu pięciu mieszkańców. Jeden szewc przypadał więc na dwadzieścia siedem osób. Sami mieszkańcy tylu butów nie potrzebowali, robiono je pewnie także dla wsi i na jarmarki. Tego książka już nie mówi.
+
+Po szewcach idą sukiennicy, trzydziestu jeden. Za czasów Goldbecka było ich pięćdziesięciu czterech. Dalej siedemnastu garncarzy, piętnastu stolarzy, jedenastu krawców i dziesięciu piekarzy. Jest dwóch tkaczy lnu, kapelusznik, dwóch rusznikarzy, dwóch zegarmistrzów i cukiernik. Prawie pół wieku później inna książka znajdzie w tym samym mieście dziesięciu szewców i ani jednego sukiennika.
+
+Burmistrzem był Heller. Doktor Hellgrewe leczył i zasiadał w magistracie. Radny Syring, a może jego krewny, warzył piwo i prowadził gospodę. Wśród rajców miejskich był farbiarz, bednarz, piekarz, dwóch szewców i kupiec Cohn. Kaznodzieja nazywał się Kowalk. W szkole uczyło czterech nauczycieli, a miejsce rektora było puste.
+
+Mieszkańców policzono według wyznania. Tysiąc ośmiuset siedemdziesięciu jeden ewangelików, dwustu dwudziestu dwóch katolików i stu dziewięćdziesięciu dwóch Żydów. Razem daje to dokładnie wszystkich. Zbór baptystów istniał już od szesnastu lat, ale własnej rubryki nie dostał. Trzynaście lat wcześniej leksykon Niemiec podawał tysiąc sześciuset czterdziestu sześciu mieszkańców. Ten leksykon brał jednak liczby ze starszych wykazów, więc nie wiemy, z którego są roku.
+
+Autor zapisał też, co opowiadano o początkach miasta. Miała tu być kopalnia rudy żelaza. Na działce między dwoma ramionami rzeki, zwanej Schleusenhof, stała kiedyś kuźnica. To podał jako fakt. Na najstarszej pieczęci widział górników przy pracy. Napisy wokół nich uznano za arabskie i greckie, a przełożył je uczony z Petersburga. Wyszło mu, że duch mężczyzn sam góry wyrywa, a dzięki zgodzie rośnie to, co małe. Druga pieczęć miała młot, księżyc i gwiazdy. Tłumaczono to tak, że uciekinierzy z Czech, Husyci, mogli tu pracować tylko nocą.
+
+Do tej opowieści trzeba podejść ostrożnie. Kopalni nie potwierdza żaden dokument, jaki znamy, a pieczęci z arabskim napisem nie widzieliśmy. Rok tysiąc trzysta dziewięćdziesiąty piąty, wypisany na drugiej pieczęci, to rok przywileju miasta. Husytów jeszcze wtedy nie było.
+
+Majątek zamkowy ma w książce osobny wiersz. Dwieście dwadzieścia siedem osób, właściciel Livonius. Należały do niego także Sokole i Nadziejewo. Czy to on postawił nowy pałac, nie wiemy.
+
+_Źródła 189, 190, 120, 186, 187, 168._
+
+### 21. Chrzest przy księżycu (1842–1867)
 
 W Wielki Piątek tysiąc osiemset sześćdziesiątego czwartego roku, wieczorem, kaznodzieja z Hammerstein ochrzcił trzy młode kobiety. Jedną z nich była jego najstarsza córka. Potem uklękli na skraju gęstego lasu. Świecił księżyc i było cicho.
 
@@ -306,7 +328,7 @@ W tych latach Berneike przeniósł się do Królewca i zborem kierował Wollerma
 
 _Źródła 166, 167, 168, 169, 170._
 
-### 21. Burmistrz miasteczka Roma (1867–1921)
+### 22. Burmistrz miasteczka Roma (1867–1921)
 
 Roma leży w Australii, w głębi Queenslandu. Jej burmistrzem był człowiek z Hammerstein.
 
@@ -322,7 +344,7 @@ Przy Ruethingu trzeba jednego zastrzeżenia. Książka podaje Hammerstein w Niem
 
 _Źródła 171, 172, 173, 174, 166, 175, 176._
 
-### 22. Na bilecie Hammerstein (16 stycznia 1878)
+### 23. Na bilecie Hammerstein (16 stycznia 1878)
 
 Wyobraźmy sobie pasażera, który w styczniu tysiąc osiemset siedemdziesiątego ósmego roku zamierza pojechać z Człuchowa do Czarnego. Gdyby poszedł na dworzec kilka tygodni wcześniej, musiałby zmienić plany. Jako dzień otwarcia stacji w Hammerstein atlas kolejowy podaje szesnasty stycznia. Odtąd podróż można będzie liczyć także według przystanków. Nowina miała jednak drugą część. W przeddzień otwarcia na stacji manewrowała lokomotywa. Trzej mężczyźni nieostrożnie weszli na jej drogę. Dwaj zginęli na miejscu, trzeci stracił obie nogi. Gazeta z Gdańska zmieściła otwarcie i wypadek w jednej krótkiej notatce. Nazwisk nie podała.
 
@@ -336,7 +358,7 @@ Na bilecie, jaki mógł kupić nasz wyobrażony pasażer, trzeba było szukać n
 
 _Źródła 21, 16, 22, 20, 67._
 
-### 23. Piekarz Lindenblatt (Lipiec – sierpień 1881)
+### 24. Piekarz Lindenblatt (Lipiec – sierpień 1881)
 
 Zanim ta dziewczynka się urodzi, miasto będzie miało za sobą niedobre lato. W lutym tysiąc osiemset osiemdziesiątego pierwszego roku w niedalekim Szczecinku spłonęła synagoga. W lipcu wybuchły tam antyżydowskie rozruchy. Kilka dni później na ulicy w Hammerstein rozległo się wołanie, że zaczyna się rozbijanie.
 
@@ -350,7 +372,7 @@ Zapowiadano nocne patrole obywatelskie. Jak skończył się proces, nie wiemy. W
 
 _Źródła 68, 69, 70, 71, 72, 73, 78, 183._
 
-### 24. Klara i Marta Weck (1882–1911)
+### 25. Klara i Marta Weck (1882–1911)
 
 Klara przyszła na świat dwunastego stycznia tysiąc osiemset osiemdziesiątego drugiego roku. Jej ojciec, Salomon Weck, był kupcem i mistrzem kuśnierskim. Pochodził z Wronek. Przy jego imieniu w berlińskim opracowaniu pojawia się też druga forma, Samuel. Matkę Klary nazywano w domu Fritze. Oficjalnie miała na imię Friederike. Kto będzie kiedyś wypełniał drzewo genealogiczne, powinien wiedzieć, że także przed ślubem nosiła nazwisko Weck.
 
@@ -364,7 +386,7 @@ Na drugą część historii Klary trzeba będzie poczekać do rozdziału o Berli
 
 _Źródła 26, 25, 23._
 
-### 25. Skąd się biorą dwie osoby za dużo (1 grudnia 1885)
+### 26. Skąd się biorą dwie osoby za dużo (1 grudnia 1885)
 
 Przy liczeniu można wpaść w drobną pułapkę. W pierwszej kolumnie po sumie mamy tysiąc czterystu czterdziestu mężczyzn, potem tysiąc pięćset siedemnaście kobiet. Tuż obok wydrukowano małą dwójkę. Kto doda wszystkie trzy liczby, otrzyma o dwie osoby za dużo.
 
@@ -378,7 +400,7 @@ A kiedy za jakiś czas w księdze kościelnej napotkamy liczbę wiernych większ
 
 _Źródła 17, 19, 24._
 
-### 26. Trzy szkoły pod jedną nazwą (1887–1899)
+### 27. Trzy szkoły pod jedną nazwą (1887–1899)
 
 Na dwóch stronach pruskiego wykazu szkolnego można odszukać nauczyciela, który nazywał się Hugo Panske. Jest to dobre miejsce, żeby uprzedzić łatwą pomyłkę. Człowiek, który zebrał i wydał średniowieczne przywileje Czarnego, miał na imię Paul. W szkolnym spisie mamy przed sobą innego człowieka. Przy Hugonie podano datę urodzenia, dwudziesty czwarty marca tysiąc osiemset pięćdziesiątego trzeciego roku, oraz seminarium w Grudziądzu.
 
@@ -392,7 +414,19 @@ Niekiedy w albumie łatwiej rozpoznać dom niż którąkolwiek z osób. A przeci
 
 _Źródła 18, 36, 27, 188._
 
-### 27. Milion za zamek i pieniądze na poligon (Luty – marzec 1884)
+### 28. Chłopcy uczą się palić (1894–1897)
+
+Kilku chłopców schowało się w stajni, żeby pierwszy raz w życiu zapalić. Był dwudziesty szósty marca tysiąc osiemset dziewięćdziesiątego czwartego roku, po południu. Zajęła się słoma. Spłonęła garncarnia mistrza Pirsiga i kilka jego stajni. Nazwisk chłopców gazeta nie podała.
+
+Pirsig, zdun, jest jeszcze w książce adresowej z tysiąc dziewięćset szóstego roku. Czy to ten sam mistrz, nie wiemy.
+
+Rok później, ósmego sierpnia, sygnał pożarowy obudził miasto o czwartej rano. Paliło się u karczmarza Platha i u Heysego, mieszczanina, który żył z roli. Ogień przeszedł na sąsiada, Warnkego. Straż przyjechała szybko, ale budynki stały zbyt blisko siebie i niewiele dało się zrobić. Plath i Heyse byli ubezpieczeni. Warnke stracił prawie wszystko i ubezpieczenia nie miał.
+
+Trzeci pożar wybuchł w sobotę wieczorem, siedemnastego kwietnia tysiąc osiemset dziewięćdziesiątego siódmego roku. Dzień przed Wielkanocą. W tartaku parowym zapaliły się trociny przed maszyną. Robotnicy już wyszli i nie miał kto gasić. Spłonął cały zakład i wiele stosów desek. Właściciel, handlarz drewnem Stolz z Berlina, nie był ubezpieczony. Gazeta przypuszczała, że tartaku nie odbuduje, a kilkuset ludzi straci pracę. Dokładnej liczby nie odczytamy, bo pierwsza cyfra jest na skanie uszkodzona.
+
+_Źródła 191, 192, 193, 187._
+
+### 29. Milion za zamek i pieniądze na poligon (Luty – marzec 1884)
 
 Wróćmy do lat osiemdziesiątych, do sali licytacyjnej. Ósmego lutego tysiąc osiemset osiemdziesiątego czwartego roku sprzedawano majątek Schloss Hammerstein. Młotek zatrzymał się na sumie miliona stu pięćdziesięciu tysięcy marek.
 
@@ -410,7 +444,7 @@ Miasto dostało więc sąsiada, którego będzie słychać co lato. W kwietniu t
 
 _Źródła 75, 76, 74, 77, 79, 144, 187._
 
-### 28. Trzy noce w kwietniu (Kwiecień i czerwiec 1900)
+### 30. Trzy noce w kwietniu (Kwiecień i czerwiec 1900)
 
 Mężczyzna wszedł do sklepu i poprosił o parę podeszew. Kupiec sięgnął po nóż, żeby odciąć je z arkusza skóry. Wtedy klient krzyknął, że kupiec chce go zarżnąć. Wiosną tysiąc dziewięćsetnego roku takie słowa miały straszną moc. W Chojnicach zamordowano gimnazjalistę Ernsta Wintera i choć nie było na to dowodu, rozpuszczono wieść o żydowskim mordzie rytualnym. W Hammerstein mieszkała zamężna siostra zabitego.
 
@@ -424,7 +458,7 @@ Gmina wyznaczyła trzysta marek za wskazanie ludzi, którzy zdemolowali synagog�
 
 _Źródła 80, 81, 82, 83, 84, 85, 25._
 
-### 29. Umowa na dwadzieścia lat (1902–1908)
+### 31. Umowa na dwadzieścia lat (1902–1908)
 
 Nad Gwdą stał spalony młyn. Został po nim dobry spadek wody. Dwudziestego trzeciego maja tysiąc dziewięćset drugiego roku dwudziestu dwóch wspólników założyło spółdzielnię, która miała z tej wody robić prąd. Siedzibę dali jej w Lotyniu, a w nazwie zapisali Wangerow i Breitenfelde. To dzisiejsze Węgorzewo Szczecineckie i Sierpowo.
 
@@ -440,7 +474,7 @@ Inżynier, który potem badał rachunki spółki, uznał, że siła wody wyszła
 
 _Źródła 177, 178, 179, 180, 154._
 
-### 30. Dziesięciu szewców i ani jednego krawca (1906)
+### 32. Dziesięciu szewców i ani jednego krawca (1906)
 
 Trzeci kwietnia, dziewiętnasty czerwca, dwudziesty pierwszy sierpnia, dwudziesty trzeci października. W tych dniach tysiąc dziewięćset szóstego roku w Hammerstein były jarmarki, na bydło, konie i drobny towar. Terminy podała książka adresowa, którą wydawano dla kupców z całych Niemiec. Pod nimi wydrukowała, kto w mieście czym się zajmuje.
 
@@ -458,7 +492,7 @@ W spisie z tysiąc dziewięćset szóstego roku jest jeszcze kupiec bławatny Sa
 
 _Źródła 187, 78, 159, 123, 26, 182, 156._
 
-### 31. No to go sobie obejrzyjcie (Wrzesień 1912)
+### 33. No to go sobie obejrzyjcie (Wrzesień 1912)
 
 Automobil miał przejechać przez miasto szybko. Nie przejechał. Przed Hammerstein, koło ogrodnictwa Welzów, drogę zagrodził tłum i kierowca musiał zwolnić. Panna Welz podała pasażerowi bukiet róż. Podziękował i wziął. Po niej podeszły jeszcze trzy dziewczyny z kwiatami. Dopiero potem samochód ruszył, a ludzie krzyczeli hurra.
 
@@ -474,7 +508,7 @@ Dwa lata później do gazety trafił burmistrz. W maju tysiąc dziewięćset czt
 
 _Źródła 148, 149, 150, 158, 164._
 
-### 32. Ilu żołnierzy zmieści się w jednej rubryce (1887–1914)
+### 34. Ilu żołnierzy zmieści się w jednej rubryce (1887–1914)
 
 Cofnijmy się do roku, w którym w książce dla nauczycieli pojawia się Hugo Panske. Ma on w miejscowej historii jeszcze jedno znaczenie. Wydany przez miasto folder podaje tę właśnie datę przy budowie koszar i poligonu artyleryjskiego. Wiemy już, że pieniądze przyznano trzy lata wcześniej, a rok wcześniej zapowiedziano na poligonie strzelania. Pod datą z folderu mógł się kryć któryś z budynków. Pociągiem można już było dowozić żołnierzy, konie, ciężki sprzęt i potrzebne do ćwiczeń zapasy.
 
@@ -490,7 +524,7 @@ _Źródła 6, 3, 19, 24, 22, 77, 79, 86, 162._
 
 ## IV. Miasto na pograniczu
 
-### 33. Czternaście mogił i obelisk (1914–1918)
+### 35. Czternaście mogił i obelisk (1914–1918)
 
 Szukając w Czarnem cmentarza jeńców, powinniśmy najpierw powiedzieć, o którą wojnę chodzi. Przy Zakładzie Karnym znajduje się cmentarz oznaczony w dokumentacji zabytków jako Lager trzeci Hammerstein. W jego środku jest obelisk. Wokół niego opisano czternaście mogił. Przy nazwie miejsca widnieją dwie daty. Tysiąc dziewięćset czternaście i tysiąc dziewięćset osiemnaście.
 
@@ -504,7 +538,7 @@ Miejska kronika odnotowuje, że w czasie tej wojny zabudowa Czarnego ocalała. O
 
 _Źródła 3, 6, 32, 23._
 
-### 34. Cmentarz przy torach (1914–1931)
+### 36. Cmentarz przy torach (1914–1931)
 
 Latem tysiąc dziewięćset trzydziestego pierwszego roku przeszedł tę drogę Franz Mahlke. Hammerstein nazywał swoim rodzinnym miastem. Na skraju wrzosowiska zobaczył czarne krzyże, kamienie obrośnięte mchem i nazwiska, które brzmiały dla niego zupełnie obco. Doszedł do białego pomnika. Napis był po rosyjsku, a pod nim po niemiecku. Rosyjscy jeńcy wojenni swoim towarzyszom zmarłym w obozie Hammerstein.
 
@@ -518,7 +552,7 @@ Zanim Mahlke doszedł do jeńców, odwiedził drugi cmentarz, tuż obok, przy sa
 
 _Źródła 89, 88, 87, 90, 3._
 
-### 35. Czterysta siedemnaście wierszy (1914–1919)
+### 37. Czterysta siedemnaście wierszy (1914–1919)
 
 Leo Nathansohn z Hammerstein zaginął. Tak wydrukowano na liście strat z ósmego października tysiąc dziewięćset czternastego roku. Dziewiętnaście dni później ukazało się sprostowanie. Był z powrotem w oddziale.
 
@@ -538,7 +572,7 @@ Nie wszystko da się przypisać na pewno. Hammerstein leży także pod Sankt Wen
 
 _Źródła 165, 84, 95, 159, 182._
 
-### 36. Znaczek zamiast reszty (1917–1922)
+### 38. Znaczek zamiast reszty (1917–1922)
 
 W czasie wojny i zaraz po niej brakowało drobnych. Ludzie chowali monety, a państwo nie nadążało z biciem nowych. Wiele miast radziło sobie samo.
 
@@ -550,7 +584,7 @@ W lipcu następnego roku monety wycofano. Do kasy wróciło niecałe dwa tysiąc
 
 _Źródła 181._
 
-### 37. W drodze do Kanady (1919–1932)
+### 39. W drodze do Kanady (1919–1932)
 
 Kto przegląda rodzinne dokumenty po kimś, kto wyemigrował do Kanady, może znaleźć w nich nazwę Hammerstein, choć rodzina nigdy nie miała tu gospodarstwa, sklepu ani nawet wynajętego na dłużej mieszkania. W pewnym okresie był to adres ludzi czekających na dalszą podróż.
 
@@ -564,7 +598,7 @@ Mleko woziło się także do dawnego obozu. Pewnej zimy potrzebowano go tam pona
 
 _Źródła 6, 3, 36, 22, 94, 93._
 
-### 38. Mleczarnia na sprzedaż (1900–1929)
+### 40. Mleczarnia na sprzedaż (1900–1929)
 
 Silny uczeń do mleczarni, od zaraz, za wynagrodzeniem. Takie ogłoszenie dała w czerwcu tysiąc dziewięćsetnego roku mleczarnia parowa z serowarnią w Hammerstein. Dziesięć lat później niejaki Hotter szukał pomocnika i od razu uprzedzał, że trzeba będzie także karmić świnie. Nie był to dziwny warunek. Po zrobieniu masła i sera zostawały chude mleko i serwatka, a świnie chętnie je piły.
 
@@ -584,7 +618,7 @@ Z ogłoszeń wiemy, co chciano sprzedać. Kto kupił i za ile, nie wiemy. Kilka 
 
 _Źródła 151, 152, 153, 154, 155, 94, 159._
 
-### 39. Zima uchodźców (Zima 1929/1930)
+### 41. Zima uchodźców (Zima 1929/1930)
 
 Pociągi z uchodźcami zaczęły przyjeżdżać drugiego grudnia tysiąc dziewięćset dwudziestego dziewiątego roku. Przywiozły w sumie pięć tysięcy trzysta osób, więcej niż miasto miało mieszkańców. Mówili po niemiecku. Byli to rolnicy z Syberii i innych stron Związku Radzieckiego, przeważnie mennonici. Uciekali przed odbieraniem gospodarstw i prześladowaniem religii. Tygodniami czekali pod Moskwą na zgodę na wyjazd. W Hammerstein setki robotników naprawiały tymczasem stare baraki. New York Times podał, że miejsca szykowano dla czterech tysięcy osób.
 
@@ -598,7 +632,7 @@ Nauczyciel Klassen ułożył na odjezdnym wiersz. Żegnaj mi więc, kochany Hamm
 
 _Źródła 92, 91, 93, 94, 89, 184._
 
-### 40. Praczki i zbieracze kul (1931–1932)
+### 42. Praczki i zbieracze kul (1931–1932)
 
 Kiedy odjechali uchodźcy, w mieście znowu zrobiło się cicho. Latem tysiąc dziewięćset trzydziestego pierwszego roku tygodnik Ostland podał dwie liczby. Hammerstein ma cztery tysiące stu mieszkańców. Na zasiłku dla bezrobotnych żyje dwa tysiące sześćdziesięciu. Więcej niż co drugi, a liczono całe rodziny.
 
@@ -614,7 +648,7 @@ Wiosną tysiąc dziewięćset trzydziestego trzeciego roku do budynków położo
 
 _Źródła 125, 89, 126, 127._
 
-### 41. Dwa baraki (Wiosna i lato 1933)
+### 43. Dwa baraki (Wiosna i lato 1933)
 
 Dwa baraki, w każdym miejsce dla stu ludzi. Taki był wynik wstępnych oględzin. W opracowaniu amerykańskiego muzeum Zagłady można prześledzić, jak kilka urzędów zajmowało się przystosowaniem części dawnego terenu wojskowego do zamykania przeciwników politycznych nazistów. Zachowały się nawet wyliczenia kosztów. Przebudowa pochłonęła pięć tysięcy osiemset marek.
 
@@ -630,7 +664,7 @@ Kiedy sześć lat później zaczęto przywozić pod Czarne jeńców wojennych, o
 
 _Źródła 28, 6, 95, 96._
 
-### 42. Kamień przy Nassauische Straße (1881–1943)
+### 44. Kamień przy Nassauische Straße (1881–1943)
 
 Teraz wrócimy po Klarę. Kiedy wyjechała do Bytowa, miała dwadzieścia sześć lat. Już wtedy mogła pamiętać, co wydarzyło się w mieście w kwietniu tysiąc dziewięćsetnego roku. Miała wtedy osiemnaście lat. Znamy już tamte trzy noce, rozbite szyby i zdemolowaną synagogę. To, co w domu Wecków mówiono wtedy przy stole, pozostaje tajemnicą rodziny.
 
@@ -644,7 +678,7 @@ Kiedy chodzi się po mieście, najłatwiej zapamiętać nazwiska widoczne na tab
 
 _Źródła 25, 17, 26, 97, 81, 19._
 
-### 43. Syn garbarza (1873–1944)
+### 45. Syn garbarza (1873–1944)
 
 Niecałe trzy tygodnie po Klarze Pich wywieziono z Berlina innego człowieka z Hammerstein. Nazywał się Alexander Beer. Jeśli Klara mieszkała w tym mieście dość długo, mogła przechodzić obok budynku, który zaprojektował. Czy się znali, nie wiemy.
 
@@ -662,7 +696,7 @@ _Źródła 123, 124, 78._
 
 ## V. Stalag II B Hammerstein
 
-### 44. Szpital po północnej stronie torów (Wrzesień 1939 – 1940)
+### 46. Szpital po północnej stronie torów (Wrzesień 1939 – 1940)
 
 W amerykańskim opisie drogi do obozu odległość od miasta podano w milach. Półtorej mili na zachód. W naszych miarach wychodzi z tego około dwóch kilometrów i czterystu metrów. Kto jedzie koleją w stronę Szczecinka, powinien za miastem spojrzeć na prawo, ku północy. Tam pod koniec września tysiąc dziewięćset trzydziestego dziewiątego roku zaczęła się historia Stalagu drugiego B Hammerstein.
 
@@ -676,7 +710,7 @@ Przy rodzinnych poszukiwaniach trzeba się czasem przenieść z jednej kartoteki
 
 _Źródła 29, 31, 6, 30, 98._
 
-### 45. Żydowscy żołnierze ze Stalagu (Listopad 1940 – maj 1941)
+### 47. Żydowscy żołnierze ze Stalagu (Listopad 1940 – maj 1941)
 
 We wrześniu tysiąc dziewięćset trzydziestego dziewiątego roku mieli na sobie takie same mundury jak inni. W niewoli przestało to wystarczać. Polskiego żołnierza Niemcy mogli namawiać albo przymuszać, żeby przestał być jeńcem i został robotnikiem. Polskiego żołnierza, który był Żydem, odsyłali tam, gdzie konwencja o jeńcach nie miała już żadnego znaczenia.
 
@@ -690,7 +724,7 @@ Nie wolno po prostu dodać do siebie tych liczb. Część ludzi mogła przejść
 
 _Źródła 98, 99._
 
-### 46. Po drugiej stronie linii (1941–1942)
+### 48. Po drugiej stronie linii (1941–1942)
 
 Wiosną tysiąc dziewięćset czterdziestego pierwszego roku po walkach na Bałkanach do Hammerstein przybyli jeńcy jugosłowiańscy. Latem, po napaści Niemiec na Związek Radziecki, zaczęto przywozić żołnierzy Armii Czerwonej. Teraz trzeba spojrzeć z pociągu w obie strony.
 
@@ -704,7 +738,7 @@ Tej historii można też szukać w krajobrazie Czarnego. W ewidencji Narodowego 
 
 _Źródła 29, 31, 32, 6, 98, 100._
 
-### 47. Sto dwadzieścia siedem numerów (1942)
+### 49. Sto dwadzieścia siedem numerów (1942)
 
 Numer dwieście dziewięćdziesiąt siedem, Maria Bettin, położna. Dwieście trzydzieści jeden, Ottilie Engel, położna. Dwieście osiemdziesiąt cztery, Margarete Gluschke, położna. W tysiąc dziewięćset czterdziestym drugim roku telefon w Hammerstein miał mało kto, ale było do kogo zadzwonić, kiedy zaczynał się poród.
 
@@ -722,7 +756,7 @@ Najdłużej szuka się tych, których nie ma. W księdze adresowej sprzed pięć
 
 _Źródła 156, 78, 84, 159, 160, 161._
 
-### 48. Fotografia w portfelu (Jesień 1943)
+### 50. Fotografia w portfelu (Jesień 1943)
 
 Miał dwadzieścia jeden lat i pochodził z Le Sieci w Toskanii. Nazywał się Elio Materassi. Po ogłoszeniu ósmego września tysiąc dziewięćset czterdziestego trzeciego roku zawieszenia broni między Włochami a aliantami Niemcy rozbroili i wywieźli wielu dotychczasowych sojuszników. Nazywali ich włoskimi internowanymi wojskowymi. Wśród nich był Elio.
 
@@ -738,7 +772,7 @@ Nie wiemy, na którym polu podniósł się wtedy od pracy Guiducci. Elio zapisa�
 
 _Źródła 29._
 
-### 49. Człowiek, który miał prawo mówić (1943–1944)
+### 51. Człowiek, który miał prawo mówić (1943–1944)
 
 Gdy Elio spotkał francuskich kolegów, po drugiej stronie ogrodzeń byli już także Amerykanie. Z jego wspomnienia można by wywnioskować, że w ogóle ich tam nie było. O ich przybyciu w sierpniu tysiąc dziewięćset czterdziestego trzeciego roku wiemy z amerykańskich raportów. Elio spędził w samym obozie kilka dni. Bywało, że ludzie żyjący w niewielkiej odległości od siebie wiedzieli o sobie mniej niż my dzisiaj.
 
@@ -752,7 +786,7 @@ W pierwszym raporcie łatwo znaleźć odpowiedź. Przy funkcji męża zaufania w
 
 _Źródła 30, 31, 29._
 
-### 50. Dwa listy, cztery kartki (1944)
+### 52. Dwa listy, cztery kartki (1944)
 
 Wyobraźmy sobie, że pierwszego stycznia ktoś siada przy stole i pisze do matki, że żyje i że jest zdrów. Zostawia trochę miejsca na pytanie o zdrowie ojca. List idzie zwykłą pocztą do Stanów Zjednoczonych. Przy średnich czasach podanych przez amerykańskich jeńców matka otworzy go w połowie kwietnia. Odpisze tego samego wieczoru. W Hammerstein odpowiedź będzie można przeczytać mniej więcej w połowie sierpnia.
 
@@ -766,7 +800,7 @@ Pamiętamy jeszcze kartki wyrzucane przez Włochów z pociągu. Teraz, po przecz
 
 _Źródła 30, 29._
 
-### 51. Pięć razy ten sam spektakl (1943–1944)
+### 53. Pięć razy ten sam spektakl (1943–1944)
 
 Zanim wyruszymy w tę drogę, chodźmy jeszcze do kina. W raporcie pisanym po powrocie z niewoli zachowało się wspomnienie pewnego wyjścia do miasta. Niemcy zaprowadzili do kina w Hammerstein trzy grupy amerykańskich jeńców. Razem półtora tysiąca ludzi. Szli pod strażą. Na tę okazję postarali się doprowadzić do porządku mundury i wyglądać tak dobrze, jak tylko się dało.
 
@@ -780,7 +814,7 @@ Od pierwszych wykopków Elia minął dopiero rok. Kiedy czyta się o tysiącach 
 
 _Źródła 30, 36._
 
-### 52. Ziemniaki za kawę (28–29 stycznia 1945)
+### 54. Ziemniaki za kawę (28–29 stycznia 1945)
 
 Dwudziestego ósmego stycznia przyszedł rozkaz. Rano o ósmej mają być gotowi do ewakuacji. John McMahan spróbował jeszcze wieczorem nadać tej drodze jakiś porządek. Podzielić ludzi na grupy po dwudziestu pięciu, z nich ułożyć kompanie po dwustu i oddać je pod opiekę podoficerów. Rano Niemcy zaczęli wywoływać ludzi z baraków. Kiedy na drodze zebrało się ich tysiąc dwustu, pozostałym pięciuset kazali zostać.
 
@@ -796,7 +830,7 @@ Kiedy się spotkali, w samym Czarnem od dwóch miesięcy nie było już niemieck
 
 _Źródła 30, 29._
 
-### 53. Pierwsze masło od trzech tygodni (15–20 lutego 1945)
+### 55. Pierwsze masło od trzech tygodni (15–20 lutego 1945)
 
 W czwartek piętnastego lutego w Hammerstein można było kupić masło. Zapisała to kobieta, która od prawie czterech tygodni uciekała spod Bydgoszczy z dwojgiem dzieci i rodziną męża. Był to jej pierwszy taki zakup od trzech tygodni. Dwa dni wcześniej kazano im opuścić Debrzno, bo front został przerwany. Poprzednią noc przespali w Wyczechach. Wieś była prawie pusta. Spali w brudzie, na słomie.
 
@@ -816,7 +850,7 @@ _Źródła 163, 30._
 
 ## VI. Powojenne adresy
 
-### 54. Dwie daty w lutym (26–27 lutego 1945)
+### 56. Dwie daty w lutym (26–27 lutego 1945)
 
 W numerze tygodnika Zbliżenia datowanym na dwudziesty szósty lutego tysiąc dziewięćset osiemdziesiątego pierwszego roku Wiktor Zybajło opisał wydarzenia sprzed trzydziestu sześciu lat. W jego relacji ranek dwudziestego szóstego lutego to początek walk o miasto. Jednostki radzieckiej dziewiętnastej armii drugiego Frontu Białoruskiego miały zamknąć Niemcom drogi odwrotu.
 
@@ -834,7 +868,7 @@ Zostawmy więc w kalendarzu oba dni. W miejskim programie opieki nad zabytkami s
 
 _Źródła 33, 34, 35, 29, 3, 101, 102, 157._
 
-### 55. Dziesięć dni ognia (26 lutego – 10 marca 1945)
+### 57. Dziesięć dni ognia (26 lutego – 10 marca 1945)
 
 Bitwa już się skończyła. Front poszedł dalej. Wtedy, pierwszego marca, miasto zaczęło się palić. Płonęło przez dziesięć dni. Tak zapisano w kronice parafialnej, z której skorzystał historyk Stefan Żurawski. Jeśli kronika się nie myli, wielu domów nie zniszczył szturm, lecz to, co nastąpiło po nim.
 
@@ -848,7 +882,7 @@ W końcu czerwca naliczono sześćdziesięciu trzech Polaków i tysiąc dwustu d
 
 _Źródła 102, 33._
 
-### 56. Kto przychodził na obiad (1945–1949)
+### 58. Kto przychodził na obiad (1945–1949)
 
 Jak mogło wyglądać spotkanie dawnych i nowych mieszkańców Czarnego? Zamiast zaczynać od zajmowania konkretnych domów, o których mamy za mało informacji, zajrzyjmy do dwóch stołówek. Razem miały wydawać siedemdziesiąt do osiemdziesięciu obiadów dziennie. Zybajło wymienia tych, którzy z nich korzystali. Kolejarze. Robotnicy. Pracownicy zarządu miasta. Milicjanci. Niemcy zatrudnieni przy porządkowaniu miasta i przy pracy w polu.
 
@@ -862,7 +896,7 @@ Zachował się ślad ich codziennej pracy. Pod numerem siedemdziesiątym trzecim
 
 _Źródła 33, 34, 3, 35, 102, 103._
 
-### 57. O jedenastej w browarze (1947–2001)
+### 59. O jedenastej w browarze (1947–2001)
 
 Właścicieli wzywa się do stawienia w browarze przy Pocztowej pod numerem szóstym. Dwudziestego czwartego listopada tysiąc dziewięćset pięćdziesiątego pierwszego roku, o jedenastej rano. Takie ogłoszenie wydrukował koszaliński dziennik urzędowy. Firma nosiła w nim jeszcze niemiecką nazwę, Brauerei Hammerstein. Wojna skończyła się sześć lat wcześniej. Nieobecność właściciela, zastrzegł urząd, nie wstrzyma spisywania protokołu. W tysiąc dziewięćset czternastym roku browar pod tym samym adresem należał do F. Schülkego.
 
@@ -878,7 +912,7 @@ Wróćmy jednak do pierwszej jesieni po wojnie. Zanim ktokolwiek zaczął porzą
 
 _Źródła 128, 129, 102, 130, 131, 132, 156, 159._
 
-### 58. Trzydzieścioro dzieci na Szczecineckiej (23–29 września 1945)
+### 60. Trzydzieścioro dzieci na Szczecineckiej (23–29 września 1945)
 
 W ciągu jednego wrześniowego tygodnia wydarzyły się dwie rzeczy, które po latach próbuje się datować co do dnia. W niedzielę dwudziestego trzeciego września powstała Ochotnicza Straż Pożarna w Czarnem. W sobotę dwudziestego dziewiątego uroczyście otwarto szkołę. Trzeba było znaleźć wśród niewielkiej jeszcze grupy ludzi kogoś, kto podejmie się wyjechać do pożaru, i kogoś, komu w poniedziałek rano będzie można powierzyć dzieci.
 
@@ -892,7 +926,7 @@ Na początek było ich trzydzieścioro. Stefan Żurawski pisze tylko o osiemnaś
 
 _Źródła 6, 35, 36, 102, 140._
 
-### 59. Kino w sali gimnastycznej (1946–1973)
+### 61. Kino w sali gimnastycznej (1946–1973)
 
 W lipcu tysiąc dziewięćset czterdziestego szóstego roku wojsko radzieckie ewakuowało szpital. Szkołę przekazano w całości. W środku, jak zapamiętali przejmujący, nie było żadnych sprzętów. Wróciła do szkoły kuchnia. Na salę gimnastyczną trzeba było poczekać, bo tam wojsko urządziło sobie kino.
 
@@ -908,7 +942,7 @@ W tym czasie dwa razy zmieniła się administracyjna mapa okolicy. Najpierw poł
 
 _Źródła 36, 39, 40._
 
-### 60. Pierwsze mieszkanki pałacu (1958–2010)
+### 62. Pierwsze mieszkanki pałacu (1958–2010)
 
 Z Parkowej niedaleko znowu do historii zamku. Tylko że tym razem najwięcej opowiedzą nam o niej ludzie, którzy musieli posprzątać pałac. W czwartek dwudziestego pierwszego sierpnia tysiąc dziewięćset pięćdziesiątego ósmego roku do pracy przystąpiły siostry franciszkanki. Dom miał w niedługim czasie przyjąć pierwsze mieszkanki.
 
@@ -922,7 +956,7 @@ Kiedy przyjdzie się tu z dawną pocztówką szukać właściwego miejsca do zro
 
 _Źródła 37, 3._
 
-### 61. Ile znaczy liczba na kamieniu (1946–2022)
+### 63. Ile znaczy liczba na kamieniu (1946–2022)
 
 W październiku tysiąc dziewięćset sześćdziesiątego ósmego roku czytelnicy gazety w Trieście dowiedzieli się o lesie pod Czarnem. Polska komisja badająca zbrodnie nazistowskie ogłosiła, że znalazła w nim masowe groby. Naliczono w nich ponad czterdzieści tysięcy ciał. Blaszek z numerami nie znaleziono. Miejsce wskazał rolnik Antoni Rudziński. W czasie wojny pracował w pobliżu jako robotnik przymusowy. Widział, jak grupy ludzi wchodzą pod strażą do lasu i nie wracają. Widział też ciężarówki z ciałami.
 
@@ -938,7 +972,7 @@ Nie znaczy to, że cmentarz jest pusty. Szukano obok niego. Można wątpić w li
 
 _Źródła 133, 134, 135, 136, 98, 100, 102._
 
-### 62. Za bramą dawnego terenu wojskowego (Od 1958 roku)
+### 64. Za bramą dawnego terenu wojskowego (Od 1958 roku)
 
 W tym samym roku, w którym franciszkanki zaczęły pracę w pałacu, na dawnym terenie wojskowym utworzono Ośrodek Pracy dla Więźniów Pierwszej Klasy. Podlegał Centralnemu Więzieniu w Koszalinie. Od tego roku Służba Więzienna liczy historię dzisiejszego Zakładu Karnego w Czarnem.
 
@@ -950,7 +984,7 @@ Po sześćdziesięciu latach istnienia zakładu podczas jubileuszu w czerwcu dwa
 
 _Źródła 38, 6, 3._
 
-### 63. Ćwiczenia, których nie było (Listopad 1982 – luty 1983)
+### 65. Ćwiczenia, których nie było (Listopad 1982 – luty 1983)
 
 Siedem lat przed tamtym grudniem w Czarnem zamknięto jeszcze innych ludzi. Nie w więzieniu, lecz w koszarach. W listopadzie osiemdziesiątego drugiego roku pod bramę dwudziestego ósmego Pułku Czołgów zjechali mężczyźni między innymi z Lublina, Białegostoku, Warszawy i Kielc. Mieli w ręku wezwania na trzymiesięczne ćwiczenia wojskowe. Jeden z nich bał się, że wcielą go do ZOMO. Odetchnął, gdy zobaczył, że przyjechali sami związkowcy.
 
@@ -966,7 +1000,7 @@ Kadra pułku, czytamy w opracowaniu o tych obozach, nie była im niechętna. Wyk
 
 _Źródła 137, 138, 139._
 
-### 64. Pięćdziesiąt złotych za godzinę (1985–2004)
+### 66. Pięćdziesiąt złotych za godzinę (1985–2004)
 
 Zanim przyjdzie grudzień osiemdziesiątego dziewiątego roku, zajrzyjmy do rubryki ogłoszeń Głosu Pomorza. We wrześniu osiemdziesiątego piątego roku jedno z przedsiębiorstw w Czarnem poszukiwało ludzi, od których za kilka tygodni miało zależeć, czy w budynkach będzie ciepło. Potrzebni byli palacze kotłów centralnego ogrzewania. Do pracy zmianowej. Z uprawnieniami.
 
@@ -982,7 +1016,7 @@ _Źródła 41, 42, 52, 51._
 
 ## VII. Grudzień za murami
 
-### 65. W oczekiwaniu na wiadomości (Czerwiec – 7 grudnia 1989)
+### 67. W oczekiwaniu na wiadomości (Czerwiec – 7 grudnia 1989)
 
 Wróćmy do czwartku siódmego grudnia tysiąc dziewięćset osiemdziesiątego dziewiątego roku. Żeby zrozumieć, dlaczego tylu ludzi czekało wtedy na wiadomości z Warszawy, trzeba przypomnieć sobie, co przez ostatnie pół roku można było zobaczyć w telewizji.
 
@@ -998,7 +1032,7 @@ W czwartek po południu telewizja przekazała wiadomość o tym, co uchwalono. S
 
 _Źródła 43, 48, 47, 49, 104._
 
-### 66. Trzy dni w Czarnem (7–9 grudnia 1989)
+### 68. Trzy dni w Czarnem (7–9 grudnia 1989)
 
 W zakładzie przebywało około półtora tysiąca osób. Kiedy mówimy, że więźniowie przejęli kontrolę nad budynkami, łatwo pomyśleć o całym tym tłumie jak o jednej grupie. Tymczasem w zbiorowości, w której jedni wyłamywali drzwi, inni musieli się zastanawiać, gdzie przed nimi uciec. Po wycofaniu się funkcjonariuszy z zajętej części zakładu ludzie zagrożeni przez współwięźniów zostali z nimi wewnątrz murów.
 
@@ -1014,7 +1048,7 @@ W opracowaniu Natalii Stankowskiej dotyczącym więziennictwa w latach przemian 
 
 _Źródła 48, 44, 46, 50, 105, 109, 110._
 
-### 67. Cztery, siedem, sześć (Grudzień 1989 – grudzień 1990)
+### 69. Cztery, siedem, sześć (Grudzień 1989 – grudzień 1990)
 
 W sobotę, jeszcze przed szturmem, który zaczął się po jedenastej, w kioskach leżał Głos Pomorza z wiadomością o czterech ofiarach śmiertelnych. W poniedziałek ta sama gazeta pisała o siedmiu zabitych. We wtorek o sześciu. W piątek podała prawdopodobne wyjaśnienie. Różne grupy natknęły się na te same zwłoki i przez radio wyszły z tego trzy ofiary zamiast jednej. Sześć. Ta liczba już się nie zmieni.
 
@@ -1028,7 +1062,7 @@ Zabrakło ich na dobre. Dwudziestego trzeciego grudnia tysiąc dziewięćset dzi
 
 _Źródła 104, 105, 106, 44, 107, 108, 110, 48._
 
-### 68. 2507 świadków (1993–2005)
+### 70. 2507 świadków (1993–2005)
 
 Osobna sprawa dotyczyła tego, co działo się, kiedy bunt był już stłumiony. Więźniów bito na terenie zakładu i podczas przewożenia do innych więzień. Nazywało się to ścieżką zdrowia. Człowiek musiał przejść między dwoma szeregami funkcjonariuszy z pałkami. Dwudziestego drugiego marca tysiąc dziewięćset dziewięćdziesiątego trzeciego roku do sądu w Człuchowie wpłynął akt oskarżenia przeciwko czterdziestu czterem funkcjonariuszom Służby Więziennej.
 
@@ -1042,7 +1076,7 @@ Czwartego stycznia dwa tysiące piątego roku sąd umorzył sprawę ostatnich pi
 
 _Źródła 111, 112, 114, 115, 113, 45._
 
-### 69. Kto stał za kamerą (1989–2026)
+### 71. Kto stał za kamerą (1989–2026)
 
 Wróćmy z sądu do pierwszych dni i do ludzi, którzy próbowali je zapisać. W piątek piętnastego grudnia, niecały tydzień po zakończeniu buntu, czytelnik Głosu Pomorza mógł otworzyć gazetę na trzeciej stronie i znaleźć kalendarium dramatu. Podpisał je Ireneusz Wojtkiewicz. Na sąsiedniej stronie gazeta informowała o postępowaniu. Niewiele czasu minęło od wydarzeń. Można było pytać ludzi, którzy właśnie wrócili z zakładu, oglądać skalę zniszczeń, zbierać pierwsze wiadomości ze szpitali. Na wyniki śledztw było za wcześnie.
 
@@ -1058,7 +1092,7 @@ _Źródła 44, 45, 50, 49, 116._
 
 ## VIII. Powrót na przejazd
 
-### 70. Kto zostaje w mieście (1994–2025)
+### 72. Kto zostaje w mieście (1994–2025)
 
 Wróćmy na przejazd w kierunku Sokola. Jest koniec marca dziewięćdziesiątego czwartego roku. Można sobie wyobrazić człowieka, który jedzie stąd pierwszy raz do pracy w innym mieście. W jego kieszeni leży bilet. W domu zostali ludzie, którzy zapytają go wieczorem, czy dobrze trafił, czy praca jest na dłużej i czy z pociągu daleko trzeba iść pieszo.
 
@@ -1072,7 +1106,7 @@ Dopiero teraz widać, dlaczego w starym pruskim spisie tyle czasu poświęciliś
 
 _Źródła 51, 6, 3, 53, 54._
 
-### 71. Sześćset lat i telefon na korbkę (1995–1998)
+### 73. Sześćset lat i telefon na korbkę (1995–1998)
 
 Ponad rok po tamtym marcu, w czerwcu tysiąc dziewięćset dziewięćdziesiątego piątego roku, miasto obchodziło sześćsetne urodziny. Odnowiono elewacje, pomalowano krawężniki. Przyjechał marszałek Sejmu Józef Zych i dostał honorowe obywatelstwo. Strażacy odebrali nowy sztandar. W pałacu, w którym mieści się dom pomocy, historycy wygłosili referaty. Takiej widowni, zapewniała gazeta, w amfiteatrze nigdy dotąd nie było. Na koniec strzelały sztuczne ognie.
 
@@ -1088,7 +1122,7 @@ W jubileuszowej gazetce ktoś zauważył z żalem, że miasto nie doczekało si�
 
 _Źródła 140, 102, 141, 142._
 
-### 72. Po podniesieniu szlabanu (Do 21 grudnia 2026)
+### 74. Po podniesieniu szlabanu (Do 21 grudnia 2026)
 
 Dworcowa, Kolejowa, Południowa i Strzelecka. Można by z tych nazw ułożyć trasę na zakończenie spaceru. W sierpniu dwa tysiące dwudziestego szóstego roku burmistrz Piotr Zabrocki mówił w lokalnym radiu o pozyskaniu na prace przy tych czterech ulicach ponad trzydziestu trzech milionów złotych dofinansowania. W zapowiedzi pojawił się rok dwa tysiące dwudziesty dziewiąty. Na wiadomość o tym, jak ostatecznie będą wyglądać ulice po zakończeniu prac, musimy jeszcze poczekać.
 
@@ -1344,7 +1378,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 119. [„Deutsche Wissenschaftliche Zeitschrift für Polen” 12, 1928, wzmianka o Aleksandrze Unruhu](https://archive.org/details/dlibra.bibliotekaelblaska.pl.010368-1928-12.10318159) — Data objęcia starostwa hamersztyńskiego, 1764 r. Porównano ze skanem.
 
-120. [Johann Friedrich Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n88) — Marienwerder 1789, s. 73–74. Sukiennicy, folusz, zamek, pożary i okolica. Ludność za 1780 r.
+120. [Johann Friedrich Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. II](https://archive.org/details/10000859bsb/page/n88) — Marienwerder 1789, s. 73–74. Rzeka i młyny, sukiennicy, folusz, zamek, okolica. Pożary całego miasta w 1673, 1720 i 1755 r. Ludność za 1780 r.
 
 121. [August Carl von Holsche, Geographie und Statistik von West-, Süd- und Neu-Ostpreußen, t. III](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34451.174758853/page/n106) — Berlin 1807, s. 95. Tabela miast z liczbą domów, uprawnień browarnych i kotłów gorzelniczych.
 
@@ -1392,7 +1426,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 143. [Łukasz Sikorra, Czarne. Zbór ewangelicki z 1816 roku](https://poewangelicku.pl/przewodnik/dziedzictwo/czarne.html) — Między innymi kwota tysiąca guldenów za Agathonem Harnochem (1890).
 
-144. [Westpreussisches Güter-Adressbuch, Paul Niekammer](https://archive.org/details/WestPrussia-AddressBooks) — Szczecin 1903 (przedmowa z listopada 1902 r.), s. 142–143. Hammerstein, Adl.: właściciel Fiskus, zarządca królewski nadleśniczy Weber, 6306 ha. Idashof: 163 ha, właściciel Otto Müller. W zbiorze plik z 1903 r., strony 178–179. Porównano ze skanem.
+144. [Westpreussisches Güter-Adressbuch, Paul Niekammer](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n177/mode/1up) — Szczecin 1903 (przedmowa z listopada 1902 r.), s. 142–143. Hammerstein, Adl.: właściciel Fiskus, zarządca królewski nadleśniczy Weber, 6306 ha. Idashof: 163 ha, właściciel Otto Müller. W zbiorze plik z 1903 r., strony 178–179. Porównano ze skanem.
 
 145. [Diariusz albo summa spraw i dzieł wojska kwarcianego w Prusiech, 1627](https://archive.org/details/pamitnikiokonie00konigoog/page/n28) — W: S. Przyłęcki, Pamiętniki o Koniecpolskich, Lwów 1842, s. 21–25. Dziennik strony polskiej. Odczyt ze skanu.
 
@@ -1481,3 +1515,17 @@ _Źródła 55, 56, 57, 51, 1, 29._
 187. [Deutsches Reichs-Adreßbuch für Industrie, Gewerbe und Handel, 1906](https://archive.org/details/Posen/1906%20Deutsches%20Reichs%20Adre%C3%9Fbuch%20Pommern%2C%20Posen%2C%20Ostpreu%C3%9Fen%2C%20Westpreu%C3%9Fen) — Tom dla Pomorza, Poznańskiego, Prus Wschodnich i Zachodnich. S. 284 (obraz 367), hasło Hammerstein. S. 614 (obraz 699), wykaz rolników: Hammerstein, Adl., nadleśniczy Weber. Spis podaje zawody i nazwiska, bez ulic. Odczyt ze skanu.
 
 188. [P. Gehrke, Danziger Schulalmanach für Westpreussen, 1911](https://pbc.gda.pl/Content/79781/Od_17240_8_1911.pdf#page=89) — Rocznik VII, s. 91, obraz 89. Powiat Schlochau, szkoły według liczby nauczycieli, bez nazwisk. Adl. Hammerstein w grupie szkół z dwiema siłami nauczycielskimi. Odczyt ze skanu.
+
+189. [Statistisch-topographisches Adreß-Handbuch von Westpreußen, 1858](https://archive.org/details/WestPrussia-AddressBooks/Statistisch%20Topographisches%20Adress-Handbuch%20von%20Westpreussen%201858/page/n345/mode/1up) — S. 198, hasło Hammerstein: opis miasta, urzędnicy, kupcy i liczba rzemieślników. S. 199: majątek Schloss Hammerstein, 227 osób, właściciel Livonius. Odczyt ze skanu.
+
+190. [Eugen Huhn, Topographisch-statistisch-historisches Lexikon von Deutschland, t. 2](https://archive.org/details/11121973bsb/page/n966/mode/1up) — 1845, s. 931. Hammerstein w powiecie Schlochau: 196 domów i 1646 mieszkańców. Osobno majątek zamkowy, 25 domów i 258 osób. Leksykon korzystał ze starszych wykazów, więc liczby mogą być wcześniejsze. Odczyt ze skanu.
+
+191. [„Der Gesellige” (Grudziądz) nr 72 z 1894 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_072_246759/page/n4/mode/1up) — Korespondencja z Hammersteinu z 27 III 1894. Pożar garncarni Pirsiga poprzedniego dnia i zamiar założenia mleczarni. Odczyt ze skanu.
+
+192. [„Der Gesellige” (Grudziądz) nr 186 z 1895 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_186_257472/page/n4/mode/1up) — Korespondencja z Hammersteinu z 8 VIII 1895. Pożar u Platha, Heysego i Warnkego. Odczyt ze skanu.
+
+193. [„Der Gesellige” (Grudziądz) nr 92 z 1897 r.](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_092_264454/page/n2/mode/1up) — Korespondencja z Hammersteinu z 19 IV 1897. Pożar tartaku parowego w sobotę, 17 IV. Pierwsza cyfra w liczbie robotników jest uszkodzona. Odczyt ze skanu.
+
+194. [Szczeciński Dziennik Wojewódzki, 1947, nr 7, poz. 41](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406087/page/n14/mode/1up) — 28 IV 1947, s. 253–254, wykaz nazw przysiółków w powiecie człuchowskim, bez podziału na gminy. Na s. 254 zamieniono nagłówki dwóch kolumn, a wiersze są przesunięte względem numerów, dlatego liczono je od góry. Odczyt ze skanu.
+
+195. [H. Freytag, Ein Stolper Ordiniertenverzeichnis von 1574–1591](https://archive.org/details/archiv-fur-reformationsgeschichte-10/page/n376/mode/1up) — Archiv für Reformationsgeschichte, t. 10, 1913, s. 362, nr 15 i objaśnienie. Caspar Funcke, ordynowany w 1576 r. dla Hammersteinu. W druku bez dnia i miesiąca. Odczyt ze skanu.

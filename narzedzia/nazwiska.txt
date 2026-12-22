@@ -9,19 +9,23 @@ Balso
 Bartelsche
 Bartz
 Beer # Ród z podania o przywileju Bińcza i rodzina garbarza z Czarnego. Nic nie wskazuje na związek między nimi.
+Behling
 Behlke
 Benda
 Benfke
+Bentler
 Berend, Berent|Berend|Berent
 Berg !Raciniewo !Czarne !Bińcze !Biernatka !Wyczechy !Łoża !Krzemieniewo !Domisław !Nadziejewo !Sierpowo !Kijno
 Bernkows
 Bernsten
 Betner
 Bleck
+Blum
 Bohnstedt
 Borcherth|Borcherth|Borchewth
 Born, von Born, Borna|Born|Borne|Bornego|Borna|Bornowie
 Böse
+Brämer
 Broh
 Brun
 Brunn
@@ -33,9 +37,12 @@ Büttner
 Butzken, von Butzkendorff|Butzken|Butzkendorff
 Caminer
 Carstenn
+Castner
+Crüger
 Dallmann
 Damerow
 Damrau
+Dennin
 Dieckmann # Pastor z Olszanowa. Nadzorował szkoły w trzech wsiach.
 Dietz
 Dittmer, Dittmar|Dittmer|Dittmar|Ditmer # Dwaj mieszkańcy sąsiednich wsi przyjęli obywatelstwo Gdańska, jeden w 1727, drugi w 1746 roku.
@@ -45,6 +52,7 @@ Domsin, Fomsin|Domsin|Fomsin
 Donner
 Dorau
 Doring
+Döring # Autor sztuk urodzony w Wyczechach i drukarnia w Czarnem. O pokrewieństwie nic nie wiadomo.
 Dorpowski|Dorpowsk
 Dörschlag
 Draheim
@@ -56,18 +64,20 @@ Ephraim
 Eymann
 Fabricius # Joachim w 1591 roku został pastorem Domisławia i Nadziejewa. Johann z Bińcza działał ponad sześćdziesiąt lat później.
 Fetkenauer
+Feuerbach
 Flehmer
 Foytke
 Franck, Frank|Franck|Frank
+Freundlich
 Galimski|Galimsk
 Gamp
 Gause
 Gehrke !Łoża # Nauczyciel z Sokola uczył także dzieci z Kijna.
 Gerdtke
 Gerwin
-Götzendorff, von|Gotzendorff|Götzendorf|Götzendorff !Sierpowo
 Goltz
 Gottschalk
+Götzendorff, von|Gotzendorff|Götzendorf|Götzendorff !Sierpowo
 Greger
 Grelle
 Griemacher
@@ -80,6 +90,7 @@ Gutzke
 Gutzmann
 Hartwich
 Hass
+Heise !Bińcze
 Heller
 Hinte, Kinte|Hinte|Kinte
 Hinz
@@ -90,6 +101,7 @@ Hollatz
 Holtz
 Holzenbach
 Hoppa
+Hotter
 Hutt
 Ingwer
 Jaffé
@@ -97,6 +109,10 @@ Janke
 Kaul
 Ketzell
 Kiełpiński|Kiełpińsk
+Klaaßen
+Klaffke|Klaffkego
+Klagge
+Klarsen # Właściciel mleczarni w Krzemieniewie. W 1913 roku kupił gospodarstwo w Hansfelde, najpewniej w Nadziejewie.
 Kleist
 Klettke
 Klutsche
@@ -104,6 +120,7 @@ Knut, Kasper|Knut
 Koch
 Kofahl
 Kohlmeier
+Kollin
 Konarski|Konarsk|Konarsc
 Konig, König|Konig|König
 Kopke
@@ -122,10 +139,12 @@ Kutz
 Larrau
 Lindenblatt
 Lisitzki|Lisitzk
+Lobig # Sprzedawca gospodarstwa z browarem w Hansfelde i jego kupiec z Krzemieniewa występują w tej samej notatce z 1913 roku.
 Löscher
 Mackensen
 Manke
 Manteuffel|Manteuff|Manteufel|Mantenfel
+Marquardt
 Marun
 Maske|Maske|Maskke
 Mehling
@@ -142,6 +161,7 @@ Pahl
 Pankenin, Panknin|Pankenin|Panknin
 Panske !Biernatka !Bińcze !Kijno !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sierpowo !Sokole !Wyczechy !Domisław
 Patzwal
+Patzwald
 Pauly
 Petzin
 Pfefferkorn
@@ -155,11 +175,13 @@ Puttkammer
 Putzwaldt
 Ramel
 Raytz
+Reddies # Gospodarz przy hucie w 1896 roku i właściciel gospody w Bińczu w 1942 roku. Czy to jedna rodzina, nie wiemy.
 Rehbronn
 Retzlaff
 Rieck
 Rock
 Roeglien
+Rosenberg
 Ross
 Rost
 Rudnick
@@ -172,6 +194,7 @@ Schacht
 Schalow
 Schenrog
 Schikorra
+Schlaak
 Schmidt # Nazwisko pospolite. W kronikach noszą je różni ludzie.
 Schreiber
 Schröder
@@ -180,6 +203,7 @@ Schultz, Schulz|Schultz|Schulz|Szulc # Nazwisko pospolite. W kronikach noszą je
 Schutsak
 Schütz
 Semcro, Simero|Semcro|Simero
+Semerau
 Semronn
 Senkpiel
 Sommer
@@ -194,6 +218,8 @@ Steinhaus
 Stendell
 Stolpmann
 Tetzlaff
+Timm
+Tolks
 Tulichius
 Unruh
 Utke
@@ -216,6 +242,7 @@ Wohlgemuth
 Zabel
 Zart
 Ziegenhagen
+Ziesmann
 Zihm
 Zill
 Zimerman|Zimerman|Zimmerman

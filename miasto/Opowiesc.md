@@ -10,7 +10,7 @@ Tekst do czytania na głos · 83 rozdziały · opracowanie z pomocą AI · 21 XI
 
 Ile razy w ciągu dnia trzeba zatrzymać człowieka, który wyjeżdża z Czarnego w stronę Sokola? Na przejeździe kolejowym wiosną tysiąc dziewięćset dziewięćdziesiątego czwartego roku odpowiedź zależała od tego, kogo się zapytało. Kto miał w ręku rozkład jazdy, mógł usiąść przy stole, przesunąć palcem po kolumnach i podać liczbę. Kto stał przy szlabanie, musiał jeszcze poczekać do końca służby.
 
-Trzydziestego marca miejscowa gazeta podała, że w obie strony przechodzi tędy w ciągu doby dwadzieścia pociągów osobowych. Dwa z nich zabierały podróżnych dalej, aż do Runowa Pomorskiego i Stargardu Szczecińskiego. Ale głos w tej sprawie miała jeszcze dróżniczka. Wiedziała, ile razy między jednym a drugim pociągiem trzeba przepuścić skład towarowy albo drezynę. W gazecie wyszło ostatecznie dwadzieścia kilka razy. Ta odrobina niedokładności tak dobrze oddaje rytm małego miasta, że od niej zaczniemy.
+Trzydziestego marca miejscowa gazeta podała, że w obie strony przechodzi tędy w ciągu doby dwadzieścia pociągów osobowych. Dwa z nich zabierały podróżnych dalej, aż do Runowa Pomorskiego i Stargardu Szczecińskiego. Ale głos w tej sprawie miała jeszcze Krystyna Zbieranowska. Była dróżniczką. Wiedziała, ile razy między jednym a drugim pociągiem trzeba przepuścić skład towarowy albo drezynę. W gazecie wyszło ostatecznie dwadzieścia kilka razy. Ta odrobina niedokładności tak dobrze oddaje rytm małego miasta, że od niej zaczniemy.
 
 Dopóki szlaban jest zamknięty, mamy chwilę, żeby przyjrzeć się okolicy. Na starej mapie tory idą od Człuchowa po lekkim łuku. Przecinają drogi, mijają zabudowania stacyjne, biegną dalej w kierunku Szczecinka. Druga linia, trudniejsza do śledzenia, znika między znakami domów. To Czernica. Przy niej zaczęła się historia miasta. Kolej wejdzie w tę historię dopiero po blisko pięciu stuleciach.
 
@@ -1174,7 +1174,7 @@ O tym ostatnim pracodawca pamiętał. W ogłoszeniu jest mowa o odpłatności za
 
 Dwa lata później na stronach ogłoszeniowych ukazała się krótka wiadomość ważna dla tych, którzy szukają dziś dokumentów po zakładzie. Od pierwszego września osiemdziesiątego siódmego roku miał się nazywać Przedsiębiorstwem Przemysłu Betonów. Trzy litery, pe, pe, be, przetrwały w miejscowej pamięci dłużej niż pełna nazwa. W gazecie z dwa tysiące czwartego roku w tytule wciąż są te same litery. W tekście autor rozwinął je już inaczej.
 
-Mowa tam o sprzedaży terenu, na który długo szukano nabywcy. Według dziennikarza od zakończenia działalności minęło jedenaście lat. Tak dochodzimy w przybliżeniu do dziewięćdziesiątego trzeciego roku. Rok później na przejeździe w stronę Sokola miała dyżur dróżniczka, od której zaczęliśmy tę opowieść. Kiedy liczyła przejeżdżające składy, część ludzi, którzy przez lata dojeżdżali do zakładu, musiała już układać sobie dzień na nowo.
+Mowa tam o sprzedaży terenu, na który długo szukano nabywcy. Według dziennikarza od zakończenia działalności minęło jedenaście lat. Tak dochodzimy w przybliżeniu do dziewięćdziesiątego trzeciego roku. Rok później na przejeździe w stronę Sokola miała dyżur Krystyna Zbieranowska, dróżniczka, od której zaczęliśmy tę opowieść. Kiedy liczyła przejeżdżające składy, część ludzi, którzy przez lata dojeżdżali do zakładu, musiała już układać sobie dzień na nowo.
 
 _Źródła 41, 42, 52, 51._
 
@@ -1324,7 +1324,7 @@ Po drodze udało się trochę tych imion odzyskać. Klara i Marta, córki kuśni
 
 A może ktoś z was ma w domu inne zdjęcie. Zwykłe, szkolne, zrobione na schodach przy Parkowej. Ktoś stoi z boku, ktoś wychyla się zza ramienia kolegi. Jeszcze dzisiaj można zadzwonić do człowieka, który wie, jak się nazywała dziewczynka w ostatnim rzędzie. Warto to zrobić. Potem na osobnej kartce zapisać nazwisko, rok i od kogo się tego dowiedzieliśmy. Włożyć kartkę do koperty razem ze zdjęciem.
 
-Wróćmy jeszcze na chwilę do tamtego marcowego dnia z początku opowieści. Za oknem przejechał pociąg. Dróżniczka może podnieść szlaban. Teraz już można jechać do Sokola.
+Wróćmy jeszcze na chwilę do tamtego marcowego dnia z początku opowieści. Za oknem przejechał pociąg. Krystyna Zbieranowska może podnieść szlaban. Teraz już można jechać do Sokola.
 
 _Źródła 55, 56, 57, 51, 1, 29._
 

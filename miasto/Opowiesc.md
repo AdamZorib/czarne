@@ -240,6 +240,8 @@ W tysiąc sześćset trzydziestym roku jako starostę wymieniano już Sapiehę, 
 
 Nie doczekał końca tej umowy. W tysiąc sześćset czterdziestym szóstym roku starostwo po nim dostał Michał Karol Radziwiłł, na całe życie. Był mężem Katarzyny, jedynej córki Sapiehy. Przez kobiety starostwo mogło zostać w dawnej rodzinie. Żona Sapiehy, Anna Heidenstein, była córką historyka Reinholda Heidensteina i Konarskiej. Boniecki podaje, że żona Heidensteina była córką Michała Konarskiego. Jeśli tak, Radziwiłł ożenił się z prawnuczką dawnego starosty. Król kazał mu dbać o lasy i granice i nie uciskać poddanych.
 
+Siedemnaście lat później starościną była Katarzyna Radziwiłłowa, najpewniej już wdowa. Król napisał do niej, żeby nie broniła Janowi Heidensteinowi wywieźć z puszczy czterech kop drzewa. Dwieście czterdzieści sztuk miało pójść na budowę. Heidenstein mógł być jej krewnym, bo tak nazywała się z domu jej matka. Cztery lata po tym liście starostwo miał już ktoś inny, Franciszek Weyher.
+
 Wróćmy jednak do wiosny tysiąc sześćset dwudziestego siódmego roku, kiedy z północy nadchodzili żołnierze.
 
 _Źródła 208, 209, 210, 211, 212, 213._

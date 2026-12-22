@@ -52,7 +52,7 @@ VI 1576;Batory odbiera starostwo Konarskim za nieoddaną kwartę i nadaje je Lan
 23 X 1652;Najpewniej w tym roku spłonęło miasto z ratuszem. Goedtke podaje 1653, ale uchwała z 23 V 1653 r. nazywa miasto spalonym.;63, 64;Dzwony, których nie było gdzie zawiesić
 1665;Kolejny pożar miasta, dwanaście lat po poprzednim według Goedtkego. Program opieki nad zabytkami podaje 1655.;63, 23, 3;Dzwony, których nie było gdzie zawiesić
 1667;W Gdańsku wydrukowano kazanie pastora Düsinga o pożarze Czarnego.;217;Kazanie o pożarze
-29 XI 1676;Poświęcenie kościoła ewangelickiego w odbudowanym ratuszu.;217, 226, 23, 3;Dzwony, których nie było gdzie zawiesić
+29 XI 1676;Poświęcenie kościoła ewangelickiego w odbudowanym ratuszu, według Beyera. Harnoch podaje 20 XI.;217, 226, 23, 3;Dzwony, których nie było gdzie zawiesić
 VIII 1677;Jan III uznał szlachectwo Petrusa Jödena z Lustingshoff pod Hammersteinem.;228;Kazanie o pożarze
 7 III 1693;Kolejny pożar miasta.;63;Dzwony, których nie było gdzie zawiesić
 2 IX 1715;Martin Hoffmann z Czarnego przyjęty do gimnazjum w Szczecinku.;218;Kazanie o pożarze
@@ -60,7 +60,7 @@ VIII 1677;Jan III uznał szlachectwo Petrusa Jödena z Lustingshoff pod Hammerst
 1726;Rektor Johann Christian Weise odszedł z miejscowej szkoły na parafię w Tarnówce.;218;Kazanie o pożarze
 1728;Zmarł pastor Ulrich Troles. Zastąpił go Johann Michael Bugges.;217, 218;Kazanie o pożarze
 1749;Prepozytem katolickim był Marcin Kazimierz Dega. Podlegały mu cztery kościoły we wsiach.;219;Kazanie o pożarze
-27 V 1755;Pożar zniszczył kościoły obu wyznań, plebanie, szkoły i 96 domów. Lök podaje 26 V.;63, 23;Dzwony, których nie było gdzie zawiesić
+27 V 1755;Pożar zniszczył kościoły obu wyznań, plebanie, szkoły i 96 domów. Lök, Beyer i Harnoch podają 26 V.;63, 218, 226, 23;Dzwony, których nie było gdzie zawiesić
 1756–1757;Budowa zachowanego kościoła Wniebowzięcia NMP.;23, 3, 13, 14;Dzwony, których nie było gdzie zawiesić
 27 VIII 1764;Zmarł pastor Bugges, po 36 latach służby.;218;Kazanie o pożarze
 1765;Lustracja starostwa. Dochód wynosił 2329 złotych.;215, 214;Kto mógł wziąć drzewo z lasu
@@ -70,12 +70,15 @@ VIII 1677;Jan III uznał szlachectwo Petrusa Jödena z Lustingshoff pod Hammerst
 1780;W mieście było 138 domów, 876 mieszkańców i 54 mistrzów sukienniczych.;120;Pięćdziesięciu czterech sukienników
 1787;Dawny starosta Unruh odzyskał zamek.;120;Pięćdziesięciu czterech sukienników
 1789;Goldbeck opisuje dobra hamersztyńskie hrabiego Unruha: 17 miejscowości i 123 dymy.;185;Pięćdziesięciu czterech sukienników
-1819;Poświęcono nowy murowany zbór.;3, 25, 23, 6;Kto mógł wziąć drzewo z lasu
+1818;Gospodarze z Wehnershofu budują własny drewniany kościół.;226;Kto mógł wziąć drzewo z lasu
+30 V 1819;Poświęcono nowy murowany zbór.;3, 25, 23, 6, 226;Kto mógł wziąć drzewo z lasu
 1821;Słownik Mützella podaje 1263 mieszkańców miasta i 161 osób w majątku zamkowym.;186;Pięćdziesięciu czterech sukienników
 4 VII 1834;Dyrekcja Landschaftu w Bydgoszczy ogłasza sprzedaż dóbr zamkowych. Licytacja ma się odbyć 18 X.;196;Pałac na starszym fundamencie
+7 VIII 1835;W Hammerstein rodzi się Oskar Livonius. To najstarszy znany nam ślad tej rodziny w mieście.;263;Pałac na starszym fundamencie
 Lato 1841;Livonius szuka świadków w sporze z Demmin o wypas w lesie majątku.;197;Pałac na starszym fundamencie
 1842;Powstaje zbór baptystów.;168;Chrzest przy księżycu
 ok. 1850;Pałac na pozostałościach warowni.;3, 15, 4;Pałac na starszym fundamencie
+10 II 1850;Umiera Hedwig Livonius, dziewiętnaście dni po urodzeniu córki.;263;Pałac na starszym fundamencie
 1858;Książka adresowa: 2285 mieszkańców, 86 szewców i 31 sukienników.;189;Górnicy na starej pieczęci
 25 III 1864;W Wielki Piątek wieczorem Berneike chrzci trzy kobiety, w tym swoją córkę.;167;Chrzest przy księżycu
 14 VI 1866;Konferencja pruskich baptystów w Hammersteinie. Rok wynika z wzmianki o wojnie.;169;Chrzest przy księżycu
@@ -83,6 +86,7 @@ ok. 1850;Pałac na pozostałościach warowni.;3, 15, 4;Pałac na starszym fundam
 7 V 1867;Umiera starszy zboru, malarz Wollermann.;170;Chrzest przy księżycu
 1868;Jacobson rozdziela miasto i majątek zamkowy.;15;Miasto na dwóch kartkach
 10 IX 1873;W Hammerstein urodził się architekt Alexander Beer.;123, 124;Syn garbarza
+24 VI 1874;Prasa podaje, że dobra Hammerstein kupił von Buchwald za ponad 2 miliony marek. W lipcu właścicielem jest już Carstenn.;262, 74;Milion za zamek i pieniądze na poligon
 15 I 1878;W przeddzień otwarcia linii lokomotywa zabiła na stacji dwóch mężczyzn.;67;Na bilecie Hammerstein
 16 I 1878;Otwarto stację Hammerstein.;21, 16, 22, 20;Na bilecie Hammerstein
 VII 1881;Antyżydowskie rozruchy. 24 VII wybito okna i okiennice żydowskich mieszkań.;68, 69;Piekarz Lindenblatt
@@ -94,6 +98,7 @@ III 1884;Prasa podała, że przyznano środki na poligon artylerii pod Hammerste
 VII 1886;Zapowiedziane strzelania dwóch pomorskich pułków artylerii na poligonie.;79;Milion za zamek i pieniądze na poligon
 1887;Wydano schematyzm Pompeckiego z trzema szkołami.;18, 36, 27;Trzy szkoły pod jedną nazwą
 1887;Rok budowy koszar i poligonu według miejskiego folderu. Poligonu używano już wcześniej.;6, 77, 79;Ilu żołnierzy zmieści się w jednej rubryce
+XI 1888 – XI 1889;Powstaje państwowe nadleśnictwo Hammerstein. Pierwszy znany nadleśniczy to Weber.;260, 261, 259;Milion za zamek i pieniądze na poligon
 26 III 1894;Płonie garncarnia Pirsiga. Zawinili chłopcy, którzy palili w stajni.;191;Chłopcy uczą się palić
 8 VIII 1895;Pożar u Platha, Heysego i Warnkego.;192;Chłopcy uczą się palić
 17 IV 1897;Płonie tartak parowy Stolza z Berlina.;193;Chłopcy uczą się palić
@@ -199,13 +204,23 @@ VI 1995;Obchody 600-lecia miasta.;140;Sześćset lat i telefon na korbkę
 21 XII 1998;Powstaje rezerwat „Dolina Gwdy”, częściowo w granicach miasta.;250, 252;Sześćset lat i telefon na korbkę
 27 II 1999;Rada uznaje pięć dębów za pomniki przyrody.;251;Sześćset lat i telefon na korbkę
 2004;Lokalna gazeta informowała o sprzedaży terenu dawnego PPB.;41, 42, 52, 51;Pięćdziesiąt złotych za godzinę
+30 VI 2004;W gminie 1406 zarejestrowanych bezrobotnych. Stopa bezrobocia w całym powiecie wynosi 36,20%.;265;Sześćset lat i telefon na korbkę
 4 I 2005;Sprawę ostatnich 15 oskarżonych o pobicie więźniów umorzono z powodu przedawnienia.;115;2507 świadków
 25 VIII 2010;Powiat określił przeznaczenie domu pomocy.;37, 3;Pierwsze mieszkanki pałacu
+31 III 2011;Spis powszechny: 6089 mieszkańców miasta.;271;Kto zostaje w mieście
 2014;Radiowa rozmowa z Małgorzatą Kozerą o filmie „Był bunt”.;44, 45, 50, 49;Kto stał za kamerą
+24 II 2016;Rada przyjmuje strategię na lata 2016–2022. W ankiecie mieszkańcy najwyżej ocenili przejęcie budynku dworca.;266;Prośba o jedną minutę
+29 IV 2016;Rada nadaje gimnazjum imię Danuty Siedzikówny „Inki”.;267;Kto zostaje w mieście
+1 II 2017;Powstaje Gminny Żłobek w Czarnem.;275;Prośba o jedną minutę
+1 IX 2017;Zespół Szkół przy Parkowej staje się ośmioletnią Szkołą Podstawową.;268, 269;Kto zostaje w mieście
 24 VI 2018;Służba Więzienna relacjonuje 60-lecie jednostki.;38, 6, 3;Za bramą dawnego terenu wojskowego
+15 II 2019;Burmistrz prosi wojewodę o postój pociągu „Bory Tucholskie” w Czarnem.;274;Prośba o jedną minutę
+31 VIII 2019;Kończą działalność ostatnie cztery klasy gimnazjalne.;270;Kto zostaje w mieście
+2020–2021;Zakład Karny przeprowadza inwestycje, które ograniczają zużycie wody.;273;Za bramą dawnego terenu wojskowego
 20–24 VI 2022;Poszukiwania IPN obok cmentarza jeńców. Grobów nie znaleziono.;136;Ile znaczy liczba na kamieniu
 18 IX 2023;Odsłonięto tablicę poświęconą internowanym w wojsku.;139;Ćwiczenia, których nie było
 21 IX 2024;Relacja ze święta 52. Batalionu Remontowego.;51, 6, 3, 53, 54;Kto zostaje w mieście
+26 IX 2025;Szkoła przy Parkowej świętuje 80-lecie.;54;Kto zostaje w mieście
 31 XII 2025;W mieście zameldowanych było 5131 osób.;51, 6, 3, 53, 54;Kto zostaje w mieście
 9 VIII 2026;Zapowiedź dofinansowania remontu czterech ulic.;55, 56, 57, 51, 1, 29;Po podniesieniu szlabanu
 11 IX 2026;Rada aktualizuje wykaz dziesięciu pomników przyrody w gminie.;256;Sześćset lat i telefon na korbkę

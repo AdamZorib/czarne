@@ -120,3 +120,5 @@
 #miasto tbody td:nth-child(2),#wsie tbody td:nth-child(2){white-space:normal;font-weight:400}
 @media(max-width:720px){.photos,.photos figure:first-child{display:block}.photos figure+figure{margin-top:28px}}
 @media(max-width:720px){.ways .wide{display:block}.ways .wide img{height:200px;display:block}.ways .wide>div{padding:22px}}
+#woz .battle{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+@media(max-width:800px){#woz .battle{grid-template-columns:minmax(0,1fr)}#woz .battle figure{max-width:none}}

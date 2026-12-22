@@ -293,7 +293,20 @@ function fact(){
  const [,i,when,desc,dest]=queue[daily];
  $('#fact').innerHTML='<b>'+places[i].name+' · '+esc(when)+'</b><p>'+esc(desc)+'</p><a class="textlink" href="'+url(i,dest)+'">Zobacz w kronice '+icon('ext')+'</a>';
 }
-$('#shuffle').onclick=()=>{let start=queue[daily][1],max=queue.length;do{daily=(daily+1)%queue.length}while(queue[daily][1]===start && --max);fact()};
+// Gdy w kalendariach jest wydarzenie z dzisiejszą datą dzienną, pokazujemy je zamiast ciekawostki
+const monthNames=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
+const monthNumerals=['I','II','III','IV','V','VI','VII','VIII','IX','X','XI','XII'];
+const [thisMonth,thisDay]=dateInPoland.split('-').slice(1).map(Number);
+const anniversaries=dates.filter(([year,,when])=>{
+ const part=when.match(/^(\d{1,2})\s+(\S+)\s+\d{4}$/);
+ return part&&year<2025&&+part[1]===thisDay&&(monthNames.indexOf(part[2])+1||monthNumerals.indexOf(part[2])+1)===thisMonth;
+});
+const dayTitle=$('#dzis h2');
+if(anniversaries.length){
+ const todays=anniversaries[Number(dateInPoland.slice(0,4))%anniversaries.length];
+ queue.unshift(todays);daily=0;dayTitle.textContent='Tego dnia';
+}
+$('#shuffle').onclick=()=>{dayTitle.textContent='Ciekawostka dnia';let start=queue[daily][1],max=queue.length;do{daily=(daily+1)%queue.length}while(queue[daily][1]===start && --max);fact()};
 fact();
 
 // Mapa z dwóch historycznych arkuszy

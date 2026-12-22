@@ -60,6 +60,7 @@ const crossPages=[
  ['porownania.html#majatki','Ile kosztował majątek?','Ceny i nabywcy majątków z lat 1884–1912.','sprzedaz licytacja dobra'],
  ['porownania.html#palace','Co stało się z pałacami','Losy dziesięciu siedzib właścicieli majątków.','palac dwor pozar rozbiorka'],
  ['porownania.html#ludnosc','Mieszkańcy w 1885, 1939 i 2025 roku','Najmniejsza wieś stała się największą.','ludnosc spis liczba'],
+ ['porownania.html#mleczarnie','Mleczarnie','Sześć zakładów z lat 1894–1942: kto je prowadził i co wyrabiał.','mleczarnia mleko ser masło serowarnia molkerei'],
  ['porownania.html#telefony','Kto miał telefon w 1942 roku','Abonenci z jedenastu wsi w książce telefonicznej Rzeszy.','telefony centrala'],
  ['porownania.html#kolej','Kolej przez gminę','Od pierwszych pociągów w 1877 roku do przystanku w Domisławiu.','stacja dworzec linia chojnice szczecinek']
 ];

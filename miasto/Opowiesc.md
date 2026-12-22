@@ -1080,9 +1080,9 @@ Na pozostałych ulicach wolno było hodować za zgodą urzędu, ale nie w domu. 
 
 Miasto urządzano wtedy przepisami na różne sposoby. W tysiąc dziewięćset sześćdziesiątym drugim roku urząd spisał jego ulice, żeby ustalić opłaty za państwowy grunt. Naliczono ich czterdzieści pięć, razem z placem Wolności. W maju następnego roku Koszalin zatwierdził plan zagospodarowania Czarnego do tysiąc dziewięćset osiemdziesiątego roku. Uchwałę kazano wywiesić w mieście na tablicy ogłoszeń. Sam plan można było obejrzeć w Koszalinie. Co w nim narysowano, nie wiemy.
 
-Mieszkania wciąż przydzielał urząd. W czerwcu tysiąc dziewięćset sześćdziesiątego piątego roku miejska rada uchwaliła normę na następne pięć lat. Na jedną osobę przypadało od pięciu do siedmiu metrów kwadratowych powierzchni mieszkalnej. Taką samą normę wykaz podaje dla Człuchowa, Debrzna i Bytowa.
+Mieszkania wciąż przydzielał urząd. W czerwcu tysiąc dziewięćset sześćdziesiątego piątego roku miejska rada uchwaliła normę na następne pięć lat. Na jedną osobę przypadało od pięciu do siedmiu metrów kwadratowych powierzchni mieszkalnej. Taką samą normę wykaz podaje dla wszystkich dwudziestu trzech miejscowości.
 
-Od stycznia sześćdziesiątego siódmego roku miejska rada prowadziła też spis osób szukających pracy. Przyjmowała zgłoszenia wolnych miejsc i kierowała do nich ludzi. Dostała również nadzór nad czystością w sklepach i opiekę nad zabytkami.
+Od stycznia sześćdziesiątego siódmego roku miejska rada miała też prowadzić spis osób szukających pracy, przyjmować zgłoszenia wolnych miejsc i kierować do nich ludzi. Dostała również nadzór nad czystością w sklepach i opiekę nad zabytkami.
 
 _Źródła 244, 245, 240, 241, 242, 243._
 

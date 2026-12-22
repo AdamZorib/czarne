@@ -230,7 +230,7 @@ Ratusz jeszcze wielokrotnie powracał w sporach o prawo do odprawiania nabożeń
 
 _Źródła 8, 23, 13, 65, 195, 226, 225, 219._
 
-### 16. Starostwo po mężu i po teściu (1612–1646)
+### 16. Starostwo po mężu i po teściu (1612–1676)
 
 Starosta Michał Konarski, ten, który dostał Hammerstein po matce, był już wojewodą pomorskim, kiedy umarł, w tysiąc sześćset dwunastym roku albo niedługo potem. Adam Boniecki podaje w herbarzu ten rok. Lengnich, dziejopis Prus, pisze pod wiosną następnego, że wojewoda zmarł niedawno i że starostwa w Hammerstein na razie nikomu nie dano. Potem trzymała je wdowa, Dorota. W tysiąc sześćset dwudziestym pierwszym roku za zgodą króla oddała Domisław córce Katarzynie i zięciowi. Następnym starostą, którego znamy, był Andrzej Łapiński. W czerwcu tysiąc sześćset dwudziestego siódmego roku mówiono już o nim jako o zmarłym. Dwa miesiące wcześniej pod miastem stoczono bitwę, o której za chwilę. Kiedy i jak umarł Łapiński, dokument nie mówi.
 

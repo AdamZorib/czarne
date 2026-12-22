@@ -1154,7 +1154,7 @@ _Źródła 102, 36._
 
 Cofnijmy się do zimy tysiąc dziewięćset czterdziestego siódmego roku. Urzędnicy spisywali wtedy zakłady, a przy nich nazwiska dawnych właścicieli. Wykazy drukował Szczeciński Dziennik Wojewódzki. Obejmowały przedsiębiorstwa, które przechodziły na własność państwa. Każde dostawało numer. Przy niektórych była ulica, przy innych tylko nazwisko, a przy cegielniach nawet jego zabrakło.
 
-Najwięcej było tartaków. W styczniu wymieniono trzy. Przy dwóch zapisano nazwiska, Forster i Lick. W lutym wydrukowano je ponownie i trzeci dostał nazwisko Zemke. W marcu doszły dwa z adresami. Jeden stał przy ulicy Rokossowskiego, dawnej Mackensenstraße, drugi przy Dworcowej. W tysiąc dziewięćset czterdziestym ósmym roku państwo przejęło pięć tartaków, każdy pod osobnym numerem. Najpewniej było ich więc pięć. Oprócz nich spisano dwie cegielnie, dwie stolarnie, młyn wodny i browar z wytwórnią lemoniady. Stację benzynową miał przy głównej szosie Oskar Brüssow. Czarne wymieniono też przy dwóch innych właścicielach stacji, ale obok stoi Biały Bór, a raz także Człuchów. Gdzie naprawdę tankowano, z takiego zapisu nie wynika.
+Najwięcej było tartaków. W styczniu wymieniono trzy. Przy dwóch zapisano nazwiska, Forster i Lick. W lutym wydrukowano je ponownie i trzeci dostał nazwisko Zemke. W marcu doszły dwa z adresami. Jeden stał przy ulicy Rokossowskiego, dawnej Mackensenstraße, drugi przy Dworcowej. W tysiąc dziewięćset czterdziestym ósmym roku na własność państwa przeszło wszystkie pięć, każdy pod osobnym numerem. Stefan Żurawski pisze jednak o trzech tartakach, które zastano w mieście w czterdziestym piątym. Czy naprawdę było ich pięć, czy część zapisano dwa razy pod różnymi nazwiskami, nie wiemy. Oprócz nich spisano dwie cegielnie, dwie stolarnie, młyn wodny i browar z wytwórnią lemoniady. Stację benzynową miał przy głównej szosie Oskar Brüssow. Czarne wymieniono też przy dwóch innych właścicielach stacji, ale obok stoi Biały Bór, a raz także Człuchów. Gdzie naprawdę tankowano, z takiego zapisu nie wynika.
 
 Weźmy teraz do ręki książkę telefoniczną z tysiąc dziewięćset czterdziestego drugiego roku. Przy młynie w wykazie jest Leon Ring. W książce L. Ring prowadzi młyn miejski przy Mühlenstraße jedenaście. Przy stolarni na Górnej urzędnik zapisał nazwisko Klage. Pod numerem dwieście czterdzieści trzy odbierała wytwórnia mebli tapicerowanych J. Klagge i Syn. Hass od browaru i lemoniady to najpewniej Richard Haß, który miał przy Adolf-Hitler-Straße wytwórnię wód mineralnych. Zemke także jest w książce, z tartakiem parowym. Förster ma przy nazwisku zakład Johannamühle, bez słowa o tartaku. Cegielni wykaz nie przypisał nikomu, ale telefon do właściciela cegielni miał Albert Rook.
 
@@ -1164,7 +1164,7 @@ Najdziwniej wyglądają cztery piekarnie. Przy każdej wydrukowano Czarne w powi
 
 Na piętnasty września czterdziestego dziewiątego roku wyznaczono spisanie protokołu przejęcia nieczynnego tartaku w Czarnem. Zapisano przy nim nazwisko Rudolfa Förstera, to samo, które w książce telefonicznej stoi przy Johannamühle. Był to więc najpewniej jeden z trzech tartaków z pierwszego wykazu. Od wpisu do protokołu minęły ponad dwa lata. Na innych właścicieli urzędy miały czekać jeszcze dłużej.
 
-_Źródła 220, 221, 222, 198, 201, 156, 315, 316._
+_Źródła 220, 221, 222, 198, 201, 156, 315, 316, 102._
 
 ### 71. O jedenastej w browarze (1947–2001)
 
@@ -1190,7 +1190,7 @@ _Źródła 128, 129, 102, 130, 131, 132, 156, 159, 198, 199, 200, 201, 202, 319.
 
 ### 72. Gdzie pracowano (1945–1990)
 
-W tysiąc dziewięćset czterdziestym piątym roku uruchomiono w Czarnem tylko młyn wodny i zakład stolarski. Trzy tartaki, dwie cegielnie, mleczarnia, rzeźnia i browar stały zniszczone, a z części wywieziono maszyny. Szybciej ruszył handel. W sierpniu działały trzy piekarnie, trzy sklepy spożywcze, dwie piwiarnie i jadłodajnia. Rok później sklepów spożywczych było dziewięć, a do tego dwa mięsne i drogeria.
+W tysiąc dziewięćset czterdziestym piątym roku uruchomiono w Czarnem tylko młyn wodny i zakład stolarski. Stefan Żurawski pisze, że Armia Czerwona zostawiła zakłady bardzo zniszczone. Mleczarni i trzech tartaków nie dało się uruchomić, bo budynki były w zbyt złym stanie, a maszyny rozebrano. Dwie cegielnie, rzeźnia i browar mogły pracować dopiero po remoncie. O browarze protokół z tysiąc dziewięćset pięćdziesiątego pierwszego roku mówi co innego. Według niego wojna go nie uszkodziła, a niszczał ze starości. Szybciej ruszył handel. W sierpniu działały trzy piekarnie, trzy sklepy spożywcze, dwie piwiarnie i jadłodajnia. Rok później sklepów spożywczych było dziewięć, a do tego dwa mięsne i drogeria.
 
 W styczniu czterdziestego siódmego roku w mieście pracowało dwóch fryzjerów, dwóch kowali, dwóch krawców i szewc. Były też cztery piekarnie, dwie rzeźnie, zakład stolarski, wytwórnia wód mineralnych i rozlewnia piwa. W latach pięćdziesiątych prywatne sklepy i warsztaty przejęło państwo. Handel i usługi prowadziła prawie wyłącznie Gminna Spółdzielnia „Samopomoc Chłopska”. W pięćdziesiątym czwartym roku miała w mieście dziesięć sklepów i zatrudniała sześćdziesięciu trzech ludzi.
 
@@ -1200,7 +1200,7 @@ Powstawały mniejsze. W sześćdziesiątym siódmym roku w pomieszczeniach cegie
 
 W osiemdziesiątym roku w gospodarce uspołecznionej, czyli państwowej i spółdzielczej, pracowało dwa tysiące dziewięćdziesiąt osiem osób. Osiem lat później dwa tysiące siedemset osiemdziesiąt jeden, z tego ponad połowa w przemyśle. Kobiet było wśród nich niewiele, sześćset sześćdziesiąt jeden. W dziewięćdziesiątym roku pracę w mieście miało już tylko tysiąc pięćset siedemdziesiąt siedem osób.
 
-_Źródła 33, 102._
+_Źródła 33, 102, 319._
 
 ### 73. Pola w granicach miasta (1945–1975)
 

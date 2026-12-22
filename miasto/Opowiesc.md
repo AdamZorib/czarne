@@ -374,7 +374,7 @@ _Źródła 3, 25, 23, 6, 66, 119, 215, 214, 216, 226, 276, 277, 278, 279, 282, 2
 
 ## III. W granicach Prus
 
-### 23. Pałac na starszym fundamencie (1830 – ok. 1850)
+### 23. Pałac na starszym fundamencie (1823 – ok. 1850)
 
 W dziewiętnastym wieku zamek z całym majątkiem kilka razy wystawiano na sprzedaż. Pod koniec osiemnastego wieku należał do hrabiego Unruha, dawnego starosty. Kiedy przestał do niego należeć, nie wiemy. Następnym właścicielem, o którym coś wiemy, był najpewniej landrat Gerdes. Landrat stał na czele powiatu.
 

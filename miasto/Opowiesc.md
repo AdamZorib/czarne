@@ -274,11 +274,11 @@ W pierwszym wierszu naliczono dwa tysiące pięćset siedemnaście osób. W drug
 
 Ta sama książka zna też małe osady, które łatwo przeoczyć. Miastu podlegało ich sześć. W Heinrichsburgu mieszkało dziewiętnaście osób, w Louisenhöh piętnaście, w Neumannshof czternaście. Hardelbruch był leśniczówką miejską, na sześć osób. W Bürgershof żyło pięcioro ludzi. Szósta osada to Walkmühle, czyli folusz. Jeden dom i sześć osób. Prawie osiemdziesiąt lat wcześniej Goldbeck pisał o foluszu sukienników ćwierć mili od miasta, czyli niecałe dwa kilometry. To najpewniej to samo miejsce, choć podręcznik nie mówi, czy jeszcze coś tam folowano. Leśniczówka Jägersberg, z dziewięciorgiem mieszkańców, należała już do majątku.
 
-Po wojnie osady dostały polskie nazwy. Urzędowy wykaz z dwudziestego ósmego kwietnia tysiąc dziewięćset czterdziestego siódmego roku zmienia Jägersberg na Sarniak, Neumannshof na Śliwin, Hardelbruch na Borowinę, a Louisenhöh na Przysnobórz. Tartak Johannamühle to w nim Zapaść. Walkmühle nazwano Trawno, ale tu trzeba uważać. Wykaz obejmuje cały powiat i nie mówi, gdzie leży która osada. Folusz był dawniej także pod Białym Borem.
+Po wojnie osady dostały polskie nazwy. Urzędowy wykaz z dwudziestego ósmego kwietnia tysiąc dziewięćset czterdziestego siódmego roku zmienia Jägersberg na Sarniak, Neumannshof na Śliwin, Hardelbruch na Borowinę, a Louisenhöh na Przysnobórz. Tartak Johannamühle to w nim Zapaść. Walkmühle nazwano Trawno, ale tu trzeba uważać. Wykaz obejmuje cały powiat i nie mówi, gdzie leży która osada. Folusz był dawniej także pod Białym Borem. W czerwcu tysiąc dziewięćset pięćdziesiątego roku ogłoszono następny wykaz, tym razem z podziałem na gminy. Trawno stoi w nim przy Białym Borze. Najpewniej więc nie był to folusz pod Czarnem. Przy Czarnem są dwie osady. Sarnia Góra, dawny Jägersberg, została Sarniakiem. Małe Groźno, dawny Bürgershof, zostało Sękolasem.
 
 Obok liczb widnieją nazwy instytucji. W sprawach szkolnych i kościelnych obie części mają do siebie bardzo blisko. Na papierze wystarczyło kilka centymetrów, żeby urzędnik rozdzielił ludzi, którzy mogli każdego dnia spotykać się na tej samej ulicy.
 
-_Źródła 3, 15, 4, 185, 120, 194, 196, 197._
+_Źródła 3, 15, 4, 185, 120, 194, 196, 197, 203._
 
 ### 19. Pięćdziesięciu czterech sukienników (1780–1885)
 
@@ -908,17 +908,23 @@ _Źródła 33, 34, 3, 35, 102, 103._
 
 Właścicieli wzywa się do stawienia w browarze przy Pocztowej pod numerem szóstym. Dwudziestego czwartego listopada tysiąc dziewięćset pięćdziesiątego pierwszego roku, o jedenastej rano. Takie ogłoszenie wydrukował koszaliński dziennik urzędowy. Firma nosiła w nim jeszcze niemiecką nazwę, Brauerei Hammerstein. Wojna skończyła się sześć lat wcześniej. Nieobecność właściciela, zastrzegł urząd, nie wstrzyma spisywania protokołu. W tysiąc dziewięćset czternastym roku browar pod tym samym adresem należał do F. Schülkego.
 
+Wezwanie nie było pierwszym papierem w tej sprawie. Już w marcu tysiąc dziewięćset czterdziestego siódmego roku szczeciński dziennik wojewódzki wydrukował długi wykaz przedsiębiorstw, które przechodziły na własność państwa. Z Czarnego trafił do niego browar i dwa tartaki. Jeden stał przy ulicy Rokossowskiego, drugi przy Dworcowej. Na piętnasty września czterdziestego dziewiątego roku wyznaczono spisanie protokołu przejęcia nieczynnego tartaku w Czarnem. Zapisano przy nim nazwisko Rudolfa Förstera, to samo, które siedem lat wcześniej stało w książce telefonicznej przy Johannamühle. Czy chodziło o ten zakład, czy o któryś z dwóch wcześniejszych, ogłoszenie nie mówi.
+
 Z cegielnią zeszło jeszcze dłużej. W czerwcu tysiąc dziewięćset sześćdziesiątego drugiego roku wezwano jej właściciela, Alfreda Rocka. Miejsce zamieszkania nieznane. W książce telefonicznej sprzed dwudziestu lat właściciel cegielni nazywał się Albert Rook. Może to krewny, a może urząd przekręcił nazwisko. Cegielnia od dawna pracowała dla nowych gospodarzy. Papiery dopiero ją doganiały.
 
 Do kogo właściwie należało to miasto? Przez kilka lat prawie do nikogo. W tysiąc dziewięćset czterdziestym ósmym roku naliczono sto dwadzieścia osiem budynków. Ludzie mieszkali w czterdziestu dwóch. Nie było wodociągu, wodę brano z kilkunastu studni. W tysiąc dziewięćset pięćdziesiątym roku miasto miało dziewięciuset trzech mieszkańców. Niewiele więcej niż za czasów pięćdziesięciu czterech sukienników.
 
 Jesienią czterdziestego siódmego roku mieszkały tu trzysta cztery rodziny polskie i trzynaście ukraińskich, przesiedlonych w akcji Wisła. W pobliskim Białym Borze Ukraińcy stanowili wtedy ponad połowę. Potem liczby nagle skoczyły. W pięćdziesiątym piątym roku było już dwa tysiące czterystu osiemdziesięciu ośmiu mieszkańców. Rodziło się dużo dzieci i wciąż ktoś się wprowadzał. Pod tymi dwoma słowami, przyrost i migracja, historyk zamknął kilkaset przeprowadzek.
 
+Szczeciński dziennik pokazuje też, jak wracał zwykły porządek. Od lipca czterdziestego siódmego roku Czarne należało do trzeciego okręgu kominiarskiego, razem z Białym Borem i wsiami, między innymi Nadziejewem i Rzeczenicą. W maju następnego roku dyrekcja lasów podała, że biuro nadleśnictwa Stara Huta ma siedzibę już nie w Starej Hucie, tylko w Czarnem. W marcu pięćdziesiątego roku na liście nadleśnictw jest już Czarne Człuchowskie, a Starej Huty na niej nie ma. Najpewniej to ten sam urząd pod nową nazwą, ale wprost tego nie napisano.
+
+Dziewiętnastego i dwudziestego października czterdziestego dziewiątego roku do miasta mieli przyjechać urzędnicy od miar. Kto ważył albo mierzył w handlu, musiał dać swoje przyrządy do sprawdzenia. Za wagę bez ważnej cechy groziło do pięćdziesięciu tysięcy złotych grzywny albo do sześciu tygodni aresztu. Można było też dostać jedno i drugie.
+
 Pytanie o właścicieli wróciło po pół wieku. W dwa tysiące pierwszym roku Kościół ewangelicko-metodystyczny upomniał się o blisko sześć tysięcy metrów gruntu po zborze. Zbór, jak wynikało z dokumentów gminy, spłonął w latach pięćdziesiątych. Urząd gotów był rozmawiać o dwustu siedemdziesięciu sześciu metrach placu Wolności. Związek gmin żydowskich zgłosił się po ziemię, na której stała synagoga. Odmówiono, bo według urzędu gmina żydowska nie była jej właścicielem. Nie zgadzała się nawet ulica. We wniosku wpisano Przemysłową, a urząd wskazywał Ogrodową. Jak zakończyły się obie sprawy, nie ustaliliśmy.
 
 Wróćmy jednak do pierwszej jesieni po wojnie. Zanim ktokolwiek zaczął porządkować papiery, trzeba było kogoś posłać do pożaru, a dzieci do szkoły.
 
-_Źródła 128, 129, 102, 130, 131, 132, 156, 159._
+_Źródła 128, 129, 102, 130, 131, 132, 156, 159, 198, 199, 200, 201, 202._
 
 ### 60. Trzydzieścioro dzieci na Szczecineckiej (23–29 września 1945)
 
@@ -1541,3 +1547,15 @@ _Źródła 55, 56, 57, 51, 1, 29._
 196. [Amtsblatt der Regierung zu Marienwerder, 1834, s. 216–217](https://archive.org/details/bub_gb_yqQDAAAAcAAJ/page/n447/mode/1up) — Ogłoszenie dyrekcji Landschaftu w Bydgoszczy z 4 VII 1834 o sprzedaży przysądzonego jej państwa Hammerstein. Poprzedniego właściciela nie podano. Odczyt ze skanu.
 
 197. [Amtsblatt der Regierung zu Marienwerder, 1841, s. 266](https://archive.org/details/bub_gb_XckDAAAAcAAJ/page/n539/mode/1up) — Ogłoszenie nr 23, podpisane „Das Dominium Hammerstein. Livonius”, o prawie wypasu dla Demmin. Samo nie ma daty, sąsiednie jest z 29 VII 1841. Odczyt ze skanu.
+
+198. [Szczeciński Dziennik Wojewódzki, nr 6 z 29 III 1947 r., poz. 35](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n43/mode/1up) — Wykaz przedsiębiorstw przechodzących na własność państwa. S. 216, nr 5646 i 5647: tartaki przy Rokossowskiego i przy Dworcowej w Czarnem. S. 223, nr 5874: browar. Odczyt ze skanu.
+
+199. [Szczeciński Dziennik Wojewódzki, nr 10 z 15 VIII 1947 r., poz. 80](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038538_106406091/page/n12/mode/1up) — S. 333. Zarządzenie wojewody z 27 VII 1947 r. o podziale powiatu człuchowskiego na cztery okręgi kominiarskie, z mocą od 1 VII. Odczyt ze skanu.
+
+200. [Szczeciński Dziennik Wojewódzki, nr 10 z 22 VI 1948 r., poz. 77](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038538_106406115/page/n2/mode/1up) — S. 117. Pismo okólne Dyrekcji Lasów Państwowych z 28 V 1948 r. o siedzibach nadleśnictw, pkt 16: Stara Huta „ze Starej Huty do Czarnego”. Odczyt ze skanu.
+
+201. [Szczeciński Dziennik Wojewódzki, nr 14 z 1 IX 1949 r., poz. 92 i 94](https://archive.org/details/jbc.bj.uj.edu.pl.0014_NDIGCZAS038538_106406159/page/n2/mode/1up) — S. 167: terminy legalizacji narzędzi mierniczych w powiecie człuchowskim. S. 168: tartaki nieczynne, nr 4, Czarne, „Förster Rudolf”. Odczyt ze skanu.
+
+202. [Szczeciński Dziennik Wojewódzki, nr 6 z 20 III 1950 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0007_NDIGCZAS038538_106406177/page/n4/mode/1up) — S. 5. Komunikat Rejonu Lasów Państwowych w Szczecinku o Biurze Zespołu Nadleśnictw w Człuchowie. W druku „Czerne Człuchowskie”. Odczyt ze skanu.
+
+203. [Szczeciński Dziennik Wojewódzki, nr 11 z 5 VI 1950 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038538_106406183/page/n1/mode/1up) — Wykaz zmienionych nazw przysiółków z podziałem na gminy. Pod miastem Czarne: Sarnia Góra – Sarniak – Jägersberg i Małe Groźno – Sękolas – Burgershof. Odczyt ze skanu.

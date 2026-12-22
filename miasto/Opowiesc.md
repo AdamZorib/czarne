@@ -158,11 +158,11 @@ Której wojny, nie napisano. Ostatnia skończyła się pięć lat wcześniej. Je
 
 Mamy dziś coś, czego nie mieli tamci mieszczanie. Możemy położyć oba przywileje obok siebie. Stary był po niemiecku, nowy jest po łacinie, ale prawa są prawie te same. Sto włók na prawie chełmińskim i dwanaście do dokupienia. Sołtys wybierany co roku, z trzecią częścią dochodów z sądu. Połowa czynszu z jatek, bud piekarzy i szewców oraz z łaźni. Ryby wolno łowić w rzece Czarnej, ale bez przegród. Kościół w Sokolu nadal stoi wyżej niż miejski. Pastwisko sięga granicy tego samego młynarza Jana co w tysiąc trzysta dziewięćdziesiątym piątym roku. Pisarz dodał przy nim tylko jedno słowo. Niegdysiejszego.
 
-Najciekawsze są miejsca, w których teksty się rozchodzą. Tam, gdzie przy sądzie mieli zasiadać bracia zakonni, siedzi teraz starosta. Zakon zostawiał sobie sprawy ludzi mówiących po wendyjsku i nie po niemiecku. W łacińskim tekście król zatrzymuje sprawy Słowian i Niemców. Czy tak chciał, czy ktoś źle przetłumaczył jedno słowo, nie wiemy. Wróciła też opłata pięciu grzywien za bagno Mokrzenica. Wielki mistrz darował ją miastu w tysiąc czterysta trzynastym roku. O tamtym darze nowy przywilej milczy.
+Najciekawsze są miejsca, w których teksty się rozchodzą. Tam, gdzie przy cięższych sprawach mieli zasiadać bracia zakonni, siedzi teraz starosta. Zakon zostawiał sobie sprawy ludzi mówiących po wendyjsku i nie po niemiecku. W łacińskim tekście król zatrzymuje sprawy Słowian i Niemców. Czy tak chciał, czy ktoś źle przetłumaczył jedno słowo, nie wiemy. Wróciła też opłata pięciu grzywien za bagno Mokrzenica. Wielki mistrz darował ją miastu w tysiąc czterysta trzynastym roku. O tamtym darze nowy przywilej milczy.
 
 Jedna rzecz była zupełnie nowa. Raz w roku, w niedzielę przed świętym Szymonem i Judą, a więc w drugiej połowie października, wolno było urządzić jarmark. Tak jak w innych królewskich miastach w Prusach.
 
-Ćwierć wieku później miasto trzymali bracia Mikołaj i Feliks Konarscy, którzy przez wiele lat służyli na dworze Zygmunta Augusta. Jedenastego sierpnia tysiąc pięćset pięćdziesiątego pierwszego roku król dał im w Wilnie przywilej na handel w Hammerstein. Miasto miało odtąd dwa jarmarki, szesnastego czerwca i ten stary, październikowy. Do tego dwa targi w tygodniu, we wtorek i w sobotę. Przyjechać mógł kupiec, woźnica, rzemieślnik i chłop. Opłaty od towarów brali Konarscy. Pisarz w Wilnie nie wiedział chyba tylko, w jakim powiecie to miasto leży. Zostawił puste miejsce. Nikt go nie wypełnił.
+Ćwierć wieku później miasto trzymali bracia Mikołaj i Feliks Konarscy, którzy przez wiele lat służyli na dworze Zygmunta Augusta. Jedenastego sierpnia tysiąc pięćset pięćdziesiątego pierwszego roku król dał im w Wilnie przywilej na handel w Hammerstein. Miasto miało odtąd dwa jarmarki, szesnastego czerwca i ten stary, październikowy. Do tego dwa targi w tygodniu, we wtorek i w sobotę. Przyjechać mógł kupiec, woźnica, rzemieślnik i chłop. Opłaty od towarów brali Konarscy. Pisarz w Wilnie nie wiedział chyba tylko, w jakiej ziemi i w jakim powiecie to miasto leży. Zostawił dwa puste miejsca. Nikt ich nie wypełnił.
 
 _Źródła 229, 1, 223, 230._
 
@@ -1082,7 +1082,7 @@ Miasto urządzano wtedy przepisami na różne sposoby. W tysiąc dziewięćset s
 
 Mieszkania wciąż przydzielał urząd. W czerwcu tysiąc dziewięćset sześćdziesiątego piątego roku miejska rada uchwaliła normę na następne pięć lat. Na jedną osobę przypadało od pięciu do siedmiu metrów kwadratowych powierzchni mieszkalnej. Taką samą normę wykaz podaje dla Człuchowa, Debrzna i Bytowa.
 
-Od stycznia sześćdziesiątego siódmego roku miejska rada prowadziła też spis osób szukających pracy. Przyjmowała zgłoszenia wolnych miejsc i kierowała do nich ludzi. Dostała również nadzór nad czystością w sklepach i opiekę nad zabytkami. Najważniejszym z nich był zamek.
+Od stycznia sześćdziesiątego siódmego roku miejska rada prowadziła też spis osób szukających pracy. Przyjmowała zgłoszenia wolnych miejsc i kierowała do nich ludzi. Dostała również nadzór nad czystością w sklepach i opiekę nad zabytkami.
 
 _Źródła 244, 245, 240, 241, 242, 243._
 

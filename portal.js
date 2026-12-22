@@ -87,6 +87,7 @@ const crossPages=[
  ['pradzieje.html','Zanim powstały wsie','Groby, urny i 117 stanowisk archeologicznych w gminie.','archeologia urna popielnica kurhan pradzieje neolit cmentarzysko kultura pomorska luzycka wielbarska znalezisko wykrywacz'],
  ['luty-1945.html#droga','Uchodźcy w Wyczechach i Czarnem, luty 1945','Dziennik kobiety uciekającej przez Debrzno, 14–20 lutego.','ucieczka uchodzca anita dziennik furmanka barkowo'],
  ['porownania.html#spisy','Spisy z 1988, 2002 i 2021 roku','Ilu mieszkańców miały Czarne i jedenaście wsi przed końcem PGR-ów i później.','ludnosc liczba mieszkancow gus spis powszechny 1998 nsp'],
+ ['porownania.html#spoldzielnie','Spółdzielnie produkcyjne','Siedem wsi, nazwy spółdzielni i daty ogłoszeń o ich rozwiązaniu w latach 1957–1958.','rzs kolektywizacja zjednoczenie zwyciestwo pokoj wola ludu nowy rolnik mloda gwardia wolnosc'],
  ['porownania.html#rodziny1947','Rodziny w 1947 roku','Ile rodzin polskich i ukraińskich mieszkało w Czarnem i siedmiu wsiach dwa lata po wojnie.','akcja wisla ukraincy osadnicy przesiedlenia wysiedlenie powojenne'],
  ['porownania.html#telefony1954','Kto miał telefon w 1954 roku','PGR-y, spółdzielnie, sołtysi i dworce w spisie telefonów.','telefony pgr spoldzielnia powojenne'],
  ['porownania.html#koscioly','Kościoły','Pięć ocalałych, trzy utracone: wiek, losy i daty przejęcia.','kosciol swiatynia zbor kaplica ryglowy parafia ewangelicki katolicki'],

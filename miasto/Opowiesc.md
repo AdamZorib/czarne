@@ -288,31 +288,31 @@ _Źródła 120, 121, 122, 78, 7._
 
 W Wielki Piątek tysiąc osiemset sześćdziesiątego czwartego roku, wieczorem, kaznodzieja z Hammerstein ochrzcił trzy młode kobiety. Jedną z nich była jego najstarsza córka. Potem uklękli na skraju gęstego lasu. Świecił księżyc i było cicho.
 
-Kaznodzieja nazywał się Berneike i był baptystą. Opisał ten wieczór w liście do Ameryki, a pismo misyjne wydrukowało go po angielsku. Dzięki temu wiemy o tutejszym zborze. Założono go w tysiąc osiemset czterdziestym drugim roku. Pod koniec roku sześćdziesiątego czwartego miał dziewięćdziesięciu siedmiu członków, ale rozproszonych po dwudziestu jeden placówkach.
+Kaznodzieja nazywał się Berneike i był baptystą. Opisał ten wieczór w liście do Ameryki, a pismo misyjne wydrukowało go po angielsku. Dzięki temu wiemy o tutejszym zborze. Założono go w tysiąc osiemset czterdziestym drugim roku. Pod koniec roku sześćdziesiątego czwartego miał dziewięćdziesięciu siedmiu członków oraz dwadzieścia jeden stacji i placówek, licząc najpewniej samo miasto.
 
 Baptyści chrzcili dorosłych. Władze i sąsiedzi patrzyli na to krzywo. Malarz Wollermann, urodzony w Hammerstein w tysiąc osiemset piętnastym roku, usłyszał ich kazanie jako dwudziestoośmiolatek. Dawni koledzy wyśmiali go. Kaznodziei Tillgnerowi zakazano działać, może go nawet uwięziono, a członkom zboru zajmowano i sprzedawano rzeczy. Tak przynajmniej zapamiętali to współwyznawcy. Wollermann został przy swoim i trzy lata później przyjął chrzest.
 
 Z czasem było łatwiej. Drugiego sierpnia, najpewniej w tysiąc osiemset pięćdziesiątym siódmym roku, zbór poświęcił nową, obszerną salę. Urządził ją w swoim domu brat Müller. Zimą sześćdziesiątego czwartego burmistrz Więcborka zażądał od Berneikego listy uczestników każdego spotkania. Kaznodzieja odwołał się wyżej i żądanie uznano za bezprawne.
 
-Berneike ciągle był w drodze. W pięćdziesiąt dni odprawił pięćdziesiąt pięć nabożeństw i odwiedził sto piętnaście domów. Pewnego czerwca w Hammerstein miała się zebrać konferencja pruskich baptystów. Przyjechało tylko sześciu kaznodziejów, bo przeszkodziły działania wojenne. To wskazuje na tysiąc osiemset sześćdziesiąty szósty rok, początek wojny z Austrią.
+Berneike ciągle był w drodze. W pięćdziesiąt dni odprawił pięćdziesiąt pięć nabożeństw i złożył sto piętnaście wizyt. Pewnego czerwca w Hammerstein zebrała się konferencja pruskich baptystów. Przyjechało tylko sześciu kaznodziejów, bo przeszkodziły działania wojenne. To wskazuje na tysiąc osiemset sześćdziesiąty szósty rok, początek wojny z Austrią.
 
-Potem Berneike przeniósł się do Królewca i zborem kierował Wollermann. W Wielkanoc następnego roku mówił kazanie o zmartwychwstaniu. Po południu zachorował. Zmarł siódmego maja. Co było ze zborem dalej, jeszcze nie wiemy. Wiemy za to, dokąd wyjeżdżali niektórzy jego członkowie. W tysiąc osiemset pięćdziesiątym ósmym roku kaznodzieja zapisał, że kilka osób przeniosło się do Ameryki i gdzie indziej.
+W tych latach Berneike przeniósł się do Królewca i zborem kierował Wollermann. Pod koniec sześćdziesiątego szóstego roku zbór miał dziewięćdziesięciu ośmiu członków, ale już tylko dwanaście stacji i placówek. W Wielkanoc następnego roku Wollermann mówił kazanie o zmartwychwstaniu. Po południu zachorował. Zmarł siódmego maja. Co było ze zborem po jego śmierci, jeszcze nie wiemy. Wiemy za to, dokąd wyjeżdżali niektórzy jego członkowie. W tysiąc osiemset pięćdziesiątym ósmym roku kaznodzieja zapisał, że kilka osób przeniosło się do Ameryki i gdzie indziej.
 
 _Źródła 166, 167, 168, 169, 170._
 
 ### 21. Burmistrz miasteczka Roma (1867–1921)
 
-Roma leży w Australii, w głębi Queenslandu. Dwa razy wybrała na burmistrza człowieka z Hammerstein.
+Roma leży w Australii, w głębi Queenslandu. Jej burmistrzem był człowiek z Hammerstein.
 
-Adolphus Marcus Hertzberg urodził się tu jedenastego czerwca tysiąc osiemset pięćdziesiątego drugiego roku. Miał ledwie piętnaście lat, kiedy za namową wuja popłynął do Australii. W Romie pracował w firmie wuja. Jako dwudziestojednolatek zasiadł w radzie miasta. W tysiąc osiemset osiemdziesiątym szóstym roku ożenił się z Miriam Cohen i przeniósł do Brisbane. Założył też własną firmę. Przez piętnaście lat przewodniczył tamtejszej gminie żydowskiej. Był prezesem izby handlowej i członkiem pierwszego senatu uniwersytetu.
+Adolphus Marcus Hertzberg urodził się tu jedenastego czerwca tysiąc osiemset pięćdziesiątego drugiego roku. Miał ledwie piętnaście lat, kiedy za namową wuja popłynął do Australii. W Romie pracował w firmie wuja. Jako dwudziestojednolatek zasiadł w radzie miasta. Dwie londyńskie publikacje piszą, że był burmistrzem dwa razy. Biblioteka w Queenslandzie podaje, że sprawował urząd od tysiąc osiemset siedemdziesiątego dziewiątego do czerwca osiemdziesiątego szóstego roku. W tym samym miesiącu ożenił się z Miriam Cohen i przeniósł do Brisbane. Założył też własną firmę. Przez piętnaście lat przewodniczył tamtejszej gminie żydowskiej. Był prezesem izby handlowej i członkiem pierwszego senatu uniwersytetu.
 
 Zmarł jedenastego grudnia tysiąc dziewięćset siedemnastego roku. Londyńska gazeta napisała, że był to jeden z największych pogrzebów w Brisbane od wielu lat. Wspomniała też o Hammerstein.
 
-John Gerhardt Berneike urodził się tu szóstego listopada tysiąc osiemset pięćdziesiątego siódmego roku. Zborem baptystów kierował wtedy kaznodzieja o tym samym nazwisku. To najpewniej jego syn, choć amerykański katalog ojca nie wymienia. John przez dziewięć lat uczył się w Rochester i Nowym Jorku, głównie teologii. Pastorem nie został. Został lekarzem i od tysiąc osiemset dziewięćdziesiątego piątego roku leczył ludzi w Santa Ana w Kalifornii.
+John Gerhardt Berneike urodził się tu szóstego listopada tysiąc osiemset pięćdziesiątego siódmego roku. Zborem baptystów kierował wtedy kaznodzieja o tym samym nazwisku. To najpewniej jego syn, choć amerykański katalog ojca nie wymienia. John przez dziewięć lat uczył się w Rochester i Nowym Jorku, z tego cztery lata teologii. Pastorem nie został. Został lekarzem i od tysiąc osiemset dziewięćdziesiątego piątego roku leczył ludzi w Santa Ana w Kalifornii.
 
 Trzeci jest Herman Ruething, rocznik siedemdziesiąty siódmy. Miał dziewięć albo dziesięć lat, gdy trafił na wyspę Kauai na Hawajach. Chodził tam do niemieckiej szkoły, potem pracował na plantacji. W Honolulu zaczynał jako uczeń w fabryce maszyn i doszedł do stanowiska brygadzisty. W końcu został głównym inżynierem cukrowni w Hawi. Mamy nawet jego portret.
 
-Przy Ruethingu trzeba jednego zastrzeżenia. Książka podaje Hammerstein w Niemczech, bez prowincji, a miejscowości o tej nazwie było kilka. Jego ojczym nazywał się jednak Bechert. Inna praca wymienia Alberta Becherta z Hammerstein w Prusach Zachodnich, który z rodziną przeniósł się na Hawaje. Najpewniej więc chodzi o nasze miasto.
+Przy Ruethingu trzeba jednego zastrzeżenia. Książka podaje Hammerstein w Niemczech, bez prowincji, a miejscowości o tej nazwie było kilka. Jego ojczym nazywał się jednak Herman Bechert. Inna praca wymienia Alberta Becherta z Hammerstein w Prusach Zachodnich, który z rodziną przeniósł się na Hawaje. Pokrewieństwa obu Bechertów nie znamy, ale nazwisko i miasto się zgadzają. Najpewniej więc chodzi o nasze miasto.
 
 _Źródła 171, 172, 173, 174, 166, 175, 176._
 
@@ -424,7 +424,7 @@ Nad Gwdą stał spalony młyn. Został po nim dobry spadek wody. Dwudziestego tr
 
 Nowa firma potrzebowała pewnego odbiorcy. Znalazła go w Hammerstein. Miasto zobowiązało się, że przez dwadzieścia lat będzie brało prąd z tej elektrowni. Ile miało płacić, autor, który opisał umowę, nie podał.
 
-Pierwszy prąd sprzedano w tysiąc dziewięćset czwartym roku. Linie szły na drewnianych słupach, co jakieś czterdzieści metrów. Transformatory wieszano na słupach albo stawiano w małych murowanych domkach. Do młócenia były w polu osobne słupy, do których podłączało się maszynę.
+Pierwsze znane nam liczby o sprzedaży prądu są z tysiąc dziewięćset czwartego roku. Kiedy elektrownia ruszyła, źródła podają różnie. Linie szły na drewnianych słupach, co jakieś czterdzieści metrów. Transformatory wieszano na słupach albo stawiano w małych murowanych domkach. Do młócenia były w polu osobne słupy, do których podłączało się maszynę.
 
 Plan sieci z pierwszego lipca tysiąc dziewięćset szóstego roku pokazuje w mieście dwa transformatory po pięćdziesiąt kilowatów. Trzeci, najmniejszy, jest przy dworcu. Czwarty stoi przy obozie barakowym na poligonie. Kiedy dokładnie zaświeciło się pierwsze okno, nie wiemy. Plan nie mówi też, w ilu domach była żarówka.
 
@@ -516,13 +516,13 @@ _Źródła 165, 84, 95, 159, 182._
 
 ### 35. Znaczek zamiast reszty (1917–1922)
 
-W czasie wojny i zaraz po niej brakowało drobnych. Kto kupował w Hammerstein, dokładał do rachunku coś, czego nie potrzebował, żeby wyszła okrągła marka. Kupcy wydawali resztę znaczkami pocztowymi. Znaczki się darły i gubiły.
+W czasie wojny i zaraz po niej brakowało drobnych. Ludzie chowali monety, a państwo nie nadążało z biciem nowych. Wiele miast radziło sobie samo.
 
-Miasto zamówiło więc własne monety w firmie Lauer w Norymberdze. Dziesięć fenigów było ośmiokątne, pięćdziesiąt okrągłe. Obie były z cynku, a pięćdziesiątkę z wierzchu miedziowano. Na dziesiątce był napis Stadt Hammerstein, a na odwrocie rok tysiąc dziewięćset siedemnaście. Ten sam rok wybito także na monetach zamówionych dwa lata później. Razem było ich nieco ponad dwadzieścia osiem tysięcy.
+Hammerstein zamówiło własne monety w firmie Lauer w Norymberdze. Dziesięć fenigów było ośmiokątne, pięćdziesiąt okrągłe. Obie były z cynku, a pięćdziesiątkę z wierzchu miedziowano. Na dziesiątce był napis Stadt Hammerstein, a na odwrocie rok tysiąc dziewięćset siedemnaście. Ten sam rok wybito także na monetach zamówionych dwa lata później. Razem było ich nieco ponad dwadzieścia osiem tysięcy.
 
-To nadal nie wystarczało. W marcu tysiąc dziewięćset dwudziestego roku miasto poprosiło władze w Pile o zgodę na następne. Urząd zażądał ośmiu tysięcy marek kaucji i miasto zrezygnowało.
+To nie wystarczyło. W marcu tysiąc dziewięćset dwudziestego roku miasto poprosiło władze w Pile o zgodę na następne. Pisało, że wielu kupców wydaje resztę znaczkami pocztowymi, a te się drą i gubią. Kto kupował w Hammerstein, dokładał do rachunku coś, czego nie potrzebował, żeby wyszła okrągła marka. Urząd zażądał ośmiu tysięcy marek kaucji i miasto zrezygnowało.
 
-W lipcu następnego roku monety wycofano. Do kasy wróciło niecałe dwa tysiące sztuk. Po trzydzieści albo po sto sztuk kupili zbieracze z Mannheimu i okolicy. To, co miastu zostało, warte było dwieście siedemdziesiąt dziewięć marek i dwadzieścia fenigów. Zniszczono to siedemnastego lipca tysiąc dziewięćset dwudziestego drugiego roku. Większość wydanych monet do kasy nie wróciła.
+W lipcu następnego roku monety wycofano. Do kasy wróciło niecałe dwa tysiące sztuk. Jeden zbieracz, z Mundenheim, kupił po sto sztuk każdej monety, a drugi, z Mannheimu, po trzydzieści. Inne sprzedawano pojedynczo. To, co miastu zostało, warte było dwieście siedemdziesiąt dziewięć marek i dwadzieścia fenigów. Zniszczono to siedemnastego lipca tysiąc dziewięćset dwudziestego drugiego roku. Większość wydanych monet do kasy nie wróciła.
 
 _Źródła 181._
 
@@ -1416,17 +1416,17 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 167. [The Missionary Magazine, t. 44, nr 11, listopad 1864, s. 423–424](https://archive.org/details/sim_baptist-missionary-magazine_1864-11_44_11) — List Berneikego z Hammersteinu o pierwszych dwóch kwartałach 1864 r. Odczyt ze skanu.
 
-168. [The Missionary Magazine, t. 45, nr 7, lipiec 1865, tabela zborów](https://archive.org/details/sim_baptist-missionary-magazine_1865-07_45_7) — Hammerstein: rok założenia 1842, 21 placówek, w ciągu roku do grudnia wzrost z 88 do 97 członków. Odczyt ze skanu.
+168. [The Missionary Magazine, t. 45, nr 7, lipiec 1865, tabela zborów](https://archive.org/details/sim_baptist-missionary-magazine_1865-07_45_7) — Hammerstein: rok założenia 1842, 21 stacji i placówek razem, w ciągu roku do grudnia wzrost z 88 do 97 członków. Odczyt ze skanu.
 
-169. [The Missionary Magazine, t. 47, 1867, nr 8, s. 334](https://archive.org/details/sim_baptist-missionary-magazine_1867-08_47_8) — Konferencja pruska w Hammersteinie 14 czerwca. Roku nie podano. Z wzmianki o trwających działaniach wojennych wynika, że chodzi o 1866. Odczyt ze skanu.
+169. [The Missionary Magazine, t. 47, 1867, nr 8, s. 334](https://archive.org/details/sim_baptist-missionary-magazine_1867-08_47_8) — Konferencja pruska w Hammersteinie 14 czerwca. Roku nie podano. Z wzmianki o trwających działaniach wojennych wynika, że chodzi o 1866. Na s. 339 tabela zborów: Hammerstein miał 98 członków w grudniu 1865 i w grudniu 1866 r. oraz 12 stacji i placówek. Duchowni: H. Berneike, wpisany też przy Królewcu, i T. Wollermann. Odczyt ze skanu.
 
-170. [The Missionary Magazine, t. 47, 1867, nr 12, s. 478–479](https://archive.org/details/sim_baptist-missionary-magazine_1867-12_47_12) — Nekrolog A. Wollermanna, starszego zboru w Hammersteinie. Pismo misyjne, ton pochwalny. Odczyt ze skanu.
+170. [The Missionary Magazine, t. 47, 1867, nr 12, s. 478–479](https://archive.org/details/sim_baptist-missionary-magazine_1867-12_47_12) — Nekrolog A. Wollermanna, starszego zboru w Hammersteinie. Pismo misyjne, ton pochwalny. W tabeli zborów z tego samego roku (źródło 169) inicjał brzmi T., nie A. Odczyt ze skanu.
 
 171. [The Jewish Year Book 5668–9 (1907–1908), s. 352–353](https://archive.org/details/jewishyearbook00unkngoog) — Biogram A. M. Hertzberga: ur. w Hammersteinie w Prusach 11 VI 1852. Odczyt ze skanu.
 
 172. [The Jewish Chronicle, nr 2552, 1 III 1918, wiadomość z Brisbane](https://archive.org/details/sim_jewish-chronicle_the-jewish-chronicle_1918-03-01_2552) — Nekrolog Adolphusa Marcusa Hertzberga. Odczyt ze skanu.
 
-173. [State Library of Queensland, Adolphus M Hertzberg papers, OM65-34](https://collections.slq.qld.gov.au/node/796) — Opis zespołu z krótkim biogramem. Miejsce urodzenia podano tylko jako Prusy.
+173. [State Library of Queensland, Adolphus M Hertzberg papers, OM65-34](https://collections.slq.qld.gov.au/node/796) — Opis zespołu z krótkim biogramem. Burmistrz Romy od 1879 r. do czerwca 1886 r., bez wzmianki o dwóch kadencjach. Miejsce urodzenia podano tylko jako Prusy.
 
 174. [Rochester Theological Seminary, General Catalogue 1850 to 1910, s. 242](https://archive.org/details/generalcatalog00roch) — John Gerhardt Berneike, ur. w Hammersteinie w Prusach Zachodnich 6 XI 1857. Odczyt ze skanu.
 
@@ -1436,16 +1436,16 @@ _Źródła 55, 56, 57, 51, 1, 29._
 
 177. [G. Thiele, Die Entwicklung des landwirtschaftlichen Genossenschaftswesens in der Provinz Pommern, 1919, s. 131](https://archive.org/details/IA41534926_0054/page/n130/mode/1up) — Spółdzielnia elektryczna z 23 V 1902 i umowa z miastem Hammerstein. Odczyt ze skanu.
 
-178. [A. Ludin, Die Wasserkräfte, t. 1, Berlin 1913, s. 364–377](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) — Elektrownia Lottin. Plan sieci ze stanem na 1 VII 1906 (ryc. 179, objaśnienie na s. 368), sprzedaż prądu na s. 376. Odczyt ze skanu.
+178. [A. Ludin, Die Wasserkräfte, t. 1, Berlin 1913, s. 364–377](https://archive.org/details/diewasserkrftei00ludigoog/page/n396/mode/1up) — Elektrownia Lottin. Plan sieci ze stanem na 1 VII 1906 (ryc. 179, objaśnienie na s. 368), sprzedaż prądu od 1904 r. na s. 376. Na s. 363 Ludin pisze, że elektrownia ruszyła w 1901 r. To najpewniej pomyłka, bo spółdzielnię założono w 1902 r. (źródło 177). Odczyt ze skanu.
 
 179. [Elektrotechnische Zeitschrift 28, 1907, z. 43, s. 1028](https://archive.org/details/elektrotechnische-zeitschrift-28.1907/page/n1054/mode/1up) — Plan przewodów elektrowni Vangerow-Breitenfelde na mapie. Odczyt ze skanu.
 
 180. [Elektrotechnische Zeitschrift 29, 1908, z. 11, s. 293](https://archive.org/details/elektrotechnische-zeitschrift-vol-29-1908/page/n316/mode/1up) — Spis elektrowni. Gwiazdka przy Hammersteinie oznacza, że przedrukowano dane ze statystyki z 1906 r. Odczyt ze skanu.
 
-181. [G. W. Kienast, The Emergency Coinage…, The Numismatist, grudzień 1970, s. 1747](https://archive.org/details/Numismatist1970December) — Monety zastępcze Hammersteinu: nakłady, wycofanie, zniszczenie reszty. Artykuł nie podaje przy tych liczbach źródła. Odczyt ze skanu.
+181. [G. W. Kienast, The Emergency Coinage…, The Numismatist, grudzień 1970, s. 1747](https://archive.org/details/Numismatist1970December) — Monety zastępcze Hammersteinu: nakłady, wycofanie, zniszczenie reszty. Artykuł nie podaje przy tych liczbach źródła. Napis i rok na monecie dziesięciofenigowej odczytano z jej zdjęcia na tej samej stronie. Odczyt ze skanu.
 
 182. [Reichsbund jüdischer Frontsoldaten, spis żydowskich poległych 1914–1918, Berlin 1932](https://web.archive.org/web/20070624124637/http://www.denkmalprojekt.org:80/Verlustlisten/rjf_orte_h-j_wk1.htm) — Odpis z denkmalprojekt.org w kopii Internet Archive, nie skan książki. Tu lista miejscowości H–J. Alfred Salinger i Walter Nathansohn są na listach berlińskich, Paul Nathansohn pod Grimlinghausen. Kopie kilkunastu list berlińskich są ucięte, więc spisu nie sprawdzono w całości.
 
 183. [The New York Times, 30 VII 1881, s. 1](https://archive.org/details/sim_new-york-times_1881-07-30_30_9327) — Depesza z Berlina z 29 VII o nocnych demonstracjach w Hammersteinie. Odczyt ze skanu.
 
-184. [The New York Times, 29 XI i 4 XII 1929, depesze z Hammersteinu](https://archive.org/details/sim_new-york-times_1929-11-29_79_26242_0) — Przygotowanie baraków dla uchodźców i przyjazd pierwszej grupy. Odnośnik prowadzi do numeru z 29 XI. Odczyt ze skanu.
+184. [The New York Times, 29 XI i 4 XII 1929, depesze z Hammersteinu](https://archive.org/details/sim_new-york-times_1929-11-29_79_26242_0) — Przygotowanie baraków dla uchodźców i przyjazd pierwszej grupy. Odnośnik w tytule prowadzi do numeru z 29 XI. [Numer z 4 XII](https://archive.org/details/sim_new-york-times_1929-12-04_79_26247/page/n12). Odczyt ze skanu.

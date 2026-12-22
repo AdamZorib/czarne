@@ -1154,7 +1154,7 @@ _Źródła 102, 36._
 
 Cofnijmy się do zimy tysiąc dziewięćset czterdziestego siódmego roku. Urzędnicy spisywali wtedy zakłady, a przy nich nazwiska dawnych właścicieli. Wykazy drukował Szczeciński Dziennik Wojewódzki. Obejmowały przedsiębiorstwa, które przechodziły na własność państwa. Każde dostawało numer. Przy niektórych była ulica, przy innych tylko nazwisko, a przy cegielniach nawet jego zabrakło.
 
-Najwięcej było tartaków. W styczniu wymieniono trzy. Przy dwóch zapisano nazwiska, Forster i Lick. W lutym wydrukowano je ponownie i trzeci dostał nazwisko Zemke. W marcu doszły dwa z adresami. Jeden stał przy ulicy Rokossowskiego, dawnej Mackensenstraße, drugi przy Dworcowej. Czy razem było ich pięć, czy część zapisano dwa razy pod różnymi nazwiskami, nie wiemy. Oprócz nich spisano dwie cegielnie, dwie stolarnie, młyn wodny i browar z wytwórnią lemoniady. Stację benzynową miał przy głównej szosie Oskar Brüssow. Czarne wymieniono też przy dwóch innych właścicielach stacji, ale obok stoi Biały Bór, a raz także Człuchów. Gdzie naprawdę tankowano, z takiego zapisu nie wynika.
+Najwięcej było tartaków. W styczniu wymieniono trzy. Przy dwóch zapisano nazwiska, Forster i Lick. W lutym wydrukowano je ponownie i trzeci dostał nazwisko Zemke. W marcu doszły dwa z adresami. Jeden stał przy ulicy Rokossowskiego, dawnej Mackensenstraße, drugi przy Dworcowej. W tysiąc dziewięćset czterdziestym ósmym roku państwo przejęło pięć tartaków, każdy pod osobnym numerem. Najpewniej było ich więc pięć. Oprócz nich spisano dwie cegielnie, dwie stolarnie, młyn wodny i browar z wytwórnią lemoniady. Stację benzynową miał przy głównej szosie Oskar Brüssow. Czarne wymieniono też przy dwóch innych właścicielach stacji, ale obok stoi Biały Bór, a raz także Człuchów. Gdzie naprawdę tankowano, z takiego zapisu nie wynika.
 
 Weźmy teraz do ręki książkę telefoniczną z tysiąc dziewięćset czterdziestego drugiego roku. Przy młynie w wykazie jest Leon Ring. W książce L. Ring prowadzi młyn miejski przy Mühlenstraße jedenaście. Przy stolarni na Górnej urzędnik zapisał nazwisko Klage. Pod numerem dwieście czterdzieści trzy odbierała wytwórnia mebli tapicerowanych J. Klagge i Syn. Hass od browaru i lemoniady to najpewniej Richard Haß, który miał przy Adolf-Hitler-Straße wytwórnię wód mineralnych. Zemke także jest w książce, z tartakiem parowym. Förster ma przy nazwisku zakład Johannamühle, bez słowa o tartaku. Cegielni wykaz nie przypisał nikomu, ale telefon do właściciela cegielni miał Albert Rook.
 
@@ -1164,13 +1164,15 @@ Najdziwniej wyglądają cztery piekarnie. Przy każdej wydrukowano Czarne w powi
 
 Na piętnasty września czterdziestego dziewiątego roku wyznaczono spisanie protokołu przejęcia nieczynnego tartaku w Czarnem. Zapisano przy nim nazwisko Rudolfa Förstera, to samo, które w książce telefonicznej stoi przy Johannamühle. Był to więc najpewniej jeden z trzech tartaków z pierwszego wykazu. Od wpisu do protokołu minęły ponad dwa lata. Na innych właścicieli urzędy miały czekać jeszcze dłużej.
 
-_Źródła 220, 221, 222, 198, 201, 156._
+_Źródła 220, 221, 222, 198, 201, 156, 315, 316._
 
 ### 71. O jedenastej w browarze (1947–2001)
 
 Właścicieli wzywa się do stawienia w browarze przy Pocztowej pod numerem szóstym. Dwudziestego czwartego listopada tysiąc dziewięćset pięćdziesiątego pierwszego roku, o jedenastej rano. Takie ogłoszenie wydrukował koszaliński dziennik urzędowy. Firma nosiła w nim jeszcze niemiecką nazwę, Brauerei Hammerstein. Wojna skończyła się sześć lat wcześniej. Nieobecność właściciela, zastrzegł urząd, nie wstrzyma spisywania protokołu. W tysiąc dziewięćset czternastym roku browar pod tym samym adresem należał do F. Schülkego.
 
 Wezwanie nie było pierwszym papierem w tej sprawie. W wykazach zakładów przejmowanych przez państwo browar był już w marcu tysiąc dziewięćset czterdziestego siódmego roku.
+
+Protokół spisano w wyznaczonym dniu, w biurze nieczynnego browaru. Komisja zapisała, że wojna go nie uszkodziła. Był jednak stary i w złym stanie. Sufity częściowo się zawalały, a w piwnicach była woda. Stał tam jeszcze kocioł na dwadzieścia trzy hektolitry. Potem przeznaczono go na złom. Według protokołu browar nie działał od czterdziestego piątego roku. Historyk Sławomir Dryja uważa, że zamknięto go już około dwudziestego szóstego i że później tylko rozlewano tu piwo ze Szczecinka.
 
 Z cegielnią zeszło jeszcze dłużej. W czerwcu tysiąc dziewięćset sześćdziesiątego drugiego roku wezwano jej właściciela, Alfreda Rocka. Miejsce zamieszkania nieznane. W książce telefonicznej sprzed dwudziestu lat właściciel cegielni nazywał się Albert Rook. Może to krewny, a może urząd przekręcił nazwisko. Cegielnia od dawna pracowała dla nowych gospodarzy. Papiery dopiero ją doganiały.
 
@@ -1184,7 +1186,7 @@ Dziewiętnastego i dwudziestego października czterdziestego dziewiątego roku d
 
 Pytanie o właścicieli wróciło po pół wieku. W dwa tysiące pierwszym roku Kościół ewangelicko-metodystyczny upomniał się o blisko sześć tysięcy metrów gruntu po zborze. Zbór, jak wynikało z dokumentów gminy, spłonął w latach pięćdziesiątych. Urząd gotów był rozmawiać o dwustu siedemdziesięciu sześciu metrach placu Wolności. Związek gmin żydowskich zgłosił się po ziemię, na której stała synagoga. Odmówiono, bo według urzędu gmina żydowska nie była jej właścicielem. Nie zgadzała się nawet ulica. We wniosku wpisano Przemysłową, a urząd wskazywał Ogrodową. Jak zakończyły się obie sprawy, nie ustaliliśmy.
 
-_Źródła 128, 129, 102, 130, 131, 132, 156, 159, 198, 199, 200, 201, 202._
+_Źródła 128, 129, 102, 130, 131, 132, 156, 159, 198, 199, 200, 201, 202, 319._
 
 ### 72. Gdzie pracowano (1945–1990)
 
@@ -1318,6 +1320,8 @@ _Źródła 133, 134, 135, 136, 98, 100, 102._
 
 Do koszar po wojskach radzieckich polskie wojsko przyszło jesienią tysiąc dziewięćset czterdziestego szóstego roku. Które to były oddziały, Stefan Żurawski nie pisze. Z nazwy znamy późniejszy dwudziesty ósmy Pułk Czołgów Średnich. Jego akta w archiwum Instytutu Pamięci Narodowej opisano latami tysiąc dziewięćset pięćdziesiąt jeden do tysiąc dziewięćset dziewięćdziesiąt.
 
+Codzienność w koszarach opisuje raport amerykańskiego wywiadu z tysiąc dziewięćset pięćdziesiątego piątego roku. Informatora nie nazwano, a na raporcie wydrukowano, że to informacja nieoceniona. Według niego jedzenie gotowały i podawały żołnierzom kobiety zatrudnione jako cywile. Jedli z metalowych tac, a pili z porcelanowych kubków.
+
 W tysiąc dziewięćset pięćdziesiątym ósmym roku na dawnym terenie wojskowym utworzono Ośrodek Pracy dla Więźniów Pierwszej Klasy. Podlegał Centralnemu Więzieniu w Koszalinie. Od tego roku Służba Więzienna liczy historię dzisiejszego Zakładu Karnego w Czarnem.
 
 Tego więzienia nie należy mylić z obozami, choć wszystkie zajmowały ten sam wielki teren wojskowy. Od wyjścia ostatnich opisanych przez Amerykanów kolumn jenieckich do powstania ośrodka pracy minęło trzynaście lat.
@@ -1332,7 +1336,7 @@ Jak duży jest to sąsiad, widać w rachunkach miejskiej spółki wodnej. W dwa 
 
 W grudniu tysiąc dziewięćset osiemdziesiątego dziewiątego roku gazety podawały inne liczby i inny układ zabudowań. Po buncie więźniów pytano, dlaczego w jednym miejscu zamknięto tak wielu ludzi.
 
-_Źródła 38, 6, 3, 265, 266, 273, 54, 102, 313._
+_Źródła 38, 6, 3, 265, 266, 273, 54, 102, 313, 333._
 
 ### 82. Ćwiczenia, których nie było (Listopad 1982 – luty 1983)
 
@@ -2139,3 +2143,47 @@ _Źródła 55, 56, 57, 51, 1, 29._
 312. [Spis telefonów szczecińskiego i koszalińskiego okręgu poczty i telekomunikacji na rok 1954](https://archive.org/details/cia-readingroom-document-cia-rdp82-00041r000100120001-4/page/n30/mode/1up) — Warszawa, Wydawnictwa Komunikacyjne, s. 52, obraz n30. Sieć Czarne k. Szczecinka. Odczyt ze skanu w zbiorze CIA. Prywatnych abonentów pominięto.
 
 313. [Archiwum IPN, zespół „28 Saski Pułk Czołgów Średnich w Czarnem 1951–1990”](https://inwentarz.ipn.gov.pl/print/pdf/node/3344498) — Opis katalogowy jednostki IPN BU 3402/27, rozkaz dzienny z 6 XI 1982 r. Lata 1951–1990 podaje nazwa zespołu. Samych akt nie czytano.
+
+314. [Amts-Blatt der Königlichen Regierung zu Marienwerder, 1852, dodatek nadzwyczajny do nr 40](https://www.digitale-sammlungen.de/de/view/bsb10014924?page=326) — 6 X 1852, s. 6. Lista wyborców 10. okręgu do Pierwszej Izby, poz. 3: „Livonius, Amtsrath und Rittergutsbes. auf Hammerstein”. Podatek gruntowy 324 talary 27 srebrnych groszy, dochodowy 144 talary. Odczyt ze skanu.
+
+315. [Orzeczenie nr 5 Ministra Leśnictwa z 3 IV 1948 r. o przejściu przedsiębiorstw na własność państwa](https://api.sejm.gov.pl/eli/acts/MP/1948/364/text.pdf) — Monitor Polski 1948 nr 60, poz. 364, s. 19, lp. 1341–1343: trzy tartaki parowe w Czarnem. Odczyt ze skanu.
+
+316. [Orzeczenie nr 8 Ministra Leśnictwa z 16 XI 1948 r. o przejściu przedsiębiorstw na własność państwa](https://api.sejm.gov.pl/eli/acts/MP/1948/762/text.pdf) — Monitor Polski 1948 nr A-81, poz. 762, s. 14, lp. 201 i 202: tartaki przy Rokossowskiego i Dworcowej w Czarnem. Odczyt ze skanu.
+
+317. [Orzeczenie nr 4 Ministra Przemysłu Rolnego i Spożywczego z 26 IX 1949 r. o przejściu przedsiębiorstw na własność państwa](https://api.sejm.gov.pl/eli/acts/MP/1949/921/text.pdf) — Monitor Polski 1949 nr A-72, poz. 921, s. 16, lp. 67: „Brauerei Hammerstein – Czarne”, wyrób piwa. Odczyt ze skanu.
+
+318. [Koszaliński Dziennik Wojewódzki 1950, nr 3 z 20 XI, poz. 28](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106105849/page/n6/mode/1up) — S. 17–18, lp. 3. Ogłoszenie Szczecińskich Zakładów Ceramiki Czerwonej o protokołach przejęcia cegielni. Odczyt ze skanu.
+
+319. [Sławomir Dryja, Browary Ziem Zachodnich i Północnych w latach 1945–1951, t. 2](https://doi.org/10.12797/9788381389365) — Kraków 2023, s. 350–352: browar w Czarnem, z cytatami z protokołu z 24 XI 1951 r. S. 356: rozlewnie, przez które sprzedawał browar w Chojnicach w 1946 r. Przeczytano strony książki, akt archiwalnych nie.
+
+320. [Jan Sobczak, Rezerwat cisowy w Czarnem koło Szczecinka](https://archive.org/details/pbc.gda.pl.Nr_005_Nr_006/page/n13/mode/1up) — „Chrońmy Przyrodę Ojczystą” 1951, nr 5/6. S. 12: położenie i powierzchnia. S. 14: liczba i wiek cisów. Odczyt ze skanu tych dwóch stron.
+
+321. [Zarządzenie Ministra Leśnictwa i Przemysłu Drzewnego z 14 II 1957 r. w sprawie uznania za rezerwat przyrody](https://api.sejm.gov.pl/eli/acts/MP/1957/141/text.pdf) — Monitor Polski 1957 nr 18, poz. 141, s. 190. Nadleśnictwo Czarne, leśnictwo Rezerwat, gromada Międzybórz, oddział 294. Odczyt ze skanu.
+
+322. [„Głos Słupski” nr 277, 3 X 1972, s. 3](https://archive.org/details/77902/page/n2/mode/1up) — „Przyspieszyć dostawy ziemniaków”. Gazeta była organem komitetu wojewódzkiego PZPR w Koszalinie, czyli prasą partyjną. Odczyt ze skanu.
+
+323. [Dziennik Urzędowy WRN w Koszalinie, nr 2 z 25 V 1951 r., poz. 13](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109542/page/n3/mode/1up) — S. 3–4. Zarządzenie z 14 IV 1951 r. o sprawdzaniu narzędzi mierniczych w powiatach człuchowskim i złotowskim. To plan, o przebiegu nie wiadomo. Odczyt ze skanu.
+
+324. [Dziennik Urzędowy WRN w Koszalinie 1957, nr 2 z 28 III, poz. 7](https://archive.org/details/jbc.bj.uj.edu.pl.0003_NDIGCZAS038477_106109914/page/n4/mode/1up) — S. 5. Orzeczenie z 28 II 1957 r. o włączeniu do zapasu ziemi nieruchomości w Czarnem. Dziesięć adresów, bez nazwisk. Odczyt ze skanu.
+
+325. [Dziennik Urzędowy WRN w Koszalinie, nr 12 z 31 XII 1959 r., poz. 60](https://archive.org/details/jbc.bj.uj.edu.pl.0013_NDIGCZAS038477_106109980/page/n0/mode/1up) — S. 1–3. Uchwała nr XXXI/334 o rejonowych urzędach stanu cywilnego, § 3 pkt 2, § 17 i § 21. Odczyt ze skanu.
+
+326. [Dziennik Urzędowy WRN w Koszalinie 1962, nr 10 z 5 X, poz. 57](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038477_106116204/page/n3/mode/1up) — S. 4. Ogłoszenie z 6 IX 1962 r. o zatwierdzeniu statutów spółek wodnych. Odczyt ze skanu.
+
+327. [Dziennik Urzędowy WRN w Koszalinie 1969, nr 11 z 5 IX, poz. 91](https://archive.org/details/jbc.bj.uj.edu.pl.0012_NDIGCZAS038527_106116539/page/n1/mode/1up) — S. 2. Obwieszczenie z 25 VIII 1969 r. o założeniu ewidencji gruntów. Odczyt ze skanu.
+
+328. [Dziennik Urzędowy WRN w Koszalinie 1971, nr 10 z 31 XII, poz. 87](https://archive.org/details/jbc.bj.uj.edu.pl.0011_NDIGCZAS038527_106118411/page/n1/mode/1up) — S. 2. Uchwała nr 81/740/71 z 8 XII 1971 r. i tabela obniżonych stawek podatku gruntowego. Odczyt ze skanu.
+
+329. [CIA, Military Information from Chojnice, Bydgoszcz and the Gross-Born and Hammerstein Troop Training Grounds](https://archive.org/details/cia-readingroom-document-cia-rdp82-00457r006900580008-9/page/n1/mode/1up) — Raport z 18 I 1951 r., s. 2, pkt 12. Informator nieznany. Odczyt ze skanu.
+
+330. [CIA, Military Information from the Hammerstein–Neustettin–Stargard Area](https://archive.org/details/cia-readingroom-document-cia-rdp82-00457r007500630007-0/page/n0/mode/1up) — Raport z 4 IV 1951 r., s. 1, pkt 1–4: stacja, wojska radzieckie i poligon. Informator nieznany. Odczyt ze skanu.
+
+331. [CIA, 41st Armd Arty Regt](https://archive.org/details/cia-readingroom-document-cia-rdp82-00046r000400390008-7/page/n1/mode/1up) — Raport z 22 III 1955 r., s. 1–2: liczebność pułku i szkolenie rekrutów. Oznaczony „This is unevaluated information”. Odczyt ze skanu.
+
+332. [CIA, Military Induction, Terms and Lengths of Service, and Reserve Training](https://archive.org/details/cia-readingroom-document-cia-rdp82-00046r000400340010-9/page/n4/mode/1up) — Raport z 21 II 1955 r., rozesłany 15 IV 1955 r., s. 4, pkt 23: rezerwiści w Czarnem. Oznaczony „This is unevaluated information”. Odczyt ze skanu.
+
+333. [CIA, Morale, Benefits, and Restrictions in the Polish Army](https://archive.org/details/cia-readingroom-document-cia-rdp82-00046r000500130001-1/page/n3/mode/1up) — Raport z 26 V 1955 r., rozesłany 24 VI 1955 r., s. 3, pkt 9: kuchnia i stołówka w Czarnem. Oznaczony „This is unevaluated information”. Odczyt ze skanu.
+
+334. [CIA, Ground and Air OB Summary](https://archive.org/details/cia-readingroom-document-cia-rdp80t00246a039000360001-9/page/n3/mode/1up) — Raport z 5 XII 1957 r., część o wojsku w Polsce: pułki czołgów w Czarnem w listopadzie 1956 r. Informator nieznany. Odczyt ze skanu.
+
+335. [National Photographic Interpretation Center, Shield 76 Summary, Poland](https://archive.org/details/cia-readingroom-document-cia-rdp78t05162a000500010006-0/page/n5/mode/1up) — III 1977, s. 1, 2 i 4, pkt 10. Opis ćwiczeń „Tarcza 76” na podstawie zdjęć. Rodzaju i dat zdjęć nie podano. Odczyt ze skanu.

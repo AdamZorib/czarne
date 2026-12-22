@@ -51,7 +51,7 @@ data.push({i:null,type:'b',title:bioTitle,s:bioDescription,seq:data.length,key:'
 // Strony przekrojowe: adres, tytuł, opis i dodatkowe słowa, których ktoś mógłby szukać.
 const crossPages=[
  ['nazwiska.html','Skorowidz nazwisk','Wspólna lista nazwisk z dwunastu kronik z odnośnikami do miejsc, w których się pojawiają.','rodzina rody'],
- ['ludzie.html','Ludzie stąd','Piętnaście portretów: sołtys, powroźnik, architekt, serowar i inni.','postacie osoby biografie jakub betner mehling blucher zitzewitz mackensen bernsten gause priebe senkpiel kuntz doring beer pich weck nitz lisitzki'],
+ ['ludzie.html','Ludzie stąd','Siedemnaście portretów: sołtys, powroźnik, architekt, serowar i inni.','postacie osoby biografie jakub betner mehling blucher zitzewitz mackensen bernsten gause priebe senkpiel kuntz doring beer pich weck nitz lisitzki gamp dogs'],
  ['slownik.html','Słownik kronik','Włóka, morga, obszar dworski, lustracja, dym. Krótkie wyjaśnienia i przelicznik na hektary.','wloka morga hektar przelicznik miary talar marka cetnar patron amtsbezirk gutsbezirk landgemeinde rittergut lokacja soltys zasadzca'],
  ['rocznice.html','Okrągłe rocznice w 2027 roku','400 lat od walk pod Czarnem, 150 lat kolei i inne daty dla szkół i sołectw.','rocznica jubileusz obchody 2027 2028 szkola lekcja kalendarz'],
  ['co-zobaczyc.html','Co zobaczyć na miejscu','Pięć kościołów, zamek, dwory, parki i dawne cmentarze: co dziś można obejrzeć.','wycieczka zwiedzanie turystyka zabytki atrakcje trasa kosciol zamek palac park'],

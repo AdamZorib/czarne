@@ -71,6 +71,7 @@ const crossPages=[
  ['porownania.html#majatki','Ile kosztował majątek?','Ceny i nabywcy majątków z lat 1884–1912.','sprzedaz licytacja dobra'],
  ['porownania.html#palace','Co stało się z pałacami','Losy dziesięciu siedzib właścicieli majątków.','palac dwor pozar rozbiorka'],
  ['porownania.html#ludnosc','Mieszkańcy w 1885, 1939 i 2025 roku','Najmniejsza wieś stała się największą.','ludnosc spis liczba'],
+ ['porownania.html#dymy1789','Dymy w 1789 roku','Domy z paleniskiem i właściciele dziesięciu miejscowości u Goldbecka, domy i mieszkańcy z 1868 roku.','dym palenisko feuerstellen goldbeck unruh brunn manteuffel mehling dorpowski kleist'],
  ['pradzieje.html#woz','Wóz i dwa konie na urnie','Rysunek z popielnicy spod Olszanowa oraz kurhany koło Łoży.','urna popielnica olszanowo elsenau kasiski kurhany grodzisko loza sierpowo'],
  ['pradzieje.html','Zanim powstały wsie','Groby, urny i 117 stanowisk archeologicznych w gminie.','archeologia urna popielnica kurhan pradzieje neolit cmentarzysko kultura pomorska luzycka wielbarska znalezisko wykrywacz'],
  ['luty-1945.html#droga','Uchodźcy w Wyczechach i Czarnem, luty 1945','Dziennik kobiety uciekającej przez Debrzno, 14–20 lutego.','ucieczka uchodzca anita dziennik furmanka barkowo'],

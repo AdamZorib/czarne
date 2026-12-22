@@ -56,6 +56,7 @@ const crossPages=[
  ['rocznice.html','Okrągłe rocznice w 2027 roku','400 lat od walk pod Czarnem, 150 lat kolei i inne daty dla szkół i sołectw.','rocznica jubileusz obchody 2027 2028 szkola lekcja kalendarz'],
  ['co-zobaczyc.html','Co zobaczyć na miejscu','Pięć kościołów, zamek, dwory, parki i dawne cmentarze: co dziś można obejrzeć.','wycieczka zwiedzanie turystyka zabytki atrakcje trasa kosciol zamek palac park'],
  ['przodkowie.html','Gdzie szukać przodków','Dawne nazwy, urzędy stanu cywilnego, parafie i zachowane księgi dla dwunastu miejscowości.','genealogia rodzina metryki metryka ksiegi parafialne koscielne archiwum akta usc standesamt kirchenbuch ahnenforschung'],
+ ['przodkowie.html#drukowane','Dawne spisy i księgi adresowe','Dziewięć drukowanych książek z lat 1570–1927 z odnośnikami do właściwych stron.','ksiega adresowa ksiazka telefoniczna spis nauczyciele wlasciciele skan gemeindelexikon goldbeck'],
  ['przodkowie.html#cmentarze','Dawne cmentarze','Dziewiętnaście miejsc pochówku we wsiach i lasach: gdzie leżą i co z nich zostało.','cmentarz groby grob mogila nagrobek pochowany friedhof wronkowo domysl lomczewko prady ledyczek krypta'],
  ['przodkowie.html#powojnie','Gminy i gromady po 1945 roku','Do którego urzędu należała wieś i gdzie są jego akta.','gromada gmina osadnicy osadnictwo repatriacja pur przesiedleni akta archiwum cierznie barkowo biskupnica'],
  ['przodkowie.html#listy','Listy dawnych mieszkańców','Powojenne spisy mieszkańców i plany wsi ze zbioru Ost-Dok 3.','ostdok bundesarchiv wysiedleni gemeindeseelenlisten'],

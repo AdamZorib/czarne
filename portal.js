@@ -62,7 +62,7 @@ const crossPages=[
  ['porownania.html#ludnosc','Mieszkańcy w 1885, 1939 i 2025 roku','Najmniejsza wieś stała się największą.','ludnosc spis liczba'],
  ['pradzieje.html','Zanim powstały wsie','Groby, urny i 117 stanowisk archeologicznych w gminie.','archeologia urna popielnica kurhan pradzieje neolit cmentarzysko kultura pomorska luzycka wielbarska znalezisko wykrywacz'],
  ['porownania.html#mleczarnie','Mleczarnie','Sześć zakładów z lat 1894–1942: kto je prowadził i co wyrabiał.','mleczarnia mleko ser masło serowarnia molkerei'],
- ['porownania.html#telefony','Kto miał telefon w 1942 roku','Abonenci z jedenastu wsi w książce telefonicznej Rzeszy.','telefony centrala'],
+ ['porownania.html#telefony','Kto miał telefon w 1914 i 1942 roku','Abonenci z jedenastu wsi w dwóch książkach telefonicznych.','telefony centrala'],
  ['porownania.html#kolej','Kolej przez gminę','Od pierwszych pociągów w 1877 roku do przystanku w Domisławiu.','stacja dworzec linia chojnice szczecinek']
 ];
 for(const [link,title,s,extra] of crossPages)data.push({i:null,type:'s',title,s,seq:data.length,key:'s-'+link,link,ft:fold(title),fc:fold(s+' '+extra),aliases:''});

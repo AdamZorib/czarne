@@ -87,6 +87,7 @@
 .rail li{grid-template-columns:1fr auto;gap:3px 14px}.rail p{grid-column:1/-1;grid-row:2}
 .findings{padding-left:16px}}
 @media print{.sub .search,.filterinfo,.jump{display:none!important}.surnames,.singles{columns:2}}
+.ways .wide{grid-column:1/-1}
 /* Przodkowie */
 .sub3{font-size:25px;margin:34px 0 14px}
 #nazwy tbody td:nth-child(2){font-weight:700}#urzedy tbody td,#ksiegi tbody td{white-space:normal;font-weight:400}

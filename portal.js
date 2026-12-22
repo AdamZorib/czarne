@@ -78,6 +78,7 @@ const crossPages=[
  ['porownania.html#mleczarnie','Mleczarnie','Sześć zakładów z lat 1894–1942: kto je prowadził i co wyrabiał.','mleczarnia mleko ser masło serowarnia molkerei'],
  ['porownania.html#telefony','Kto miał telefon w 1914 i 1942 roku','Abonenci z jedenastu wsi w dwóch książkach telefonicznych.','telefony centrala'],
  ['porownania.html#kolej','Kolej przez gminę','Od pierwszych pociągów w 1877 roku do przystanku w Domisławiu.','stacja dworzec linia chojnice szczecinek'],
+ ['porownania.html#mlyny','Młyny i tartaki','Woda, para i prąd: dziesięć zakładów od 1395 do 1942 roku.','mlyn mlynarz tartak folusz wiatrak muhle maka elektrownia'],
  ['porownania.html#ogien','Co zabrał ogień','Pożary we wsiach i w mieście od średniowiecza do 2007 roku.','pożar pozary spłonął spalony straż pożarna']
 ];
 for(const [link,title,s,extra] of crossPages)data.push({i:null,type:'s',title,s,seq:data.length,key:'s-'+link,link,ft:fold(title),fc:fold(s+' '+extra),aliases:''});

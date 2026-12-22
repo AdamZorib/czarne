@@ -51,6 +51,7 @@ data.push({i:null,type:'b',title:bioTitle,s:bioDescription,seq:data.length,key:'
 // Strony przekrojowe: adres, tytuł, opis i dodatkowe słowa, których ktoś mógłby szukać.
 const crossPages=[
  ['nazwiska.html','Skorowidz nazwisk','Wspólna lista nazwisk z dwunastu kronik z odnośnikami do miejsc, w których się pojawiają.','rodzina rody'],
+ ['rocznice.html','Okrągłe rocznice w 2027 roku','400 lat od walk pod Czarnem, 150 lat kolei i inne daty dla szkół i sołectw.','rocznica jubileusz obchody 2027 2028 szkola lekcja kalendarz'],
  ['co-zobaczyc.html','Co zobaczyć na miejscu','Pięć kościołów, zamek, dwory, parki i dawne cmentarze: co dziś można obejrzeć.','wycieczka zwiedzanie turystyka zabytki atrakcje trasa kosciol zamek palac park'],
  ['przodkowie.html','Gdzie szukać przodków','Dawne nazwy, urzędy stanu cywilnego, parafie i zachowane księgi dla dwunastu miejscowości.','genealogia rodzina metryki metryka ksiegi parafialne koscielne archiwum akta usc standesamt kirchenbuch ahnenforschung'],
  ['przodkowie.html#cmentarze','Dawne cmentarze','Dziewiętnaście miejsc pochówku we wsiach i lasach: gdzie leżą i co z nich zostało.','cmentarz groby grob mogila nagrobek pochowany friedhof wronkowo domysl lomczewko prady ledyczek krypta'],
@@ -60,6 +61,7 @@ const crossPages=[
  ['luty-1945.html','Cztery dni lutego','Przejście frontu przez Czarne i okoliczne wsie od 24 do 27 lutego 1945 roku.','wojna armia czerwona wyzwolenie zajecie charlemagne'],
  ['porownania.html#nadania','Sołtys albo rycerska służba','Porównanie krzyżackich nadań dla wsi.','przywilej lokacja wloki zakon krzyzacki'],
  ['porownania.html#szkoly','Szkoły w 1887 roku','Ilu uczniów miał jeden nauczyciel w siedmiu wsiach.','szkola nauczyciele'],
+ ['porownania.html#szkoly1927','Szkoły 1 maja 1927 roku','Uczniowie, klasy i nauczyciele w dziewięciu wsiach.','szkola uczniowie klasy katolicy ewangelicy'],
  ['porownania.html#majatki','Ile kosztował majątek?','Ceny i nabywcy majątków z lat 1884–1912.','sprzedaz licytacja dobra'],
  ['porownania.html#palace','Co stało się z pałacami','Losy dziesięciu siedzib właścicieli majątków.','palac dwor pozar rozbiorka'],
  ['porownania.html#ludnosc','Mieszkańcy w 1885, 1939 i 2025 roku','Najmniejsza wieś stała się największą.','ludnosc spis liczba'],

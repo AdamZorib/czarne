@@ -168,7 +168,7 @@ _Źródła 229, 1, 223, 230._
 
 ### 12. Miasto, które zeszło ze wzgórza (1565)
 
-W tysiąc pięćset sześćdziesiątym piątym roku do Czarnego przyjechali królewscy lustratorzy. Lustracja była urzędowym spisem królewskich dóbr. Mieli sprawdzić, co król tu posiada i ile z tego ma. Zapisali grubość muru, pięć łokci. Zapisali też, co dawniej stało na wzgórzu przy ulicy Zamkowej.
+W tysiąc pięćset sześćdziesiątym piątym roku do Czarnego przyjechali królewscy lustratorzy. Lustracja była urzędowym spisem królewskich dóbr. Mieli sprawdzić, co król tu posiada i ile z tego ma. Zapisali grubość muru, pięć łokci. Zapisali też, jak dawniej wyglądało wzgórze przy ulicy Zamkowej.
 
 Zameczku, stwierdzili, za czasów zakonu nie było. Był sam mur wokół wzniesienia, a w środku miasto. Całe miasto. Miejsca starczało na dwanaście domków. Obwód zamykał najwyżej trzy morgi chełmińskie, mniej niż dwa dzisiejsze hektary. Obok płynęła Czarna, z drugiej strony ciągnął się stary rów, już zasypany i zarośnięty.
 
@@ -302,13 +302,13 @@ _Źródła 63, 23, 143, 227, 226._
 
 Dwudziestego trzeciego października, najpewniej w tysiąc sześćset pięćdziesiątym drugim roku, w Czarnem wybuchł pożar. Spłonęło miasto, a z nim ratusz. Ewangelicy słuchali w ratuszu kazań, więc stracili swój kościół. Zastępczy, drewniany budynek miał im służyć przez przeszło dwadzieścia lat.
 
-Co do dnia pastorzy, którzy to opisali, są zgodni. Co do roku już nie. Kaznodzieja Lök podał właśnie pięćdziesiąty drugi, a Goedtke następny. Lökowi wytknięto to jako pomyłkę, ale rację miał chyba on. Stany pruskie układały w Malborku spis żołnierzy, których miało wystawić każde miasto. Przy Czarnem zamiast liczby stoi łacińskie słowo deflagrata, spalone. Uchwała nosi datę dwudziestego trzeciego maja tysiąc sześćset pięćdziesiątego trzeciego roku. Wiosną miasto leżało już w popiele. W późniejszym kazaniu mowa jest o dwudziestu czterech latach modlitw w budzie z desek, od pożaru do nowego kościoła. Ten rachunek też wskazuje na rok pięćdziesiąty drugi.
+Co do dnia pożaru pastorzy, którzy go opisali, są zgodni. Co do roku już nie. Kaznodzieja Lök podał właśnie pięćdziesiąty drugi, a Goedtke następny. Lökowi wytknięto to jako pomyłkę, ale rację miał chyba on. Stany pruskie układały w Malborku spis żołnierzy, których miało wystawić każde miasto. Przy Czarnem zamiast liczby stoi łacińskie słowo deflagrata, spalone. Uchwała nosi datę dwudziestego trzeciego maja tysiąc sześćset pięćdziesiątego trzeciego roku. Wiosną miasto leżało już w popiele. W późniejszym kazaniu mowa jest o dwudziestu czterech latach modlitw w budzie z desek, od pożaru do nowego kościoła. Ten rachunek też wskazuje na rok pięćdziesiąty drugi.
 
 W siedemnastym wieku miasto płonęło jeszcze co najmniej dwa razy. Raz w tysiąc sześćset sześćdziesiątym piątym roku. Gminne opracowanie kładzie najpewniej ten sam pożar dziesięć lat wcześniej. Drugi raz siódmego marca tysiąc sześćset dziewięćdziesiątego trzeciego roku. Między tymi pożarami, jesienią tysiąc sześćset siedemdziesiątego szóstego roku, ewangelicy poświęcili kościół urządzony w odbudowanym ratuszu. Służył im nieco ponad czterdzieści lat.
 
-Potem przyszły rekwizycje w czasie wojny północnej, a w tysiąc siedemset dziewiątym roku zaraza.
+W tym czasie przyszły rekwizycje wojny północnej, a w tysiąc siedemset dziewiątym roku zaraza.
 
-Kościół w ratuszu spłonął w wielkim pożarze miasta z początku osiemnastego wieku. Mamy o nim dwie wiadomości. Gminne opracowanie mówi, że kościół wzniesiono w tysiąc siedemset szesnastym roku i że spłonął po dwóch latach. Odbudowa zajęła dłużej, niż budowla stała. Goedtke zapisał inną datę, dwudziesty czwarty lipca tysiąc siedemset dziewiętnastego roku. Pastor Ulrich Troles wyniósł wtedy z ognia tylko podręczną Biblię. Następny kościół poświęcono w tysiąc siedemset dwudziestym pierwszym roku.
+Kościół w ratuszu spłonął w wielkim pożarze miasta z początku osiemnastego wieku. O tym pożarze mamy dwie wiadomości. Gminne opracowanie mówi, że kościół wzniesiono w tysiąc siedemset szesnastym roku i że spłonął po dwóch latach. Odbudowa zajęła dłużej, niż budowla stała. Goedtke zapisał inną datę, dwudziesty czwarty lipca tysiąc siedemset dziewiętnastego roku. Pastor Ulrich Troles wyniósł wtedy z ognia tylko podręczną Biblię. Następny kościół poświęcono w tysiąc siedemset dwudziestym pierwszym roku.
 
 Dwudziestego drugiego grudnia tysiąc siedemset dwudziestego drugiego roku król odroczył miastu na dwa lata spłatę długów. Powodu rejestr królewskiej kancelarii nie podaje. Jeśli pożar był trzy lata wcześniej, jak zapisał Goedtke, to on mógł być przyczyną.
 
@@ -1322,7 +1322,7 @@ W tysiąc dziewięćset pięćdziesiątym ósmym roku na dawnym terenie wojskowy
 
 Tego więzienia nie należy mylić z obozami, choć wszystkie zajmowały ten sam wielki teren wojskowy. Od wyjścia ostatnich opisanych przez Amerykanów kolumn jenieckich do powstania ośrodka pracy minęło trzynaście lat.
 
-W powojennym Czarnem wojsko i więziennictwo należały do najważniejszych pracodawców. Budowały też w mieście mieszkania. W latach sześćdziesiątych zakład karny pomagał utrzymać porządek na ulicach. Do więźniów przyjeżdżały z daleka pociągiem rodziny na widzenia.
+W powojennym Czarnem wojsko i więziennictwo należały do najważniejszych pracodawców. Budowały też w mieście mieszkania. W latach sześćdziesiątych zakład karny pomagał utrzymać porządek na ulicach.
 
 Jeszcze w dwa tysiące piątym roku miasto miało przedszkole wojskowe. Chodziło do niego czterdzieścioro czworo dzieci. Kilkanaście lat po likwidacji miejscowej brygady trzystu mieszkańców gminy zapytano, co jest szansą na rozwój. Każdy mógł wskazać najwyżej trzy rzeczy. Sześćdziesiąt procent wybrało jednostkę wojskową, prawie pięćdziesiąt siedem procent zakład karny. Lasy wskazała ponad połowa pytanych.
 
@@ -1360,9 +1360,9 @@ W ogłoszeniu jest też mowa o odpłatności za bilety. Kto dojeżdżał, musia�
 
 Dwa lata później w ogłoszeniach ukazała się krótka wiadomość, ważna dla tych, którzy szukają dziś dokumentów po zakładzie. Od pierwszego września osiemdziesiątego siódmego roku miał się nazywać Przedsiębiorstwem Przemysłu Betonów. Trzy litery, pe, pe, be, przetrwały w miejscowej pamięci dłużej niż pełna nazwa. W gazecie z dwa tysiące czwartego roku w tytule wciąż są te same litery. W tekście autor rozwinął je już inaczej.
 
-Mowa tam o sprzedaży terenu, na który długo szukano nabywcy. Według dziennikarza od zakończenia działalności minęło jedenaście lat. Tak dochodzimy w przybliżeniu do dziewięćdziesiątego trzeciego roku. Ludzie, którzy przez lata dojeżdżali do zakładu, musieli wtedy układać sobie dzień na nowo.
+Mowa tam o sprzedaży terenu, na który długo szukano nabywcy. Według dziennikarza od zakończenia działalności minęło jedenaście lat. Tak dochodzimy w przybliżeniu do dziewięćdziesiątego trzeciego roku. Część ludzi, którzy przez lata dojeżdżali do zakładu, musiała wtedy układać sobie dzień na nowo.
 
-_Źródła 41, 42, 52, 51._
+_Źródła 41, 42, 52._
 
 ## VII. Grudzień za murami
 
@@ -1460,7 +1460,7 @@ Najnowsze pełne roczne zestawienie, które mamy przed sobą, też dotyczy meldu
 
 Liczb z różnych lat nie da się prosto porównać. Pruski rachmistrz w grudniu tysiąc osiemset osiemdziesiątego piątego roku ustalał, kogo zastał na miejscu. Współczesny urząd podaje nam, kto był tu zameldowany na stałe lub czasowo. Ktoś może w dalszym ciągu mieć adres w Czarnem, a od poniedziałku do piątku mieszkać w innym mieście.
 
-_Źródła 51, 6, 3, 53, 54, 265, 266, 267, 268, 269, 270, 271, 272._
+_Źródła 6, 3, 53, 54, 265, 266, 267, 268, 269, 270, 271, 272._
 
 ### 90. Prośba o jedną minutę (2016–2019)
 
@@ -1498,7 +1498,7 @@ _Źródła 140, 102, 141, 142, 250, 251, 252, 256, 265, 54._
 
 ### 92. Po podniesieniu szlabanu (Do 21 grudnia 2026)
 
-W sierpniu dwa tysiące dwudziestego szóstego roku burmistrz Piotr Zabrocki mówił w lokalnym radiu o pracach przy czterech ulicach, Dworcowej, Kolejowej, Południowej i Strzeleckiej. Miasto pozyskało na nie ponad trzydzieści trzy miliony złotych dofinansowania. W zapowiedzi pojawił się rok dwa tysiące dwudziesty dziewiąty. Jak ostatecznie będą wyglądać te ulice, jeszcze nie wiemy.
+W sierpniu dwa tysiące dwudziestego szóstego roku burmistrz Piotr Zabrocki mówił w lokalnym radiu o pracach przy czterech ulicach, Dworcowej, Kolejowej, Południowej i Strzeleckiej. Według niego pozyskano na nie ponad trzydzieści trzy miliony złotych dofinansowania. W zapowiedzi pojawił się rok dwa tysiące dwudziesty dziewiąty. Jak ostatecznie będą wyglądać te ulice, jeszcze nie wiemy.
 
 W listopadowym programie obchodów Święta Niepodległości droga przez miasto prowadziła na plac Wolności. Na poniedziałek dwudziestego pierwszego grudnia, na ósmą rano, wyznaczono przy Moniuszki pod numerem dwunastym trzydziestą siódmą sesję Rady Miejskiej. Mamy tylko zawiadomienie. O tym, co radni postanowili, będzie można przeczytać w protokole.
 
@@ -1507,6 +1507,8 @@ Przywilej dla mieszkańców Hamersteyn wystawiono w zamku w Człuchowie w sobot�
 Z późniejszych czasów udało się trochę imion odzyskać. Są wśród nich Klara i Marta, córki kuśnierza, nauczyciel Karl i Kazimiera, która wzięła pierwsze trzy klasy przy Szczecineckiej. Elio zapamiętał, że starszy kolega miał w portfelu fotografię dwóch chłopców.
 
 Podobne braki można jeszcze uzupełniać. Jeśli ktoś ma w domu inne zdjęcie, na przykład szkolne, zrobione na schodach przy Parkowej, warto zapytać, kto na nim jest, dopóki ktoś to jeszcze wie. Potem trzeba na osobnej kartce zapisać nazwisko, rok i od kogo się tego dowiedzieliśmy. Kartkę najlepiej włożyć do koperty razem ze zdjęciem.
+
+Na przejeździe, od którego zaczęliśmy, w marcu tysiąc dziewięćset dziewięćdziesiątego czwartego roku pracowała Krystyna Zbieranowska.
 
 _Źródła 55, 56, 57, 51, 1, 29._
 

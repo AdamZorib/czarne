@@ -54,6 +54,7 @@ const crossPages=[
  ['co-zobaczyc.html','Co zobaczyć na miejscu','Pięć kościołów, zamek, dwory, parki i dawne cmentarze: co dziś można obejrzeć.','wycieczka zwiedzanie turystyka zabytki atrakcje trasa kosciol zamek palac park'],
  ['przodkowie.html','Gdzie szukać przodków','Dawne nazwy, urzędy stanu cywilnego, parafie i zachowane księgi dla dwunastu miejscowości.','genealogia rodzina metryki metryka ksiegi parafialne koscielne archiwum akta usc standesamt kirchenbuch ahnenforschung'],
  ['przodkowie.html#cmentarze','Dawne cmentarze','Dziewiętnaście miejsc pochówku we wsiach i lasach: gdzie leżą i co z nich zostało.','cmentarz groby grob mogila nagrobek pochowany friedhof wronkowo domysl lomczewko prady ledyczek krypta'],
+ ['przodkowie.html#powojnie','Gminy i gromady po 1945 roku','Do którego urzędu należała wieś i gdzie są jego akta.','gromada gmina osadnicy osadnictwo repatriacja pur przesiedleni akta archiwum cierznie barkowo biskupnica'],
  ['przodkowie.html#listy','Listy dawnych mieszkańców','Powojenne spisy mieszkańców i plany wsi ze zbioru Ost-Dok 3.','ostdok bundesarchiv wysiedleni gemeindeseelenlisten'],
  ['bitwa.html','Osiem dni pod Czarnem','Kwiecień 1627 roku dzień po dniu: oblężenie, kapitulacja, trzynaście chorągwi i cztery relacje z epoki.','bitwa pod czarnem hammerstein koniecpolski szwedzi najemnicy streiff teuffel wojna'],
  ['luty-1945.html','Cztery dni lutego','Przejście frontu przez Czarne i okoliczne wsie od 24 do 27 lutego 1945 roku.','wojna armia czerwona wyzwolenie zajecie charlemagne'],

@@ -163,3 +163,5 @@ figure,.cal>div,.people a,li,tr,.excerpt{break-inside:avoid}footer p,.part small
 .cal span{min-width:0}
 .sheet img{touch-action:pan-x pan-y pinch-zoom}
 dialog button:disabled{opacity:.42;cursor:default}
+
+@media(max-width:480px){#liczby table{font-size:14px}#liczby th,#liczby td{padding-left:3px;padding-right:3px}#liczby th{white-space:normal;font-size:12px;letter-spacing:0;hyphens:auto}}

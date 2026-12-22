@@ -76,6 +76,7 @@ const crossPages=[
  ['porownania.html#palace','Co stało się z pałacami','Losy dziesięciu siedzib właścicieli majątków.','palac dwor pozar rozbiorka'],
  ['porownania.html#ludnosc','Mieszkańcy w 1885, 1939 i 2025 roku','Najmniejsza wieś stała się największą.','ludnosc spis liczba'],
  ['porownania.html#lista1774','Gdzie mieszkał właściciel wsi','Pruska lista właścicieli z lat 1774–1776: wiek, dawna służba i miejsce zamieszkania.','wlasciciel szlachta wasale bar 1774 1775 1776 somnitz unruh dorpowski kleist manteuffel grudowski przywidzka mehling grabowski'],
+ ['porownania.html#xix','Mieszkańcy w XIX wieku','Ilu ludzi podają cztery książki z lat 1821–1868 dla dwunastu miejscowości.','ludnosc liczba mieszkancow 1821 1845 1848 1858 1868 huhn mutzell krug jacobson leksykon'],
  ['porownania.html#dymy1789','Dymy w 1789 roku','Domy z paleniskiem i właściciele dziesięciu miejscowości u Goldbecka, domy i mieszkańcy z 1868 roku.','dym palenisko feuerstellen goldbeck unruh brunn manteuffel mehling dorpowski kleist'],
  ['pradzieje.html#woz','Wóz i dwa konie na urnie','Rysunek z popielnicy spod Olszanowa oraz kurhany koło Łoży.','urna popielnica olszanowo elsenau kasiski kurhany grodzisko loza sierpowo'],
  ['pradzieje.html','Zanim powstały wsie','Groby, urny i 117 stanowisk archeologicznych w gminie.','archeologia urna popielnica kurhan pradzieje neolit cmentarzysko kultura pomorska luzycka wielbarska znalezisko wykrywacz'],

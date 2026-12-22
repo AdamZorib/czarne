@@ -53,6 +53,8 @@ Dokumenty są reprodukcjami wydań z 1921 i 1935 roku. Nazwy plików odnoszą si
 
 `dzieje.html` streszcza kroniki w dziesięciu rozdziałach. Nie ma własnych źródeł, więc po każdej zmianie faktów w kronikach trzeba sprawdzić, czy streszczenie nadal się zgadza.
 
+`zadania.html` to zadania dla szkół. Odpowiedzi opierają się na skanach pokazanych na stronie, w plikach `assets/zadanie-*.webp`.
+
 `porownania.html` jest pisana ręcznie. Po zmianie liczby lub daty w kronice trzeba ją poprawić także tutaj. Tak samo ręcznie powstaje `bitwa.html`, strona o kwietniu 1627 roku, `luty-1945.html`, przejście frontu przez gminę, `pradzieje.html`, stanowiska archeologiczne i dawne groby, `rocznice.html`, okrągłe rocznice w 2027 roku, `ludzie.html`, krótkie portrety mieszkańców, `slownik.html`, wyjaśnienia miar i urzędów z przelicznikiem na hektary, `przodkowie.html`, przewodnik po nazwach, urzędach, księgach i cmentarzach, i `co-zobaczyc.html`, przewodnik po miejscach. Każda ma źródła na końcu. Wszystkie te strony i `nazwiska.html` korzystają z `podstrony.css` i `podstrony.js`.
 
 Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny rok w słowniku ERAS w `narzedzia/indeks.py`.

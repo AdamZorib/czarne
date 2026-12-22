@@ -85,6 +85,8 @@ const crossPages=[
  ['pradzieje.html#woz','Wóz i dwa konie na urnie','Rysunek z popielnicy spod Olszanowa oraz kurhany koło Łoży.','urna popielnica olszanowo elsenau kasiski kurhany grodzisko loza sierpowo'],
  ['pradzieje.html','Zanim powstały wsie','Groby, urny i 117 stanowisk archeologicznych w gminie.','archeologia urna popielnica kurhan pradzieje neolit cmentarzysko kultura pomorska luzycka wielbarska znalezisko wykrywacz'],
  ['luty-1945.html#droga','Uchodźcy w Wyczechach i Czarnem, luty 1945','Dziennik kobiety uciekającej przez Debrzno, 14–20 lutego.','ucieczka uchodzca anita dziennik furmanka barkowo'],
+ ['porownania.html#rodziny1947','Rodziny w 1947 roku','Ile rodzin polskich i ukraińskich mieszkało w Czarnem i siedmiu wsiach dwa lata po wojnie.','akcja wisla ukraincy osadnicy przesiedlenia wysiedlenie powojenne'],
+ ['porownania.html#telefony1954','Kto miał telefon w 1954 roku','PGR-y, spółdzielnie, sołtysi i dworce w spisie telefonów.','telefony pgr spoldzielnia powojenne'],
  ['porownania.html#koscioly','Kościoły','Pięć ocalałych, trzy utracone: wiek, losy i daty przejęcia.','kosciol swiatynia zbor kaplica ryglowy parafia ewangelicki katolicki'],
  ['porownania.html#listy-strat','Listy strat 1914–1919','Ranni, zaginieni i polegli urodzeni w Czarnem i dziesięciu wsiach.','pierwsza wojna swiatowa zolnierze polegli verlustlisten front jency'],
  ['porownania.html#mleczarnie','Mleczarnie','Sześć zakładów z lat 1894–1942: kto je prowadził i co wyrabiał.','mleczarnia mleko ser masło serowarnia molkerei'],

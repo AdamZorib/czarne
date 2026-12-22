@@ -232,7 +232,7 @@ Dwudziestego trzeciego października w Czarnem wybuchł pożar. Spłonęło mias
 
 W tysiąc sześćset siedemdziesiątym szóstym roku ewangelicy poświęcili kościół urządzony w odbudowanym ratuszu. Służył im nieco ponad czterdzieści lat. Spłonął w wielkim pożarze miasta, a następny poświęcono w tysiąc siedemset dwudziestym pierwszym roku. Ten z kolei przetrwał do dnia, który zapamiętano bardzo dokładnie. Dwudziestego siódmego maja tysiąc siedemset pięćdziesiątego piątego roku znowu był ogień. Kaznodzieja Lök podał dzień wcześniejszy. Zniknęły kościoły obu wyznań, plebanie, szkoły i dziewięćdziesiąt sześć domów.
 
-Po drodze miejska historia zdążyła dopisać tyle nieszczęść, że łatwo zgubić rachubę. Pożar w tysiąc sześćset sześćdziesiątym piątym roku. Następny siódmego marca tysiąc sześćset dziewięćdziesiątego trzeciego. W czasie wojny północnej rekwizycje. W tysiąc siedemset dziewiątym roku zaraza. Później jeden z tych krótkich odstępów między budową i stratą, które musiały mieszkańcom szczególnie zapadać w pamięć. Dwa lata po wzniesieniu w tysiąc siedemset szesnastym roku kościół spłonął. Odbudowa zajęła dłużej, niż budowla stała. Tak mówi gminne opracowanie. Goedtke zapisał z tych lat dwudziesty czwarty lipca tysiąc siedemset dziewiętnastego roku, kiedy pastor Ulrich Troles wyniósł z ognia tylko podręczną Biblię.
+Po drodze miejska historia zdążyła dopisać tyle nieszczęść, że łatwo zgubić rachubę. Pożar w tysiąc sześćset sześćdziesiątym piątym roku, najpewniej ten sam, który gminne opracowanie kładzie dziesięć lat wcześniej. Następny siódmego marca tysiąc sześćset dziewięćdziesiątego trzeciego. W czasie wojny północnej rekwizycje. W tysiąc siedemset dziewiątym roku zaraza. Później jeden z tych krótkich odstępów między budową i stratą, które musiały mieszkańcom szczególnie zapadać w pamięć. Dwa lata po wzniesieniu w tysiąc siedemset szesnastym roku kościół spłonął. Odbudowa zajęła dłużej, niż budowla stała. Tak mówi gminne opracowanie. Goedtke zapisał z tych lat dwudziesty czwarty lipca tysiąc siedemset dziewiętnastego roku, kiedy pastor Ulrich Troles wyniósł z ognia tylko podręczną Biblię.
 
 Z połowy osiemnastego wieku mamy w Czarnem pamiątkę, której wciąż można się przyjrzeć z bliska. To katolicki kościół Wniebowzięcia Najświętszej Maryi Panny. W różnych miejscach przeczytamy o roku pięćdziesiątym szóstym albo siódmym. Diecezjalny opis obejmuje budową oba te lata. Drewniane belki wyznaczają pola ścian. Więźbę osłania gont, a zwieńczenie wieży ma kształt baniastego hełmu z latarnią.
 
@@ -280,7 +280,7 @@ Dwadzieścia lat później inny urzędnik wydrukował tabelę wszystkich miast t
 
 Potem sukno zaczęło przegrywać. W tysiąc osiemset drugim roku pracowało jeszcze pięćdziesiąt warsztatów. Autor opisu Prus z lat trzydziestych tego stulecia pisze, że rzemiosło, tak jak w sąsiednich miasteczkach, bardzo podupadło. Przyczyny nie podaje. Zajrzyjmy na koniec do książki adresowej z tysiąc osiemset osiemdziesiątego piątego roku. Są w niej trzej kupcy handlujący suknem i dwie farbiarnie. Jest piwowar Gutzmann i drukarz Zorl. Sukiennika nie ma żadnego. Książka mogła kogoś pominąć, ale pięćdziesięciu czterech mistrzów trudno przeoczyć.
 
-Między sklepem z galanterią a handlarzem szkła wpisano w niej jeszcze garbarza. Nazywał się Jacob Beer. O nim samym prawie nic nie wiemy, za to o jednym z jego synów będzie w tej opowieści osobny rozdział. Tymczasem miasteczko, w którym zamilkły krosna, czekało na kolej.
+Między sklepem z galanterią a handlarzem szkła wpisano w niej jeszcze garbarza. Nazywał się Jacob Beer. O nim samym prawie nic nie wiemy, za to o jednym z jego synów będzie w tej opowieści osobny rozdział. Tymczasem miasteczko, w którym zamilkły krosna, czekało na kolej. Zanim przyjechał pierwszy pociąg, niektórzy zdążyli zmienić wyznanie, a inni wyjechać za ocean.
 
 _Źródła 120, 121, 122, 78, 7._
 
@@ -304,7 +304,7 @@ _Źródła 166, 167, 168, 169, 170._
 
 Roma leży w Australii, w głębi Queenslandu. Dwa razy wybrała na burmistrza człowieka z Hammerstein.
 
-Adolphus Marcus Hertzberg urodził się tu jedenastego czerwca tysiąc osiemset pięćdziesiątego drugiego roku. Miał piętnaście lat, kiedy za namową wuja popłynął do Australii. W Romie pracował w firmie wuja. Jako dwudziestojednolatek zasiadł w radzie miasta. W tysiąc osiemset osiemdziesiątym szóstym roku ożenił się z Miriam Cohen i przeniósł do Brisbane, gdzie założył własną firmę. Przez piętnaście lat przewodniczył tamtejszej gminie żydowskiej. Był prezesem izby handlowej i członkiem pierwszego senatu uniwersytetu.
+Adolphus Marcus Hertzberg urodził się tu jedenastego czerwca tysiąc osiemset pięćdziesiątego drugiego roku. Miał ledwie piętnaście lat, kiedy za namową wuja popłynął do Australii. W Romie pracował w firmie wuja. Jako dwudziestojednolatek zasiadł w radzie miasta. W tysiąc osiemset osiemdziesiątym szóstym roku ożenił się z Miriam Cohen i przeniósł do Brisbane. Założył też własną firmę. Przez piętnaście lat przewodniczył tamtejszej gminie żydowskiej. Był prezesem izby handlowej i członkiem pierwszego senatu uniwersytetu.
 
 Zmarł jedenastego grudnia tysiąc dziewięćset siedemnastego roku. Londyńska gazeta napisała, że był to jeden z największych pogrzebów w Brisbane od wielu lat. Wspomniała też o Hammerstein.
 
@@ -366,7 +366,7 @@ Wyjaśnienie stoi w nagłówku. Wśród wszystkich obecnych wyszczególniono dw�
 
 Wróćmy jeszcze na chwilę do grudniowego spisu. W granicach miejskich urzędnicy wykazali dwieście siedemdziesiąt jeden domów mieszkalnych, licząc także puste, i sześćset czterdzieści cztery gospodarstwa domowe. Sporo rodzin musiało dzielić z kimś adres. Z samej liczby domów nie odgadniemy, ile drzwi otwierało się na wspólną sień.
 
-Po prawej stronie zapisano wyznania. Dwa tysiące czterystu siedemdziesięciu sześciu ewangelików, dwustu siedemdziesięciu dwóch katolików, czternastu innych chrześcijan i stu dziewięćdziesięciu pięciu Żydów. Możemy sprawdzić dodawanie. Tym razem wychodzi dokładnie dwa tysiące dziewięćset pięćdziesiąt siedem. Wśród nich mogły być małe Klara i Marta. Ta tabela nikogo nie wymienia z nazwiska.
+Po prawej stronie zapisano wyznania. Dwa tysiące czterystu siedemdziesięciu sześciu ewangelików, dwustu siedemdziesięciu dwóch katolików, czternastu innych chrześcijan i stu dziewięćdziesięciu pięciu Żydów. Wśród tych czternastu mogli być baptyści, ale tabela tego nie wyjaśnia. Możemy sprawdzić dodawanie. Tym razem wychodzi dokładnie dwa tysiące dziewięćset pięćdziesiąt siedem. Wśród nich mogły być małe Klara i Marta. Ta tabela nikogo nie wymienia z nazwiska.
 
 A kiedy za jakiś czas w księdze kościelnej napotkamy liczbę wiernych większą od liczby ludzi w mieście, przypomnijmy sobie drogę do Sokola. Przez stulecia kościoły gromadziły ludzi z różnych stron. W wykazie parafii ewangelickiej z początku dwudziestego wieku obok miasta pojawiają się między innymi osady przy tartaku i foluszu, a także plac ćwiczeń. Granica parafii przebiegała inaczej niż linia, na której rachmistrz zamykał miejski spis.
 
@@ -420,7 +420,7 @@ _Źródła 80, 81, 82, 83, 84, 85, 25._
 
 ### 29. Umowa na dwadzieścia lat (1902–1908)
 
-Nad Gwdą stał spalony młyn. Został po nim dobry spadek wody. Dwudziestego trzeciego maja tysiąc dziewięćset drugiego roku dwudziestu dwóch wspólników założyło spółdzielnię, która miała z tej wody robić prąd. Siedzibę dali jej w Lotyniu, a w nazwie zapisali Węgorzewo i Sierpowo, po niemiecku Wangerow i Breitenfelde.
+Nad Gwdą stał spalony młyn. Został po nim dobry spadek wody. Dwudziestego trzeciego maja tysiąc dziewięćset drugiego roku dwudziestu dwóch wspólników założyło spółdzielnię, która miała z tej wody robić prąd. Siedzibę dali jej w Lotyniu, a w nazwie zapisali Wangerow i Breitenfelde. To dzisiejsze Węgorzewo Szczecineckie i Sierpowo.
 
 Nowa firma potrzebowała pewnego odbiorcy. Znalazła go w Hammerstein. Miasto zobowiązało się, że przez dwadzieścia lat będzie brało prąd z tej elektrowni. Ile miało płacić, autor, który opisał umowę, nie podał.
 
@@ -460,7 +460,7 @@ A teraz poszerzmy pole widzenia. W spisie kościelnym trzy lata później mamy p
 
 Z ludzi, którzy tym placem rządzili, jeden trafił do gazety z powodu wypadku. Pułkownik Menzel został komendantem w kwietniu tysiąc dziewięćsetnego roku. W listopadzie pojechał na polowanie z nagonką do nadleśnictwa Zanderbrück. Trafiły go oba śrutowe strzały z jego własnej strzelby. Zmarł w Hammerstein, najpewniej piętnastego listopada. Korespondent napisał, że przez te kilka miesięcy polubiła go cała ludność.
 
-Najlepiej będzie, jeśli położymy obok niej mapę. Przy mieście drobne prostokąty stoją blisko siebie, obrócone pod różnymi kątami, stosownie do biegu ulicy i kształtu parceli. Dalej uwagę zwracają całe szeregi długich budynków. Taki porządek da się zaprowadzić tam, gdzie jeden gospodarz od początku rozporządza dużą przestrzenią. Wojsko miało pod Czarnem i teren, i przygotowane do przyjęcia wielu ludzi zabudowania. Latem tysiąc dziewięćset czternastego roku gwałtownie wzrosło zapotrzebowanie na jedno i drugie.
+Wróćmy do tabelki i połóżmy obok niej mapę. Przy mieście drobne prostokąty stoją blisko siebie, obrócone pod różnymi kątami, stosownie do biegu ulicy i kształtu parceli. Dalej uwagę zwracają całe szeregi długich budynków. Taki porządek da się zaprowadzić tam, gdzie jeden gospodarz od początku rozporządza dużą przestrzenią. Wojsko miało pod Czarnem i teren, i przygotowane do przyjęcia wielu ludzi zabudowania. Latem tysiąc dziewięćset czternastego roku gwałtownie wzrosło zapotrzebowanie na jedno i drugie.
 
 _Źródła 6, 3, 19, 24, 22, 77, 79, 86, 162._
 
@@ -504,7 +504,7 @@ Są to wiersze druku, nie ludzie. Kto był dwa razy ranny, ma dwa wpisy. Różny
 
 Z kilku wierszy da się czasem złożyć jeden los. Palacz okrętowy Max Lubnow był od wiosny tysiąc dziewięćset piętnastego roku zaginiony. We wrześniu następnego roku przy jego nazwisku stanęła litera T, tot, nie żyje. Podoficer Alfred Salinger był w październiku tysiąc dziewięćset piętnastego roku na liście lekko rannych, a w lipcu następnego wśród poległych. To najpewniej ten sam człowiek. Friedrich Zieroth zmarł z ran. Urodził się w grudniu tysiąc osiemset dziewięćdziesiątego ósmego roku, a lista jest z czerwca siedemnastego. Miał najwyżej osiemnaście lat.
 
-Niektóre nazwiska już tu znamy. Rob. Tuchler, rezerwista strzelców gwardii, poległ dwudziestego ósmego kwietnia tysiąc dziewięćset piętnastego roku. Piętnaście lat wcześniej w Hammerstein napadnięto nocą na dom handlarza koni Tuchlera. Salinger nazywał się też człowiek zamęczony w tutejszym obozie w tysiąc dziewięćset trzydziestym trzecim roku. Zaginęli Max Neustein i Joachim Gotthilf, a spis telefonów z początku wojny zna kupca Neusteina i rzeźnika Gotthilfa. Arthur Weck, rocznik dziewięćdziesiąty trzeci, nosił nazwisko Klary i Marty. Według listy poległ szóstego grudnia tysiąc dziewięćset osiemnastego roku, już po rozejmie. Czy ci ludzie byli ze sobą spokrewnieni, listy nie mówią. My też tego nie ustaliliśmy.
+Niektóre nazwiska już tu znamy, inne jeszcze spotkamy. Rob. Tuchler, rezerwista strzelców gwardii, poległ dwudziestego ósmego kwietnia tysiąc dziewięćset piętnastego roku. Piętnaście lat wcześniej w Hammerstein napadnięto nocą na dom handlarza koni Tuchlera. Salinger nazywał się też człowiek zamęczony w tutejszym obozie w tysiąc dziewięćset trzydziestym trzecim roku. Zaginęli Max Neustein i Joachim Gotthilf, a spis telefonów z początku wojny zna kupca Neusteina i rzeźnika Gotthilfa. Arthur Weck, rocznik dziewięćdziesiąty trzeci, nosił nazwisko Klary i Marty. Według listy poległ szóstego grudnia tysiąc dziewięćset osiemnastego roku, już po rozejmie. Czy ci ludzie byli ze sobą spokrewnieni, listy nie mówią. My też tego nie ustaliliśmy.
 
 Więcej o niektórych mówi książka, którą w tysiąc dziewięćset trzydziestym drugim roku wydał związek żydowskich weteranów. To spis żydowskich żołnierzy poległych w tej wojnie. Jest w nim Robert Tuchler, urodzony w Hammerstein w styczniu tysiąc osiemset dziewięćdziesiątego pierwszego roku. Jest Artur Weck. Są urodzeni tutaj Alfred Salinger i Walter Nathansohn, którzy ostatnio mieszkali w Berlinie. Jest też doktor Paul Nathansohn, podoficer, który zmarł z choroby w wieku czterdziestu trzech lat. Mieszkał pod Neuss nad Renem. Daty albo oddziały całej piątki zgadzają się z listami strat. Tylko dzień urodzenia Wecka różni się o dwa dni.
 
@@ -550,7 +550,7 @@ Potem przyszła wojna, a po niej nowa granica. Pod koniec stycznia tysiąc dziew
 
 Mleka brakowało i rządził nim urząd. Jesienią w tej samej gazecie niejaki Warnke, najpewniej z naszego Hammerstein, domagał się wolnego handlu. Na kartki zostawiłby tylko mleko dla niemowląt i starców. Cała ta sprawa kuleje, pisał. Miał też żal do sąsiadów. Dobry sąsiad nie mógł znieść, że drugi ma świnię dla siebie.
 
-Mleczarnię parową miał wtedy Otto Pahl. Marta Pahl, może jego żona, szukała do pomocy porządnej młodej dziewczyny i prosiła o zdjęcie. W październiku tysiąc dziewięćset dwudziestego pierwszego roku Pahl wystawił zakład na sprzedaż. Przy samej kolei, około dwóch hektarów ziemi, chlewy na dwieście świń, wszędzie światło elektryczne. Mleka tylko dwieście litrów, ale można znów dostać więcej. Następnej wiosny ogłaszał się ponownie.
+Mleczarnię parową miał wtedy Otto Pahl, ten od światła elektrycznego. Marta Pahl, może jego żona, szukała do pomocy porządnej młodej dziewczyny i prosiła o zdjęcie. W październiku tysiąc dziewięćset dwudziestego pierwszego roku Pahl wystawił zakład na sprzedaż. Przy samej kolei, około dwóch hektarów ziemi, chlewy na dwieście świń. Mleka tylko dwieście litrów, ale można znów dostać więcej. Następnej wiosny ogłaszał się ponownie.
 
 W listopadzie mleczarnia parowa podała, że kończy pracę, i sprzedawała całe urządzenie. Kocioł, maszynę parową, wirówkę, maślnicę i wannę na ser. Dziesięć miesięcy później pośrednik W. Patzwald, sekretarz miejski i policyjny, sprzedawał drugi komplet, z mniejszym kotłem. Tylko za gotówkę i kto da więcej. Był wrzesień tysiąc dziewięćset dwudziestego trzeciego roku. Pieniądze traciły wartość z dnia na dzień. Do kogo należały te maszyny, nie napisał.
 
@@ -578,7 +578,7 @@ _Źródła 92, 91, 93, 94, 89, 184._
 
 Kiedy odjechali uchodźcy, w mieście znowu zrobiło się cicho. Latem tysiąc dziewięćset trzydziestego pierwszego roku tygodnik Ostland podał dwie liczby. Hammerstein ma cztery tysiące stu mieszkańców. Na zasiłku dla bezrobotnych żyje dwa tysiące sześćdziesięciu. Więcej niż co drugi, a liczono całe rodziny.
 
-Skąd taka bieda w miejscu, gdzie przez trzydzieści lat zarabiano na wojsku? Odpowiedział Franz Mahlke, który stąd pochodził. Po przegranej wojnie zagraniczni oficerowie pilnowali, żeby wysadzono składy amunicji, zniszczono działa i spalono karabiny. Dla nich były to dni świąteczne, pisał z goryczą. Dla miasteczka był to koniec zarobku. Z dnia na dzień nie mieli co robić kupcy, rzemieślnicy, robotnicy, praczki i zbieracze kul. Ten ostatni zawód mógł istnieć tylko obok poligonu.
+Skąd taka bieda w miejscu, gdzie przez trzydzieści lat zarabiano na wojsku? Odpowiedział Franz Mahlke, którego spotkaliśmy na cmentarzu przy torach. Po przegranej wojnie zagraniczni oficerowie pilnowali, żeby wysadzono składy amunicji, zniszczono działa i spalono karabiny. Dla nich były to dni świąteczne, pisał z goryczą. Dla miasteczka był to koniec zarobku. Z dnia na dzień nie mieli co robić kupcy, rzemieślnicy, robotnicy, praczki i zbieracze kul. Ten ostatni zawód mógł istnieć tylko obok poligonu.
 
 Mahlke opisywał zamknięte sklepy i majstrów, którzy pytali o robotę po okolicznych wsiach. Musimy pamiętać, gdzie to drukowano. Ostland wydawała organizacja, która walczyła o zmianę wschodniej granicy i o pieniądze dla pogranicza. Ponury obraz był jej potrzebny. Same liczby nie muszą być przez to fałszywe, ale drugiego źródła dla nich nie znaleźliśmy.
 
@@ -608,7 +608,7 @@ _Źródła 28, 6, 95, 96._
 
 ### 41. Kamień przy Nassauische Straße (1881–1943)
 
-Teraz wrócimy po Klarę. Kiedy wyjechała do Bytowa, miała dwadzieścia sześć lat. Już wtedy mogła pamiętać, co wydarzyło się w mieście w kwietniu tysiąc dziewięćsetnego roku. Miała osiemnaście lat. Znamy już tamte trzy noce, rozbite szyby i zdemolowaną synagogę. To, co w domu Wecków mówiono wtedy przy stole, pozostaje tajemnicą rodziny.
+Teraz wrócimy po Klarę. Kiedy wyjechała do Bytowa, miała dwadzieścia sześć lat. Już wtedy mogła pamiętać, co wydarzyło się w mieście w kwietniu tysiąc dziewięćsetnego roku. Miała wtedy osiemnaście lat. Znamy już tamte trzy noce, rozbite szyby i zdemolowaną synagogę. To, co w domu Wecków mówiono wtedy przy stole, pozostaje tajemnicą rodziny.
 
 Wcześniejsza fala napaści przeszła przez miasto w lecie poprzedzającym narodziny Klary. Mimo to w spisie, który już czytaliśmy, społeczność żydowska liczyła jeszcze blisko dwieście osób. Potem szybko się kurczyła. W tysiąc dziewięćset dziesiątym roku naliczono już tylko osiemdziesięciu sześciu Żydów, choć całe miasto trochę urosło. W chwili dojścia Hitlera do władzy niemieckie zestawienie odnotowuje w mieście pięćdziesięciu pięciu żydowskich mieszkańców. Przez kolejnych pięć lat następni opuszczali domy.
 
@@ -624,7 +624,7 @@ _Źródła 25, 17, 26, 97, 81, 19._
 
 Niecałe trzy tygodnie po Klarze Pich wywieziono z Berlina innego człowieka z Hammerstein. Nazywał się Alexander Beer. Jeśli Klara mieszkała w tym mieście dość długo, mogła przechodzić obok budynku, który zaprojektował. Czy się znali, nie wiemy.
 
-Urodził się dziesiątego września tysiąc osiemset siedemdziesiątego trzeciego roku jako siódme dziecko garbarza Jakoba Beera i Liny z domu Weile. Kiedy w mieście wybijano żydowskie okna, miał siedem lat. Cztery lata później w książce adresowej przy słowie garbarz stoi jedno nazwisko, jego ojca. Chłopiec chodził do gimnazjum w Szczecinku, a potem studiował architekturę w Berlinie i Darmstadt.
+Urodził się dziesiątego września tysiąc osiemset siedemdziesiątego trzeciego roku jako siódme dziecko garbarza Jacoba Beera i Liny z domu Weile. Kiedy w mieście wybijano żydowskie okna, miał siedem lat. Cztery lata później w książce adresowej przy słowie garbarz stoi jedno nazwisko, jego ojca. Chłopiec chodził do gimnazjum w Szczecinku, a potem studiował architekturę w Berlinie i Darmstadt.
 
 W tysiąc dziewięćset dziesiątym roku największa gmina żydowska w Niemczech powierzyła mu swoje biuro budowlane. Budował dla ludzi w każdym wieku. W Pankow sierociniec. Przy Auguststrasse szkołę dla dziewcząt. W Schmargendorfie dom starców. W Kreuzbergu dużą synagogę, w Wilmersdorfie drugą. Na cmentarzu w Weissensee postawił pomnik żydowskich żołnierzy, którzy zginęli za Niemcy w pierwszej wojnie.
 
@@ -768,7 +768,7 @@ Na noc dostawali przeważnie nieogrzewaną stodołę lub stajnię. Czasem spali 
 
 W końcu w Westertimke część ludzi spotkała tych kolegów, którym w styczniowy ranek kazano zostać w barakach. Oni opuścili Hammerstein dopiero osiemnastego lutego. Pierwszy etap ich podróży trwał zaledwie trzy dni. Dwudziestego ósmego kwietnia do Westertimke dotarli Brytyjczycy.
 
-Kiedy się spotkali, w samym Czarnem od blisko dwóch miesięcy nie było już niemieckiej władzy.
+Kiedy się spotkali, w samym Czarnem od dwóch miesięcy nie było już niemieckiej władzy.
 
 _Źródła 30, 29._
 
@@ -844,7 +844,7 @@ Właścicieli wzywa się do stawienia w browarze przy Pocztowej pod numerem szó
 
 Z cegielnią zeszło jeszcze dłużej. W czerwcu tysiąc dziewięćset sześćdziesiątego drugiego roku wezwano jej właściciela, Alfreda Rocka. Miejsce zamieszkania nieznane. W książce telefonicznej sprzed dwudziestu lat właściciel cegielni nazywał się Albert Rook. Może to krewny, a może urząd przekręcił nazwisko. Cegielnia od dawna pracowała dla nowych gospodarzy. Papiery dopiero ją doganiały.
 
-Do kogo właściwie należało to miasto? Przez kilka lat prawie do nikogo. W tysiąc dziewięćset czterdziestym ósmym roku naliczono sto dwadzieścia osiem budynków. Ludzie mieszkali w czterdziestu dwóch. Nie było wodociągu, wodę brano z kilkunastu studni. W tysiąc dziewięćset pięćdziesiątym roku miasto miało dziewięciuset trzech mieszkańców. Tyle, ile za czasów pięćdziesięciu czterech sukienników.
+Do kogo właściwie należało to miasto? Przez kilka lat prawie do nikogo. W tysiąc dziewięćset czterdziestym ósmym roku naliczono sto dwadzieścia osiem budynków. Ludzie mieszkali w czterdziestu dwóch. Nie było wodociągu, wodę brano z kilkunastu studni. W tysiąc dziewięćset pięćdziesiątym roku miasto miało dziewięciuset trzech mieszkańców. Niewiele więcej niż za czasów pięćdziesięciu czterech sukienników.
 
 Jesienią czterdziestego siódmego roku mieszkały tu trzysta cztery rodziny polskie i trzynaście ukraińskich, przesiedlonych w akcji Wisła. W pobliskim Białym Borze Ukraińcy stanowili wtedy ponad połowę. Potem liczby nagle skoczyły. W pięćdziesiątym piątym roku było już dwa tysiące czterystu osiemdziesięciu ośmiu mieszkańców. Rodziło się dużo dzieci i wciąż ktoś się wprowadzał. Pod tymi dwoma słowami, przyrost i migracja, historyk zamknął kilkaset przeprowadzek.
 
@@ -858,7 +858,7 @@ _Źródła 128, 129, 102, 130, 131, 132, 156, 159._
 
 W ciągu jednego wrześniowego tygodnia wydarzyły się dwie rzeczy, które po latach próbuje się datować co do dnia. W niedzielę dwudziestego trzeciego września powstała Ochotnicza Straż Pożarna w Czarnem. W sobotę dwudziestego dziewiątego uroczyście otwarto szkołę. Trzeba było znaleźć wśród niewielkiej jeszcze grupy ludzi kogoś, kto podejmie się wyjechać do pożaru, i kogoś, komu w poniedziałek rano będzie można powierzyć dzieci.
 
-Data założenia straży nie jest zresztą pewna. Lokalna gazeta z tysiąc dziewięćset dziewięćdziesiątego piątego roku podała dwunasty sierpnia i dwudziestu pięciu założycieli. Strażacy z Czarnego uznają swoją jednostkę za pierwszą powojenną organizację społeczną w gminie. Dwa lata później własną ochotniczą straż będzie już miała Bińcza. Gdy w Czarnem po pięćdziesięciu latach od założenia jednostki wręczano jej Złoty Znak Związku, można było jeszcze odnaleźć w mieście ludzi, którzy pamiętali tamtą pierwszą jesień jako uczniowie.
+Data założenia straży nie jest zresztą pewna. Lokalna gazeta z tysiąc dziewięćset dziewięćdziesiątego piątego roku podała dwunasty sierpnia i dwudziestu pięciu założycieli. Strażacy z Czarnego uznają swoją jednostkę za pierwszą powojenną organizację społeczną w gminie. Dwa lata później własną ochotniczą straż będzie już miało Bińcze. Gdy w Czarnem po pięćdziesięciu latach od założenia jednostki wręczano jej Złoty Znak Związku, można było jeszcze odnaleźć w mieście ludzi, którzy pamiętali tamtą pierwszą jesień jako uczniowie.
 
 Gdyby poprosić ich o wskazanie miejsca otwarcia szkoły, należałoby pójść na Szczecinecką pod numer trzeci. Mszę odprawił niemiecki ksiądz Körner. Po nabożeństwie poświęcono budynek. Szkolna kronika wymienia dwoje nauczycieli. Kazimiera Siarkowska dostała pod opiekę klasy od pierwszej do trzeciej. Leon Federski, który został kierownikiem, uczył czwartą razem z piątą, a szóstą razem z siódmą.
 

@@ -127,7 +127,7 @@ Kofahl
 Kohlmeier
 Kollin
 Konarski|Konarsk|Konarsc
-Konig, König|Konig|König
+Konig, König|Konig|König !domislaw:dorschlag
 Kopischke
 Kopke
 Korthals

@@ -58,7 +58,7 @@
 .sub tbody th,.sub tbody td{text-align:left;vertical-align:top;padding:13px 20px;border-top:1px solid var(--line);line-height:1.45}
 .sub tbody th{width:24%}
 .sub tbody td:nth-child(2){white-space:nowrap;font-weight:700}
-#wsie tbody td:nth-child(2){white-space:normal;font-weight:400}#wsie thead th:nth-child(2),#wsie thead th:nth-child(3){width:42%}#telefony tbody td:nth-child(3){font-weight:700}
+#koscioly tbody td:nth-child(2),#wsie tbody td:nth-child(2){white-space:normal;font-weight:400}#koscioly thead th:nth-child(2),#koscioly thead th:nth-child(3),#wsie thead th:nth-child(2),#wsie thead th:nth-child(3){width:42%}#telefony tbody td:nth-child(3){font-weight:700}
 #majatki tbody td:nth-child(2){font-weight:400}
 #ludnosc table{table-layout:fixed}#ludnosc tbody td:nth-child(2){font-weight:400}
 #majatki tbody td:nth-child(3){white-space:nowrap;font-weight:700}

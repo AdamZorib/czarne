@@ -87,3 +87,22 @@
 .rail li{grid-template-columns:1fr auto;gap:3px 14px}.rail p{grid-column:1/-1;grid-row:2}
 .findings{padding-left:16px}}
 @media print{.sub .search,.filterinfo,.jump{display:none!important}.surnames,.singles{columns:2}}
+/* Bitwa 1627 */
+.battle{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(220px,.62fr);gap:40px 64px;align-items:start}
+.battle h1{white-space:normal}
+.battle figure{margin:0}.battle img{width:100%;height:auto;border:1px solid #cfcbbd;border-radius:4px}
+.battle figcaption{font-size:13.5px;line-height:1.5;color:var(--muted);margin-top:9px}
+.days li{grid-template-columns:150px 1fr;gap:28px}
+.days b,.days span{display:block}.days span{font-size:14px;color:var(--muted);margin-top:3px}
+.days h3{font-size:25px;margin-bottom:6px}.days p{max-width:44em}
+.days sup a,.sub main p sup a{font:700 11.5px DM,Arial,sans-serif;text-decoration:none;color:#735626;padding:0 2px}
+.terms,.srcs{margin:0;padding-left:1.5em;max-width:46em;font:17px/1.6 var(--reading);color:#363e34}
+.terms li,.srcs li{padding:6px 0 6px 6px}.srcs{font-size:15.5px}.srcs a{text-decoration:underline;text-underline-offset:3px}
+.srcs li:target{background:#f3e8cd}
+.flag{display:flex;align-items:center;gap:9px;font-weight:400}.flag i{flex:none;width:22px;height:16px;border:1px solid #6d6a5e;border-radius:2px}
+@media(min-width:681px){#choragwie tbody th,#relacje tbody th{width:18%}}
+.sub sup{line-height:0}
+#relacje tbody td{white-space:normal;font-weight:400}
+.ways .wide{grid-column:1/-1}
+@media(max-width:800px){.battle{grid-template-columns:1fr}.battle figure{max-width:270px}}
+@media(max-width:680px){.days li{grid-template-columns:1fr;gap:6px}.days b{display:inline}.days span{display:inline;margin-left:10px}.days p{grid-row:auto}.flag{display:inline-flex}}

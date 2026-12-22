@@ -62,6 +62,7 @@ const crossPages=[
  ['bitwa.html','Osiem dni pod Czarnem','Kwiecień 1627 roku dzień po dniu: oblężenie, kapitulacja, trzynaście chorągwi i cztery relacje z epoki.','bitwa pod czarnem hammerstein koniecpolski szwedzi najemnicy streiff teuffel wojna'],
  ['luty-1945.html','Cztery dni lutego','Przejście frontu przez Czarne i okoliczne wsie od 24 do 27 lutego 1945 roku.','wojna armia czerwona wyzwolenie zajecie charlemagne'],
  ['porownania.html#nadania','Sołtys albo rycerska służba','Porównanie krzyżackich nadań dla wsi.','przywilej lokacja wloki zakon krzyzacki'],
+ ['porownania.html#pobor1570','Dziewięć wsi w 1570 roku','Rejestr poborowy: łany, młyny, karczmy i szlachta, która płaciła podatek.','podatek pobor rejestr konarski borna bornowie kleist manteuffel walde winter doregowski mrowski szlachta starosta lan'],
  ['porownania.html#szkoly','Szkoły w 1887 roku','Ilu uczniów miał jeden nauczyciel w siedmiu wsiach.','szkola nauczyciele'],
  ['porownania.html#jezyk1910','Kto mówił po polsku w 1910 roku','Język ojczysty i wyznanie mieszkańców według spisu z 1 grudnia 1910 roku.','spis polacy niemcy zydzi katolicy kaszubi narodowosc'],
  ['porownania.html#ksiega1903','Majątki w księdze z 1903 roku','Właściciele, hektary, konie, bydło i owce w jedenastu miejscowościach.','dwor folwark wlasciciel owce krowy gospodarstwo'],
@@ -78,7 +79,7 @@ const crossPages=[
  ['porownania.html#mleczarnie','Mleczarnie','Sześć zakładów z lat 1894–1942: kto je prowadził i co wyrabiał.','mleczarnia mleko ser masło serowarnia molkerei'],
  ['porownania.html#telefony','Kto miał telefon w 1914 i 1942 roku','Abonenci z jedenastu wsi w dwóch książkach telefonicznych.','telefony centrala'],
  ['porownania.html#kolej','Kolej przez gminę','Od pierwszych pociągów w 1877 roku do przystanku w Domisławiu.','stacja dworzec linia chojnice szczecinek'],
- ['porownania.html#mlyny','Młyny i tartaki','Woda, para i prąd: dziesięć zakładów od 1395 do 1942 roku.','mlyn mlynarz tartak folusz wiatrak muhle maka elektrownia'],
+ ['porownania.html#mlyny','Młyny i tartaki','Woda, para i prąd: jedenaście zakładów od 1395 do 1942 roku.','mlyn mlynarz tartak folusz wiatrak muhle maka elektrownia'],
  ['porownania.html#ogien','Co zabrał ogień','Pożary we wsiach i w mieście od średniowiecza do 2007 roku.','pożar pozary spłonął spalony straż pożarna']
 ];
 for(const [link,title,s,extra] of crossPages)data.push({i:null,type:'s',title,s,seq:data.length,key:'s-'+link,link,ft:fold(title),fc:fold(s+' '+extra),aliases:''});

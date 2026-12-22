@@ -65,7 +65,7 @@ def main():
                 part = next(s for s in sentences(best[3]) if rx.search(s)) if rx.search(best[3]) else sentences(best[3])[0]
                 quote_ = cut(part, rx.search(part) or re.match('', part))
             else:
-                best = hits[0]; quote_ = best[2] + '. ' + best[3]
+                best = hits[0]; quote_ = best[2].rstrip('.') + '. ' + best[3]
             others = [h for h in chapters if h is not best][:3]
             blocks.append((i, best, quote_, others))
         folded = e(fold(' '.join([name] + forms)))

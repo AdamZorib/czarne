@@ -2951,3 +2951,5 @@ _Źródła 55, 56, 57, 51, 1, 29._
 581. [F. Mertinat, Die Glocken der evangelischen Kirchen in der Grenzmark](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) — „Grenzmärkische Heimatblätter” 18 (1942), s. 135–136, hasło Hammerstein. Trzy dzwony, napisy i zwyczaje dzwonienia. Odczyt ze skanu.
 
 582. [Die Bau- und Kunstdenkmäler der Provinz Westpreussen, Kreis Schlochau, 1887](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) — T. 1, z. 4, s. 397, hasło Hammerstein. Pełne napisy z czterech dzwonów kościoła katolickiego. Odczyt ze skanu.
+
+583. [Pommersches Güter-Adreßbuch, 1939](https://archive.org/details/PommerschesAdressbuecher) — S. XXXIV, spółdzielnie powiatu człuchowskiego, nr 27: Raiffeisenbank und Warengenossenschaft Hammerstein. Odczyt ze skanu.

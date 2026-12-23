@@ -2,7 +2,7 @@
 
 Czarne • Hammerstein | 1395–2026
 
-Tekst do czytania na głos · 102 rozdziały · opracowanie z pomocą AI · 23 XII 2026
+Tekst do czytania na głos · 109 rozdziały · opracowanie z pomocą AI · 23 XII 2026
 
 ## I. Miasto nad Czernicą
 
@@ -418,11 +418,13 @@ Po Trolesie przyszedł Johann Michael Bugges. Służył trzydzieści sześć lat
 
 Katolików prowadził w połowie stulecia prepozyt, czyli proboszcz, Marcin Kazimierz Dega, kanonik z Kamienia. W tysiąc siedemset czterdziestym dziewiątym roku podlegały mu kościoły w Nadziejewie, Domisławiu, Sokolu i Łoży.
 
+Katolicki proboszcz żył z ziemi i z dziesięciny. Oddawano mu ją w snopach. W tysiąc siedemset trzydziestym roku wydano w tej sprawie zakaz. Nikt nie mógł zwieźć zboża z pola, zanim nie odłożono kościelnych snopków. Pilnowano nawet, żeby były z każdego gatunku zboża.
+
 Razem z plebanią Buggesa spłonęły księgi kościelne. Beyer trafił w szkolnym spisie na chłopca z Czarnego, Martina Hoffmanna, przyjętego do gimnazjum drugiego września tysiąc siedemset piętnastego roku. Chciał dowiedzieć się o nim czegoś więcej. Mógł tylko napisać, że w Hammerstein niczego ustalić się nie da.
 
 Wojna podesłała miastu jeszcze jednego gościa. W lipcu tysiąc siedemset sześćdziesiątego pierwszego roku brygadier Krasnoszczokow, dowódca Kozaków, napadł na pruską placówkę pod Karlinem. Nie udało się. Dostał ranę i kazał się zawieźć do Hammerstein, z dala od strzelaniny. U kogo leżał i czy wyzdrowiał, nie wiemy.
 
-_Źródła 217, 218, 219, 63, 226, 228, 301, 479, 456, 560._
+_Źródła 217, 218, 219, 63, 226, 228, 301, 479, 456, 560, 16._
 
 ### 25. Kto mógł wziąć drzewo z lasu (1764–1819)
 
@@ -560,13 +562,13 @@ Potem zmieniali się szybciej. W tysiąc osiemset czterdziestym trzecim roku mia
 
 We wrześniu tysiąc osiemset sześćdziesiątego pierwszego roku król odznaczył byłego burmistrza Eggerta. Dostał Order Orła Czerwonego czwartej klasy. Prowadził wtedy w mieście pocztę i trzymał konie pocztowe. Najpewniej był to ten sam Eggert, którego radni wybierali prawie czterdzieści lat wcześniej. Imienia nie zapisano, więc pewności nie mamy.
 
-Najdłużej po nim rządził Heller. Był burmistrzem najpóźniej od tysiąc osiemset pięćdziesiątego siódmego roku. Pięć lat później wybrano go dożywotnio. W tysiąc osiemset osiemdziesiątym pierwszym roku nadal pracował i zasiadał w radzie powiatu.
+Najdłużej po nim rządził Heller. Był burmistrzem najpóźniej od tysiąc osiemset pięćdziesiątego siódmego roku. Pięć lat później wybrano go dożywotnio. W tysiąc osiemset osiemdziesiątym pierwszym roku nadal pracował i zasiadał w radzie powiatu. Sześć lat później wciąż był burmistrzem. W lipcu wprowadził na urząd nowego zastępcę, mistrza murarskiego Zoepkego.
 
 Hempel odszedł w tysiąc osiemset dziewięćdziesiątym szóstym roku do Jastrowia. W tysiąc dziewięćsetnym roku przyszedł doktor Büttner.
 
 Burmistrz Paul Kaatz trafił do gazety. W maju tysiąc dziewięćset czternastego roku sąd w Chojnicach skazał go na trzy miesiące więzienia. Miał sobie wziąć pięćset marek odsetek, które powierzono mu dla sierocińca z fundacji von Manteuffel. Od dawna był zawieszony, a miastem zarządzał ktoś w zastępstwie. Kaatz się odwołał. Miasto nie czekało. W lipcu radni wysłali do Wejherowa komisję, żeby wypytać o tamtejszego sekretarza miejskiego. Nazywał się Wolwé. Opinie były dobre i wybrano go na dwanaście lat. Zanim objął urząd, wybuchła wojna. Szesnastego października landrat wprowadził go uroczyście w auli szkoły miejskiej. W grudniu doniesiono, że Sąd Rzeszy odwołanie Kaatza oddalił. Lista burmistrzów ma luki, bo korzystaliśmy głównie z krótkich notatek w dzienniku urzędowym.
 
-_Źródła 480, 481, 482, 483, 484, 485, 489, 486, 487, 488, 410, 490, 164, 158, 493, 150._
+_Źródła 480, 481, 482, 483, 484, 485, 489, 486, 487, 488, 410, 490, 164, 158, 493, 150, 641._
 
 ### 32. Miasto na dwóch kartkach (1868)
 
@@ -748,7 +750,9 @@ W księdze kościelnej liczba wiernych bywa większa od liczby ludzi w mieście,
 
 Pięć lat później policzono wszystkich jeszcze raz. Wyszło dwa tysiące dziewięćset osiemdziesiąt sześć osób, a wśród nich sześcioro Polaków i Kaszubów. Stefan Ramułt zbierał własne liczby po kaszubskich parafiach i tej szóstce się dziwił. Napisał, że nikt, kto choć trochę zna okolicę, nie będzie tego serio utrzymywał.
 
-_Źródła 17, 19, 24, 572._
+Trzy tysiące mieszkańców miasto przekroczyło przy następnym liczeniu, w grudniu tysiąc osiemset dziewięćdziesiątego piątego roku. Było ich trzy tysiące sześćdziesięciu siedmiu. Osobno urzędnicy zapisali dworzec, więzienie i wartownię, bo i tam ktoś mieszkał. Piętnaście lat później ludzi było trochę mniej.
+
+_Źródła 17, 19, 24, 572, 584._
 
 ### 42. Trzy szkoły pod jedną nazwą (1887–1899)
 
@@ -818,7 +822,21 @@ Poligon przyciągał też ciekawskich. W czerwcu tysiąc dziewięćset trzynaste
 
 _Źródła 75, 76, 74, 77, 79, 144, 187, 262, 259, 260, 261, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 553._
 
-### 45. Chłopcy uczą się palić (1894–1899)
+### 45. Wozy pełne kapusty (1887–1889)
+
+Dwudziestego drugiego sierpnia tysiąc osiemset osiemdziesiątego siódmego roku był w mieście jarmark na świętego Bartłomieja. Żaden targ w okolicy nie ściągał tylu krów. Kupcy przyjechali prawie z całych Niemiec. Za miastem od trzech tygodni strzelała artyleria gwardii z Berlina. Dzień po jarmarku przyjechał ją oglądać generał. Potem żołnierze mieli wsiąść do pociągu i wrócić do domu.
+
+Dwa miesiące później na ulicach znów stały wozy. Tym razem wyładowane białą kapustą. Jesienny jarmark podobno z niej słynął. Rynek był większy niż w okolicznych miastach, a i tak stragany się na nim nie zmieściły. Do wieczora wozy opustoszały. Za sześćdziesiąt główek płacono średnio trzy i pół marki.
+
+Wojsko też trzeba było nakarmić. W sierpniu radni uchwalili budowę rzeźni, bo w czasie strzelań żołnierze kupowali w mieście dużo mięsa. Postawili jeden warunek. Do utrzymania rzeźni miał dokładać powiat. Czy się zgodził, nie wiemy.
+
+Planów było więcej. Ktoś chciał zbudować drugą kolej, od Osieka nad Notecią przez Złotów i Lędyczek. Nie dotarła tu nigdy. W marcu tysiąc osiemset osiemdziesiątego dziewiątego roku mówiono, że miasto powinno mieć ochotniczą straż pożarną, skoro mają ją już różne małe miasta w sąsiedztwie. W tym samym miesiącu stanęła nawet ta kolej, która już była. Śnieg zasypał tory od Szczecinka aż po Chojnice.
+
+Jeden plan udało się wykonać. Latem na rynku stał już pomnik cesarza Wilhelma Pierwszego, zmarłego rok wcześniej. Odsłonić go miano drugiego września. Tego dnia świętowano zwycięstwo nad Francuzami pod Sedanem. Gazeta zapowiadała wielką uroczystość, bo miasto szykowało się do niej od dłuższego czasu. Jak wyglądała, nie wiemy.
+
+_Źródła 634, 635, 636, 637, 639, 638, 640._
+
+### 46. Chłopcy uczą się palić (1894–1899)
 
 Kilku chłopców schowało się w stajni, żeby pierwszy raz w życiu zapalić. Był dwudziesty szósty marca tysiąc osiemset dziewięćdziesiątego czwartego roku, po południu. Zajęła się słoma. Spłonęła garncarnia mistrza Pirsiga i kilka jego stajni. Nazwisk chłopców gazeta nie podała.
 
@@ -832,7 +850,7 @@ Czwarty pożar zmieścił się w gazecie w jednym zdaniu. Na przełomie lutego i
 
 _Źródła 191, 192, 193, 187, 406._
 
-### 46. Trzy noce w kwietniu (Kwiecień i czerwiec 1900)
+### 47. Trzy noce w kwietniu (Kwiecień i czerwiec 1900)
 
 Mężczyzna wszedł do sklepu i poprosił o parę podeszew. Kupiec sięgnął po nóż, żeby odciąć je z arkusza skóry. Wtedy klient krzyknął, że kupiec chce go zarżnąć. Wiosną tysiąc dziewięćsetnego roku takie słowa miały straszną moc. W Chojnicach zamordowano gimnazjalistę Ernsta Wintera i choć nie było na to dowodu, rozpuszczono wieść o żydowskim mordzie rytualnym. W Hammerstein mieszkała zamężna siostra zabitego.
 
@@ -848,7 +866,7 @@ W styczniu następnego roku przyjechał do miasta wydawca antysemickiej gazety z
 
 _Źródła 80, 81, 82, 83, 84, 85, 25, 526._
 
-### 47. Umowa na dwadzieścia lat (1902–1908)
+### 48. Umowa na dwadzieścia lat (1902–1908)
 
 Nad Gwdą stał spalony młyn. Został po nim dobry spadek wody. Dwudziestego trzeciego maja tysiąc dziewięćset drugiego roku dwudziestu dwóch wspólników założyło spółdzielnię, która miała z tej wody robić prąd. Siedzibę dali jej w Lotyniu, a w nazwie zapisali Wangerow i Breitenfelde. To dzisiejsze Węgorzewo Szczecineckie i Sierpowo.
 
@@ -864,7 +882,7 @@ Inżynier, który potem badał rachunki spółki, uznał, że siła wody wyszła
 
 _Źródła 177, 178, 179, 180, 154._
 
-### 48. Dziesięciu szewców i ani jednego krawca (1906)
+### 49. Dziesięciu szewców i ani jednego krawca (1906)
 
 Trzeci kwietnia, dziewiętnasty czerwca, dwudziesty pierwszy sierpnia, dwudziesty trzeci października. W tych dniach tysiąc dziewięćset szóstego roku w Hammerstein były jarmarki, na bydło, konie i drobny towar. Terminy podała książka adresowa, którą wydawano dla kupców z całych Niemiec. Pod nimi wydrukowała, kto w mieście czym się zajmuje.
 
@@ -884,7 +902,7 @@ Siedemdziesiąt lat wcześniej był w Hammersteinie szewc Lemke. We wrześniu ty
 
 _Źródła 187, 78, 159, 123, 26, 182, 156, 418, 495._
 
-### 49. No to go sobie obejrzyjcie (Wrzesień 1912)
+### 50. No to go sobie obejrzyjcie (Wrzesień 1912)
 
 Automobil miał przejechać przez miasto szybko. Nie przejechał. Przed Hammerstein, koło ogrodnictwa Welzów, drogę zagrodził tłum i kierowca musiał zwolnić. Panna Welz podała pasażerowi bukiet róż. Podziękował i wziął. Po niej podeszły jeszcze trzy dziewczyny z kwiatami. Dopiero potem samochód ruszył, a ludzie krzyczeli hurra.
 
@@ -898,7 +916,7 @@ Już w pierwszych dniach się przeziębił. Po ćwiczeniach siedział w pokoju i
 
 _Źródła 148, 149._
 
-### 50. Ilu żołnierzy zmieści się w jednej rubryce (1887–1914)
+### 51. Ilu żołnierzy zmieści się w jednej rubryce (1887–1914)
 
 Miejski folder podaje, że koszary i poligon artyleryjski zbudowano w tysiąc osiemset osiemdziesiątym siódmym roku. Poligon otwarto jednak już rok wcześniej, o czym była mowa w rozdziale o sprzedaży zamku. Pod datą z folderu mógł się kryć któryś z budynków. Pociągiem można już było dowozić żołnierzy, konie, ciężki sprzęt i potrzebne do ćwiczeń zapasy.
 
@@ -928,7 +946,7 @@ _Źródła 6, 3, 19, 24, 22, 77, 79, 86, 162, 290, 291, 421, 431, 437, 498, 499,
 
 ## IV. Miasto na pograniczu
 
-### 51. Czternaście mogił i obelisk (1914–1918)
+### 52. Czternaście mogił i obelisk (1914–1918)
 
 Przy Zakładzie Karnym znajduje się cmentarz jeńców z pierwszej wojny światowej. W dokumentacji zabytków oznaczono go jako Lager trzeci Hammerstein. W środku jest obelisk. Wokół niego opisano czternaście mogił. Przy nazwie miejsca widnieją dwie daty. Tysiąc dziewięćset czternaście i tysiąc dziewięćset osiemnaście.
 
@@ -942,7 +960,7 @@ Miejska kronika odnotowuje, że w czasie tej wojny zabudowa Czarnego ocalała. O
 
 _Źródła 3, 6, 32, 23._
 
-### 52. Cmentarz przy torach (1914–1931)
+### 53. Cmentarz przy torach (1914–1931)
 
 Latem tysiąc dziewięćset trzydziestego pierwszego roku na cmentarz jeńców przyszedł Franz Mahlke. Pisał artykuł o mieście, które nazywał swoim rodzinnym. Na skraju wrzosowiska zobaczył czarne krzyże, kamienie obrośnięte mchem i nazwiska, które brzmiały dla niego zupełnie obco. Doszedł do białego pomnika. Napis był po rosyjsku, a pod nim po niemiecku. Rosyjscy jeńcy wojenni swoim towarzyszom zmarłym w obozie Hammerstein.
 
@@ -958,7 +976,7 @@ Zanim Mahlke doszedł do jeńców, odwiedził drugi cmentarz, tuż obok, przy sa
 
 _Źródła 89, 88, 87, 90, 3, 379._
 
-### 53. Czterysta siedemnaście wierszy (1914–1919)
+### 54. Czterysta siedemnaście wierszy (1914–1919)
 
 Leo Nathansohn z Hammerstein zaginął. Tak wydrukowano na liście strat z ósmego października tysiąc dziewięćset czternastego roku. Dziewiętnaście dni później ukazało się sprostowanie. Był z powrotem w oddziale.
 
@@ -978,7 +996,7 @@ Nie wszystko da się przypisać na pewno. Hammerstein leży także pod Sankt Wen
 
 _Źródła 165, 84, 95, 159, 182._
 
-### 54. Znaczek zamiast reszty (1917–1922)
+### 55. Znaczek zamiast reszty (1917–1922)
 
 W czasie wojny i zaraz po niej brakowało drobnych. Ludzie chowali monety, a państwo nie nadążało z biciem nowych. Wiele miast radziło sobie samo.
 
@@ -990,7 +1008,7 @@ W lipcu następnego roku monety wycofano. Do kasy wróciło niecałe dwa tysiąc
 
 _Źródła 181._
 
-### 55. W drodze do Kanady (1919–1932)
+### 56. W drodze do Kanady (1919–1932)
 
 W rodzinnych dokumentach po kimś, kto wyemigrował do Kanady, można znaleźć nazwę Hammerstein, choć rodzina nigdy nie miała tu gospodarstwa, sklepu ani nawet wynajętego na dłużej mieszkania. W pewnym okresie był to adres ludzi czekających na dalszą podróż.
 
@@ -1006,7 +1024,7 @@ O mleku zachowało się najwięcej śladów. Zostały w ogłoszeniach.
 
 _Źródła 6, 3, 36, 22, 94, 93, 414._
 
-### 56. Mleczarnia na sprzedaż (1900–1929)
+### 57. Mleczarnia na sprzedaż (1900–1929)
 
 Silny uczeń do mleczarni, od zaraz, za wynagrodzeniem. Takie ogłoszenie dała w czerwcu tysiąc dziewięćsetnego roku mleczarnia parowa z serowarnią w Hammerstein. Dziesięć lat później niejaki Hotter szukał pomocnika i od razu uprzedzał, że trzeba będzie także karmić świnie. Nie był to dziwny warunek. Po zrobieniu masła i sera zostawały chude mleko i serwatka, a świnie chętnie je piły.
 
@@ -1028,7 +1046,7 @@ Z ogłoszeń wiemy, co chciano sprzedać. Kto kupił i za ile, nie wiemy. Kilka 
 
 _Źródła 151, 152, 153, 154, 155, 94, 159, 191._
 
-### 57. Zima uchodźców (Zima 1929/1930)
+### 58. Zima uchodźców (Zima 1929/1930)
 
 Pociągi z uchodźcami zaczęły przyjeżdżać drugiego grudnia tysiąc dziewięćset dwudziestego dziewiątego roku. Przywiozły w sumie pięć tysięcy trzysta osób, więcej niż miasto miało mieszkańców. Mówili po niemiecku. Byli to rolnicy z Syberii i innych stron Związku Radzieckiego, przeważnie mennonici, czyli członkowie protestanckiej wspólnoty, która chrzci dopiero dorosłych. Uciekali przed odbieraniem gospodarstw i prześladowaniem religii. Tygodniami czekali pod Moskwą na zgodę na wyjazd. W Hammerstein setki robotników naprawiały tymczasem stare baraki. New York Times podał, że miejsca szykowano dla czterech tysięcy osób.
 
@@ -1048,7 +1066,7 @@ Był wśród uchodźców nauczyciel, który przyjechał sam. Żona i dziewięcio
 
 _Źródła 92, 91, 93, 94, 89, 184, 416, 415, 417, 414, 497._
 
-### 58. Praczki i zbieracze kul (1931–1932)
+### 59. Praczki i zbieracze kul (1931–1932)
 
 Kiedy odjechali uchodźcy, w mieście znowu zrobiło się cicho. Latem tysiąc dziewięćset trzydziestego pierwszego roku tygodnik Ostland podał dwie liczby. Hammerstein ma cztery tysiące stu mieszkańców. Na zasiłku dla bezrobotnych żyje dwa tysiące sześćdziesięciu. Więcej niż co drugi, a liczono całe rodziny.
 
@@ -1064,7 +1082,7 @@ Wiosną tysiąc dziewięćset trzydziestego trzeciego roku puste baraki obejrzan
 
 _Źródła 125, 89, 126, 127._
 
-### 59. Dwa baraki (Wiosna i lato 1933)
+### 60. Dwa baraki (Wiosna i lato 1933)
 
 W styczniu tysiąc dziewięćset trzydziestego trzeciego roku Hitler został kanclerzem Niemiec. Jeszcze w tym samym roku w Hammerstein powstał obóz koncentracyjny. Wstępne oględziny wskazały dwa baraki, w każdym miejsce dla stu ludzi. W opracowaniu amerykańskiego muzeum Zagłady można prześledzić, jak kilka urzędów zajmowało się przystosowaniem części dawnego terenu wojskowego do zamykania przeciwników politycznych nazistów. Zachowały się nawet wyliczenia kosztów. Przebudowa pochłonęła pięć tysięcy osiemset marek.
 
@@ -1080,7 +1098,7 @@ Kiedy sześć lat później zaczęto przywozić pod Czarne jeńców wojennych, o
 
 _Źródła 28, 6, 95, 96._
 
-### 60. Kamień przy Nassauische Straße (1881–1943)
+### 61. Kamień przy Nassauische Straße (1881–1943)
 
 Teraz wrócimy do Klary Weck, córki żydowskiego kuśnierza z Hammerstein. Kiedy wyjechała do Bytowa, miała dwadzieścia sześć lat. Mogła pamiętać trzy noce z kwietnia tysiąc dziewięćsetnego roku, kiedy tłum wybijał szyby i zdemolował synagogę. Miała wtedy osiemnaście lat. Co mówiono wtedy w jej domu, nie wiemy.
 
@@ -1094,7 +1112,7 @@ Do kamienia opracowano życiorys Klary. Dzięki niemu wiemy, jak w domu wołano 
 
 _Źródła 25, 17, 26, 97, 81, 19._
 
-### 61. Syn garbarza (1873–1944)
+### 62. Syn garbarza (1873–1944)
 
 Niecałe trzy tygodnie po Klarze Pich wywieziono z Berlina innego człowieka z Hammerstein. Nazywał się Alexander Beer. Był architektem. Jeśli Klara mieszkała w Berlinie dość długo, mogła przechodzić obok budynku, który Beer zaprojektował. Czy się znali, nie wiemy.
 
@@ -1112,7 +1130,7 @@ _Źródła 123, 124, 78._
 
 ## V. Stalag II B Hammerstein
 
-### 62. Szpital po północnej stronie torów (Wrzesień 1939 – 1940)
+### 63. Szpital po północnej stronie torów (Wrzesień 1939 – 1940)
 
 Historia Stalagu drugiego B Hammerstein zaczęła się pod koniec września tysiąc dziewięćset trzydziestego dziewiątego roku. Amerykański opis umieszcza obóz półtorej mili na zachód od miasta, czyli około dwóch kilometrów i czterystu metrów. Leżał na północ od torów. Kto jedzie koleją w stronę Szczecinka, ma to miejsce za miastem po prawej stronie.
 
@@ -1126,7 +1144,7 @@ Pozostałych trzeba szukać w innych kartotekach. Niemcy pozbawiali polskich żo
 
 _Źródła 29, 31, 6, 30, 98._
 
-### 63. Żydowscy żołnierze ze Stalagu (Listopad 1940 – maj 1941)
+### 64. Żydowscy żołnierze ze Stalagu (Listopad 1940 – maj 1941)
 
 We wrześniu tysiąc dziewięćset trzydziestego dziewiątego roku mieli na sobie takie same mundury jak inni polscy żołnierze. W niewoli traktowano ich inaczej. Polskiego żołnierza Niemcy mogli namawiać albo przymuszać, żeby przestał być jeńcem i został robotnikiem. Polskiego żołnierza, który był Żydem, odsyłali tam, gdzie międzynarodowej konwencji o jeńcach już nie przestrzegano.
 
@@ -1140,7 +1158,7 @@ Nie wolno po prostu dodać do siebie tych liczb. Część ludzi mogła przejść
 
 _Źródła 98, 99._
 
-### 64. Po drugiej stronie linii (1941–1942)
+### 65. Po drugiej stronie linii (1941–1942)
 
 Wiosną tysiąc dziewięćset czterdziestego pierwszego roku po walkach na Bałkanach do Hammerstein przybyli jeńcy jugosłowiańscy. Latem, po napaści Niemiec na Związek Radziecki, zaczęto przywozić żołnierzy Armii Czerwonej. Obóz zajmował odtąd teren po obu stronach torów.
 
@@ -1148,13 +1166,15 @@ Po stronie południowej Niemcy przygotowali drugi teren obozowy. Nosił nazwę L
 
 Tę zmianę w urzędowych wykazach poprzedziła pierwsza zima w niewoli dla jeńców radzieckich. Brakowało im pożywienia, odzieży i osłony przed mrozem. W listopadzie wybuchła epidemia tyfusu. Miejscowa kronika datuje jej trwanie aż do marca. Jeńcy umierali masowo. Do ludzi trzymanych w innych częściach kompleksu docierały też wiadomości o rozstrzeliwaniach.
 
+Jedno takie miejsce odnaleziono po trzydziestu latach. W tysiąc dziewięćset siedemdziesiątym pierwszym roku w Krągach pod Szczecinkiem odkryto wspólny grób. Leżało w nim kilkudziesięciu jeńców radzieckich. Wybrano ich w obozie w Hammerstein, bo uznano ich za podejrzanych politycznie. Rozstrzelało ich gestapo z Piły. Szczątki były powiązane drutem kolczastym.
+
 Kiedy dwa lata później pojawią się tu Włosi, o wydarzeniach tamtej zimy będą im opowiadać Francuzi. Jeden z Włochów zapisze potem liczbę, którą usłyszał od kolegów. Zbliżone wielkości pojawią się w różnych opracowaniach, raz przy samej epidemii, kiedy indziej przy szerszym bilansie strat. W obu wypadkach mowa o dziesiątkach tysięcy ludzi. Nie umiemy z tych przekazów wyprowadzić jednej pewnej liczby ofiar. Dodawanie ich do siebie oznaczałoby wielokrotne policzenie tych samych zmarłych. Lepiej znamy liczbę wydanych numerów jenieckich. W obozie trzysta piętnaście doszły do pięćdziesięciu dwóch tysięcy siedmiuset trzydziestu dziewięciu. Stalag drugi B nadał radzieckim jeńcom osobno trzydzieści osiem tysięcy trzysta osiemdziesiąt trzy numery. Są to rejestracje, nie zgony. Niektórych ludzi zapisano dwa razy, innych wcale.
 
 Tej historii można też szukać w krajobrazie Czarnego. W ewidencji Narodowego Instytutu Dziedzictwa znajdziemy cmentarz jeniecki Stalagu drugiego B. Mogą na nim leżeć także jeńcy, którzy w chwili śmierci podlegali obozowi wschodniemu, choć jego numeru w nazwie cmentarza nie ma.
 
-_Źródła 29, 31, 32, 6, 98, 100._
+_Źródła 29, 31, 32, 6, 98, 100, 664._
 
-### 65. Sto dwadzieścia siedem numerów (1942)
+### 66. Sto dwadzieścia siedem numerów (1942)
 
 Numer dwieście dziewięćdziesiąt siedem, Maria Bettin, położna. Dwieście trzydzieści jeden, Ottilie Engel, położna. Dwieście osiemdziesiąt cztery, Margarete Gluschke, położna. W tysiąc dziewięćset czterdziestym drugim roku telefon w Hammerstein miał mało kto, ale było do kogo zadzwonić, kiedy zaczynał się poród.
 
@@ -1172,7 +1192,7 @@ Najdłużej szuka się tych, których nie ma. W księdze adresowej z tysiąc osi
 
 _Źródła 156, 78, 84, 159, 160, 161._
 
-### 66. Fotografia w portfelu (Jesień 1943)
+### 67. Fotografia w portfelu (Jesień 1943)
 
 Miał dwadzieścia jeden lat i pochodził z Le Sieci w Toskanii. Nazywał się Elio Materassi. Ósmego września tysiąc dziewięćset czterdziestego trzeciego roku ogłoszono zawieszenie broni między Włochami a aliantami. Niemcy rozbroili wtedy i wywieźli wielu dotychczasowych sojuszników. Nazywali ich włoskimi internowanymi wojskowymi i odmawiali im praw jeńców wojennych. Wśród nich był Elio.
 
@@ -1188,7 +1208,7 @@ Nie wiemy, na którym polu podniósł się wtedy od pracy Guiducci. Elio zapisa�
 
 _Źródła 29._
 
-### 67. Człowiek, który miał prawo mówić (1943–1944)
+### 68. Człowiek, który miał prawo mówić (1943–1944)
 
 Jesienią tysiąc dziewięćset czterdziestego trzeciego roku, kiedy do Hammerstein przywieziono włoskiego żołnierza Elia Materassiego, byli tu już także Amerykanie. O ich przybyciu w sierpniu tego samego roku wiemy z amerykańskich raportów. Ze wspomnienia Elia można by wywnioskować, że w ogóle ich tam nie było. W samym obozie spędził jednak tylko kilka dni.
 
@@ -1204,7 +1224,7 @@ O opał i inne sprawy mógł się upomnieć mąż zaufania, czyli przedstawiciel
 
 _Źródła 30, 31, 29._
 
-### 68. Dwa listy, cztery kartki (1944)
+### 69. Dwa listy, cztery kartki (1944)
 
 Amerykańscy jeńcy podali, jak długo średnio szły listy. List wysłany zwykłą pocztą pierwszego stycznia docierał do Stanów Zjednoczonych w połowie kwietnia. Jeśli rodzina odpisała tego samego wieczoru, w Hammerstein odpowiedź można było przeczytać mniej więcej w połowie sierpnia.
 
@@ -1216,7 +1236,7 @@ Na prywatną paczkę czekało się około czterech miesięcy. Zdarzało się, ż
 
 _Źródła 30, 29._
 
-### 69. Pięć razy ten sam spektakl (1943–1944)
+### 70. Pięć razy ten sam spektakl (1943–1944)
 
 Zanim opowiemy o wymarszu jeńców z obozu, chodźmy jeszcze do kina. W raporcie pisanym po powrocie z niewoli zachowało się wspomnienie pewnego wyjścia do miasta. Niemcy zaprowadzili do kina w Hammerstein trzy grupy amerykańskich jeńców. Razem półtora tysiąca ludzi. Szli pod strażą. Na tę okazję postarali się doprowadzić do porządku mundury i wyglądać tak dobrze, jak tylko się dało.
 
@@ -1230,7 +1250,7 @@ Nie wszyscy jeńcy mieli takie warunki. Rok wcześniej Włoch Elio Materassi cze
 
 _Źródła 30, 36._
 
-### 70. Ziemniaki za kawę (28–29 stycznia 1945)
+### 71. Ziemniaki za kawę (28–29 stycznia 1945)
 
 Dwudziestego ósmego stycznia tysiąc dziewięćset czterdziestego piątego roku amerykańscy jeńcy w Stalagu dostali rozkaz. Rano o ósmej mają być gotowi do ewakuacji. John McMahan, który reprezentował ich wobec Niemców, spróbował jeszcze wieczorem nadać tej drodze jakiś porządek. Podzielić ludzi na grupy po dwudziestu pięciu, z nich ułożyć kompanie po dwustu i oddać je pod opiekę podoficerów. Rano Niemcy zaczęli wywoływać ludzi z baraków. Kiedy na drodze zebrało się ich tysiąc dwustu, pozostałym pięciuset kazali zostać.
 
@@ -1248,7 +1268,7 @@ Tamtej zimy przez Hammerstein szli nie tylko jeńcy ze Stalagu. Dwudziestego pie
 
 _Źródła 30, 29, 545._
 
-### 71. Pierwsze masło od trzech tygodni (15–20 lutego 1945)
+### 72. Pierwsze masło od trzech tygodni (15–20 lutego 1945)
 
 W czwartek piętnastego lutego tysiąc dziewięćset czterdziestego piątego roku w Hammerstein można było kupić masło. Zapisała to kobieta, która od prawie czterech tygodni uciekała spod Bydgoszczy z dwojgiem dzieci i rodziną męża. Był to jej pierwszy taki zakup od trzech tygodni. Dwa dni wcześniej kazano im opuścić Debrzno, bo front został przerwany. Poprzednią noc przespali w Wyczechach. Wieś była prawie pusta. Spali w brudzie, na słomie.
 
@@ -1268,7 +1288,7 @@ _Źródła 163, 30._
 
 ## VI. Powojenne adresy
 
-### 72. Dwie daty w lutym (26–27 lutego 1945)
+### 73. Dwie daty w lutym (26–27 lutego 1945)
 
 Źródła podają dwa różne dni lutego tysiąc dziewięćset czterdziestego piątego roku, w których Armia Czerwona miała zająć Hammerstein. Wiktor Zybajło opisał te wydarzenia trzydzieści sześć lat później w tygodniku Zbliżenia. Według niego walki o miasto zaczęły się rano dwudziestego szóstego lutego. Jednostki radzieckiej dziewiętnastej armii drugiego Frontu Białoruskiego miały zamknąć Niemcom drogi odwrotu.
 
@@ -1286,7 +1306,7 @@ W kalendarzu zostawiamy więc oba dni. W miejskim programie opieki nad zabytkami
 
 _Źródła 33, 34, 35, 29, 3, 101, 102, 157._
 
-### 73. Dziesięć dni ognia (26 lutego – 10 marca 1945)
+### 74. Dziesięć dni ognia (26 lutego – 10 marca 1945)
 
 Bitwa już się skończyła. Front poszedł dalej. Wtedy, pierwszego marca, miasto zaczęło się palić. Płonęło przez dziesięć dni. Tak zapisano w kronice parafialnej, z której skorzystał historyk Stefan Żurawski. Jeśli kronika się nie myli, wielu domów nie zniszczył szturm, lecz to, co nastąpiło po nim.
 
@@ -1300,7 +1320,7 @@ W końcu czerwca naliczono sześćdziesięciu trzech Polaków i tysiąc dwustu d
 
 _Źródła 102, 33._
 
-### 74. Kto przychodził na obiad (1945–1949)
+### 75. Kto przychodził na obiad (1945–1949)
 
 Po wojnie działały w Czarnem dwie stołówki. Razem miały wydawać siedemdziesiąt do osiemdziesięciu obiadów dziennie. Zybajło wymienia tych, którzy z nich korzystali. Byli to kolejarze, robotnicy, pracownicy zarządu miasta, milicjanci i Niemcy zatrudnieni przy porządkowaniu miasta i przy pracy w polu.
 
@@ -1324,7 +1344,7 @@ Sama droga na stację bywała niebezpieczna. Jan Grugiel z Rzeczenicy zapamięta
 
 _Źródła 33, 34, 3, 35, 102, 103, 337, 412, 413, 549._
 
-### 75. Trzydzieścioro dzieci na Szczecineckiej (23–29 września 1945)
+### 76. Trzydzieścioro dzieci na Szczecineckiej (23–29 września 1945)
 
 W niedzielę dwudziestego trzeciego września tysiąc dziewięćset czterdziestego piątego roku powstała Ochotnicza Straż Pożarna w Czarnem. W sobotę dwudziestego dziewiątego uroczyście otwarto szkołę.
 
@@ -1338,7 +1358,7 @@ Na początek uczniów było trzydzieścioro. Stefan Żurawski pisze tylko o osie
 
 _Źródła 6, 35, 36, 102, 140._
 
-### 76. Cztery województwa (1945–1975)
+### 77. Cztery województwa (1945–1975)
 
 Przez trzydzieści lat po wojnie Czarne należało kolejno do czterech województw. W marcu tysiąc dziewięćset czterdziestego piątego roku rząd włączył powiat człuchowski do okręgu Pomorze Zachodnie. W lipcu przeniósł go do województwa pomorskiego, ze stolicą w Bydgoszczy. W maju następnego roku powiat trafił do województwa szczecińskiego.
 
@@ -1352,7 +1372,7 @@ Miasto i wsie przez większość tego czasu rządziły się osobno. We wrześniu
 
 _Źródła 102, 309, 310, 194, 40, 1, 39, 248, 249._
 
-### 77. Kino w sali gimnastycznej (1946–1992)
+### 78. Kino w sali gimnastycznej (1946–1992)
 
 W lipcu tysiąc dziewięćset czterdziestego szóstego roku wojsko radzieckie ewakuowało szpital, który zajmował szkołę przy Parkowej. Budynek przekazano w całości. W środku, jak zapamiętali przejmujący, nie było żadnych sprzętów. Wróciła do szkoły kuchnia. Na salę gimnastyczną trzeba było poczekać, bo tam wojsko urządziło sobie kino.
 
@@ -1372,7 +1392,7 @@ Uczniów było wciąż za dużo na jeden budynek. W maju osiemdziesiątego czwar
 
 _Źródła 36, 102._
 
-### 78. Dom Ludowy, biblioteka i kino (1945–1991)
+### 79. Dom Ludowy, biblioteka i kino (1945–1991)
 
 W pierwszych latach po wojnie najczęstszą rozrywką były zabawy taneczne. Urządzały je partie, organizacje społeczne i młodzież. Miasto miało Dom Ludowy ze świetlicą. Śpiewał w niej chór Stanisława Łosińskiego, miejscowego organisty. Dwunastoosobowym zespołem teatralnym kierował Czesław Florczak, a przedstawienia reżyserował Heliodor Domek. Z zachowanych planów pracy widać, że jednym z ważniejszych zadań było zdobycie radia do świetlicy.
 
@@ -1382,13 +1402,17 @@ Miejską bibliotekę otwarto w czterdziestym dziewiątym roku. Prowadziła ją J
 
 Potem książek szybko przybywało. W pięćdziesiątym piątym roku było ich cztery tysiące czterysta pięćdziesiąt, a czytelników trzystu dziewięćdziesięciu. W osiemdziesiątym roku biblioteka miała dziewiętnaście i pół tysiąca tomów i tysiąc trzynastu czytelników. Każdy wypożyczał przeciętnie prawie trzydzieści siedem książek rocznie, dwa razy więcej niż średnio w województwie słupskim.
 
+Książki jeździły też na wieś. W osiemdziesiątym szóstym roku można je było wypożyczyć w Sierpowie, Krzemieniewie, Sokolu, Biernatce, Domisławiu, Bińczu i Nadziejewie. Bibliotekarki co miesiąc pakowały po dwieście tomów dla każdego punktu i same je rozwoziły. Nie miały tylko czym. Najczęściej samochód pożyczał im dom pomocy, czasem spółdzielnia albo nadleśnictwo. Dyrektorka biblioteki, Wioleta Kawecka, marzyła o bibliowozie.
+
 Popularne było też kino. W siedemdziesiątym piątym roku miało sto siedemdziesiąt sześć miejsc, a na seanse przyszło trzydzieści sześć tysięcy dziewięciuset widzów. Osiem lat później działały dwa kina. Wyświetliły osiemset osiemdziesiąt trzy seanse, na które przyszło sześćdziesiąt osiem tysięcy czterystu widzów. Miasto miało wtedy niecałe sześć tysięcy mieszkańców. W dziewięćdziesiątym pierwszym roku widzów było już tylko dwadzieścia siedem tysięcy czterystu.
+
+Miejskie kino nazywało się „Przodownik”. W lutym tysiąc dziewięćset sześćdziesiątego ósmego roku za bilet na zwykły film płaciło się cztery albo trzy złote. Szeroki ekran kosztował dwa złote więcej.
 
 Miejski Ośrodek Kultury długo nie miał gdzie pracować. Pomieszczenia dla niego przerobiono dopiero w połowie lat siedemdziesiątych. W siedemdziesiątym trzecim roku powstało koło turystyczne PTTK „Husaria”, a dziesięć lat później zespół ludowy „Pomorzanki”.
 
-_Źródła 35, 102, 6._
+_Źródła 35, 102, 6, 652, 654._
 
-### 79. Parafia po wojnie (1946–1991)
+### 80. Parafia po wojnie (1946–1991)
 
 Po śmierci proboszcza Franciszka Rissa parafię prowadził dotychczasowy wikary, Alojzy Körner. To on odprawił mszę na otwarcie polskiej szkoły. W tysiąc dziewięćset czterdziestym siódmym roku urząd bezpieczeństwa i milicja zmusiły go do wyjazdu do Niemiec.
 
@@ -1402,13 +1426,15 @@ Do pierwszej komunii w czterdziestym szóstym roku przystąpiło dwadzieścioro 
 
 Trzydziestego kwietnia pięćdziesiątego pierwszego roku zakazano nauki religii w szkole. Życie parafii zamknęło się w kościele. W listopadzie urządzono w nim koncert organowy, potem były wieczory kolęd. W lipcu pięćdziesiątego czwartego roku przyjechały siostry ze Zgromadzenia Najświętszego Serca Pana Jezusa. Uczyły religii i dbały o wystrój kościoła. Do szkoły religia wróciła w październiku pięćdziesiątego szóstego roku, po zmianie władzy w kraju. Na jak długo, Stefan Żurawski nie pisze.
 
+Dużo o parafii wiemy dzięki proboszczowi z tamtych lat. Ksiądz Antoni Wołek-Wacławski przyszedł do Czarnego w styczniu pięćdziesiątego pierwszego roku i został siedem lat. Prowadził kronikę i cofnął się w niej do dziejów sprzed swojego przyjazdu. Po nim w trzy lata zmieniło się trzech proboszczów. Dopiero Oswald Kobiela został na jedenaście lat. W osiemdziesiątym piątym roku przyszedł Bolesław Czapor i to za jego czasów budowano nowy kościół.
+
 W lipcu siedemdziesiątego siódmego roku przebudowano prezbiterium, czyli część kościoła przy ołtarzu, według zasad nowej liturgii. Od kwietnia osiemdziesiątego pierwszego roku wolno było odprawiać msze w Zakładzie Karnym. Przychodziło na nie zwykle około dwustu pięćdziesięciu osób.
 
 Stary kościół stawał się za mały. W październiku osiemdziesiątego piątego roku złożono wniosek o pozwolenie na budowę nowego. Kamień węgielny położono osiemnastego października następnego roku. Budowa trwała kilka lat, a kościół konsekrowano w tysiąc dziewięćset dziewięćdziesiątym pierwszym roku.
 
-_Źródła 102, 36, 408._
+_Źródła 102, 36, 408, 660._
 
-### 80. Spis bez gospodarzy (1947)
+### 81. Spis bez gospodarzy (1947)
 
 Cofnijmy się do zimy tysiąc dziewięćset czterdziestego siódmego roku. Urzędnicy spisywali wtedy zakłady, a przy nich nazwiska dawnych właścicieli. Wykazy drukował Szczeciński Dziennik Wojewódzki. Obejmowały przedsiębiorstwa, które przechodziły na własność państwa. Każde dostawało numer. Przy niektórych była ulica, przy innych tylko nazwisko, a przy cegielniach nawet jego zabrakło.
 
@@ -1424,7 +1450,7 @@ Na piętnasty września czterdziestego dziewiątego roku wyznaczono spisanie pro
 
 _Źródła 220, 221, 222, 198, 201, 156, 315, 316, 102._
 
-### 81. O jedenastej w browarze (1947–2001)
+### 82. O jedenastej w browarze (1947–2001)
 
 Właścicieli wzywa się do stawienia w browarze przy Pocztowej pod numerem szóstym. Dwudziestego czwartego listopada tysiąc dziewięćset pięćdziesiątego pierwszego roku, o jedenastej rano. Takie ogłoszenie wydrukował koszaliński dziennik urzędowy. Firma nosiła w nim jeszcze niemiecką nazwę, Brauerei Hammerstein. Wojna skończyła się sześć lat wcześniej. Nieobecność właściciela, zastrzegł urząd, nie wstrzyma spisywania protokołu. W tysiąc dziewięćset czternastym roku browar pod tym samym adresem należał do F. Schülkego.
 
@@ -1442,11 +1468,13 @@ Urzędowy Szczeciński Dziennik Wojewódzki pokazuje też, jak wracał zwykły p
 
 Dziewiętnastego i dwudziestego października czterdziestego dziewiątego roku do miasta mieli przyjechać urzędnicy od miar. Kto ważył albo mierzył w handlu, musiał dać swoje przyrządy do sprawdzenia. Za wagę bez ważnej cechy groziło do pięćdziesięciu tysięcy złotych grzywny albo do sześciu tygodni aresztu. Można było też dostać jedno i drugie.
 
-Pytanie o właścicieli wróciło po pół wieku. W dwa tysiące pierwszym roku Kościół ewangelicko-metodystyczny upomniał się o blisko sześć tysięcy metrów gruntu po zborze. Zbór, jak wynikało z dokumentów gminy, spłonął w latach pięćdziesiątych. Urząd gotów był rozmawiać o dwustu siedemdziesięciu sześciu metrach placu Wolności. Związek gmin żydowskich zgłosił się po ziemię, na której stała synagoga. Odmówiono, bo według urzędu gmina żydowska nie była jej właścicielem. Nie zgadzała się nawet ulica. We wniosku wpisano Przemysłową, a urząd wskazywał Ogrodową. Jak zakończyły się obie sprawy, nie ustaliliśmy.
+Pytanie o właścicieli wróciło po pół wieku. W dwa tysiące pierwszym roku Kościół ewangelicko-metodystyczny upomniał się o blisko sześć tysięcy metrów gruntu po zborze. Zbór, jak wynikało z dokumentów gminy, spłonął w latach pięćdziesiątych. Urząd gotów był rozmawiać o dwustu siedemdziesięciu sześciu metrach placu Wolności. Związek gmin żydowskich zgłosił się po ziemię, na której stała synagoga. Odmówiono, bo według urzędu gmina żydowska nie była jej właścicielem. Nie zgadzała się nawet ulica. We wniosku wpisano Przemysłową, a urząd wskazywał Ogrodową.
 
-_Źródła 128, 129, 102, 130, 131, 132, 156, 159, 198, 199, 200, 201, 202, 319._
+Koniec znamy z gazety z lipca dwa tysiące trzeciego roku. Metodyści chcieli już tylko pieniędzy, ośmiu tysięcy złotych za kawałek placu Wolności. Burmistrz uważał, że jest wart połowę tego. Nie dostali nic. Gminie żydowskiej też odmówiono. Według urzędu przed wojną działka po synagodze należała do państwa niemieckiego.
 
-### 82. Gdzie pracowano (1945–1990)
+_Źródła 128, 129, 102, 130, 131, 132, 156, 159, 198, 199, 200, 201, 202, 319, 627._
+
+### 83. Gdzie pracowano (1945–1990)
 
 W tysiąc dziewięćset czterdziestym piątym roku uruchomiono w Czarnem tylko młyn wodny i zakład stolarski. Stefan Żurawski pisze, że Armia Czerwona zostawiła zakłady bardzo zniszczone. Mleczarni i trzech tartaków nie dało się uruchomić, bo budynki były w zbyt złym stanie, a maszyny rozebrano. Dwie cegielnie, rzeźnia i browar mogły pracować dopiero po remoncie. O browarze protokół z tysiąc dziewięćset pięćdziesiątego pierwszego roku mówi co innego. Według niego wojna go nie uszkodziła, a niszczał ze starości. Szybciej ruszył handel. W sierpniu działały trzy piekarnie, trzy sklepy spożywcze, dwie piwiarnie i jadłodajnia. Rok później sklepów spożywczych było dziewięć, a do tego dwa mięsne i drogeria.
 
@@ -1456,13 +1484,27 @@ Przemysłu było niewiele. W sześćdziesiątym piątym roku osiem zakładów za
 
 Powstawały mniejsze. W sześćdziesiątym siódmym roku w pomieszczeniach cegielni zaczęto wyplatać z wikliny. Pracowało tam piętnaście kobiet, a większość wyrobów szła do Stanów Zjednoczonych i Niemiec Zachodnich. Spółdzielnia Inwalidów z Człuchowa robiła w Czarnem wieszaki i deski do prasowania. Od sześćdziesiątego piątego roku produkowała szczotki i dawała pracę kilkudziesięciu ociemniałym. W siedemdziesiątym trzecim roku ruszył zakład „Elmor” z wyrobami elektrycznymi dla stoczni. Pracowało w nim około pięćdziesięciu osób. Rozlewnię piwa i wytwórnię wód gazowanych zamknięto w połowie lat siedemdziesiątych, bo się nie opłacały.
 
+Do pracy w Czarnem ściągano ludzi z daleka. W marcu sześćdziesiątego piątego roku spółdzielnia szukała do zakładu drzewnego piętnastu głuchoniemych mężczyzn i dawała im miejsce w hotelu robotniczym. Pół roku później kolej przyjmowała trzydziestu dwóch robotników do naprawy torów. Spali za darmo w wagonach.
+
 W osiemdziesiątym roku w gospodarce uspołecznionej, czyli państwowej i spółdzielczej, pracowało dwa tysiące dziewięćdziesiąt osiem osób. Osiem lat później dwa tysiące siedemset osiemdziesiąt jeden, z tego ponad połowa w przemyśle. Kobiet było wśród nich niewiele, sześćset sześćdziesiąt jeden. W dziewięćdziesiątym roku pracę w mieście miało już tylko tysiąc pięćset siedemdziesiąt siedem osób.
 
 Gminna Spółdzielnia radziła sobie dobrze jeszcze pod koniec lat osiemdziesiątych. W lipcu osiemdziesiątego siódmego roku skończyła czterdzieści lat i dostała nagrodę za pierwsze miejsce w Polsce w konkursie „Mistrz Gospodarności”. Śpiewały „Pomorzanki”, wystąpiły dzieci ze szkolnej spółdzielni w Krzemieniewie, a na stołach, jak zapisała gazeta, były stosy sałatek i góry kiełbasy. Rok później spółdzielnia wygrała znowu.
 
-_Źródła 33, 102, 319, 539, 540._
+_Źródła 33, 102, 319, 539, 540, 647._
 
-### 83. Pola w granicach miasta (1945–1975)
+### 84. „Klubowa” i klakson do poloneza (1971–1989)
+
+Latem tysiąc dziewięćset siedemdziesiątego drugiego roku reporterzy sprawdzali, jak karmi się turystów w okolicy. W Człuchowie narzekali na nieświeże potrawy i bufetową bez fartucha. W Czarnem już z daleka zobaczyli olbrzymi napis „Klubowa”. W środku było czarno i czerwono, jedzenie przynoszono szybko, a w książce życzeń znaleźli same pochwały. Ktoś z Gdańska napisał, że obsługa jest fenomenalna.
+
+Restauracja należała do gminnej spółdzielni i miała wtedy rok. Spółdzielnia rosła. Szesnaście lat później miała trzydzieści osiem sklepów i kiosków, piekarnię, masarnię i dwustu pięćdziesięciu ludzi. Uznano ją za najlepszą w kraju, a takich spółdzielni było tysiąc dziewięćset. Jej prezes zdradził, na czym to polega. Kierownik sklepu sam jechał po towar, bo najlepiej wiedział, o co pytają klienci. Po ubrania do Łodzi, po porcelanę do Chodzieży, po wykładzinę do Zielonej Góry. Kto więcej sprzedał, więcej zarobił.
+
+W Czarnem można było kupić także części do samochodu. Takiego sklepu nie było w kilku sąsiednich gminach, więc klienci przyjeżdżali nawet z województwa bydgoskiego.
+
+A kto pod koniec lat osiemdziesiątych zatrąbił w nowym polonezie albo dużym fiacie, używał klaksonu z Czarnego. Robiła je dawna Spółdzielnia Kółek Rolniczych, według gazety jako jedyna w Polsce. Zaczęło się od kłopotu. Rolnicy woleli sami naprawiać przyczepy i hale stały puste. Prezes Władysław Sowirka poszukał więc zleceń w bydgoskiej fabryce „Belma”. Pracę znalazło pięćdziesiąt kobiet. Obok, z resorów rozebranych wagonów, robiono lemiesze do pługów. Wychodziło ich dwadzieścia tysięcy rocznie.
+
+_Źródła 615, 614, 617, 618, 619._
+
+### 85. Pola w granicach miasta (1945–1975)
 
 Po wojnie część mieszkańców Czarnego żyła z ziemi. Piętnastego września tysiąc dziewięćset czterdziestego piątego roku powołano komitet, który miał dopilnować jesiennych siewów. Na jego czele stał burmistrz. Naliczono trzysta pięćdziesiąt sześć hektarów pól, trzydzieści koni i trzy siewniki. Według Wiktora Zybajły ziarno na siew dały stacjonujące w mieście oddziały Armii Czerwonej.
 
@@ -1470,11 +1512,13 @@ Zybajło przepisał też z dokumentów stan z października. Koni było trzydzie
 
 W pięćdziesiątym drugim roku miejska rada założyła spółdzielnię produkcyjną, czyli wspólne gospodarstwo wzorowane na radzieckim kołchozie. Istniała kilka lat. Po październiku pięćdziesiątego szóstego roku ją rozwiązano, a w następnym roku powstało kółko rolnicze. W sześćdziesiątym drugim roku miało trzy traktory, dwie snopowiązałki i dwie młocarnie.
 
+„Łąka jest matką gleby”, powiedział reporterowi rolnik Wojciech Kępa. Był maj tysiąc dziewięćset sześćdziesiątego piątego roku. W Czarnem rozsypywano kretowiska, wożono na łąki torf z obornikiem i czyszczono rowy. Kępa miał pięć krów i od każdej ponad cztery tysiące litrów mleka rocznie. Kółko rolnicze dzieliło pastwisko na sześć części, żeby trawa zdążyła odrosnąć. Za wypas dorosłej sztuki gospodarz płacił trzysta złotych.
+
 Gospodarstwa były małe. W sześćdziesiątym piątym roku sto czterdzieści jeden miało najwyżej dwa hektary, a tylko dziewięć więcej niż dziesięć. W siedemdziesiątym piątym roku założono Spółdzielnię Kółek Rolniczych. Wynajmowała maszyny i uprawiała ziemię należącą do Państwowego Funduszu Ziemi.
 
-_Źródła 33, 102._
+_Źródła 33, 102, 645._
 
-### 84. Burmistrzowie, przewodniczący i naczelnicy (1945–1988)
+### 86. Burmistrzowie, przewodniczący i naczelnicy (1945–1988)
 
 W tysiąc dziewięćset czterdziestym piątym roku burmistrzami byli kolejno Litz, Juściński i Grudziński. Mówiliśmy już o nich. W styczniu następnego roku Henryk Juściński wrócił na urząd. Dwudziestego trzeciego listopada burmistrzem został Władysław Kwieciński. To on ostatecznie przejął miasto od wojsk radzieckich.
 
@@ -1488,7 +1532,23 @@ Rady przez całe lata zajmowały się tymi samymi sprawami. Brakowało mieszkań
 
 _Źródła 102._
 
-### 85. Telefony w 1954 roku (1954)
+### 87. Beczka, bosaki i mercedes (1945–2008)
+
+Latem czterdziestego piątego roku w Czarnem paliło się często. Szabrownicy wynosili z pustych domów, co się dało, a potem podkładali ogień, żeby zatrzeć ślady. Gasił je oddział z konnym wozem, beczką, bosakami i szpadlami.
+
+Strażacy podają nawet dzień, w którym powstała ich jednostka. Dwunastego sierpnia burmistrz Leopold Grudziński wydał dekret. Inne zapisy mówią o wrześniu tego samego roku. A w maju tysiąc dziewięćset sześćdziesiątego szóstego roku, kiedy mieszkańcy ufundowali straży sztandar, gazeta napisała, że zorganizowano ją dopiero w pięćdziesiątym pierwszym. Miała wtedy dwudziestu czterech ludzi i świeżo założoną drużynę w szkole. Może chodziło o nowy początek po przerwie. To tylko domysł.
+
+Dobrze zapamiętano też pożar składu drewna pod lasem. Stosy miały pięć, sześć metrów wysokości. Paliły się kilka dni, a akcją dowodził komendant z województwa.
+
+W dwa tysiące drugim roku strażacy walczyli także z wodą. W lutym wylała Czernica. Zagrożone były oczyszczalnia i budynki. Zatrzymali ją przed miastem i skierowali na łąki. Pół roku wcześniej pojechali do Gdańska, bo tam też była powódź. Przez trzy dni i trzy noce układali worki z piaskiem, razem dwa tysiące. Były też zwykłe wezwania, choćby do gniazd szerszeni. Do listopada zebrało się pięćdziesiąt pięć wyjazdów.
+
+Na sześćdziesiąte urodziny, w dwa tysiące piątym roku, prezes Benedykt Lipski doliczył się ponad czterystu ludzi, którzy przeszli przez jednostkę. Nazwisk nie wymienił, bo lista byłaby za długa. Mszę odprawił biskup Kazimierz Nycz. Potem wsie z całej gminy ścigały się na hulajnogach i wieszały pranie na czas. Wygrało Nadziejewo.
+
+W styczniu dwa tysiące ósmego roku do remizy miał wjechać nowy mercedes. Kosztował pół miliona złotych. Sześć tysięcy dołożyli strażacy.
+
+_Źródła 600, 601, 602, 603._
+
+### 88. Telefony w 1954 roku (1954)
 
 W spisie telefonów na tysiąc dziewięćset pięćdziesiąty czwarty rok Czarne zajmuje większą część jednej kolumny. Najwyższy numer to pięćdziesiąt dwa. Spis mówi tylko, kto miał telefon. Sklep albo warsztat bez aparatu nie trafił na listę, choć mógł działać.
 
@@ -1502,7 +1562,7 @@ Z centrali w Czarnem korzystały też wsie. Pod miejskim nagłówkiem zapisano s
 
 _Źródła 312, 102._
 
-### 86. Kury przy Dworcowej (1962–1969)
+### 89. Kury przy Dworcowej (1962–1969)
 
 W październiku tysiąc dziewięćset sześćdziesiątego siódmego roku powiat zajął się kurami. Zakazał trzymania drobiu i zwierząt futerkowych w środku Czarnego. Zakaz objął Dworcową, Kolejową, Kościuszki, Młyńską, Moniuszki, Ogrodową, Zamkową i plac Wolności. Wszystkie wcześniejsze zezwolenia na hodowlę w tej strefie unieważniono. Na likwidację hodowli drobiu i zwierząt gospodarskich dano trzydzieści dni.
 
@@ -1516,9 +1576,11 @@ Od stycznia sześćdziesiątego siódmego roku miejska rada miała też prowadzi
 
 _Źródła 244, 245, 240, 241, 242, 243._
 
-### 87. Bloki, wodociąg i kolejka po mieszkanie (1945–1992)
+### 90. Bloki, wodociąg i kolejka po mieszkanie (1945–1992)
 
 Polskie władze przejęły miasto zniszczone mniej więcej w czterdziestu procentach. Nie było wodociągu ani kanalizacji. Najpierw zabezpieczano i naprawiano domy, które wymagały niewiele pracy, a ruiny rozbierano. Cegły i siedem i pół tysiąca dachówek sprzedano i wywieziono. W tysiąc dziewięćset pięćdziesiątym roku w Czarnem było dwieście pięćdziesiąt pięć mieszkań. Po dwudziestu latach już tysiąc dwadzieścia siedem.
+
+Żadne miasto w województwie koszalińskim nie rosło wtedy szybciej. W sierpniu tysiąc dziewięćset sześćdziesiątego piątego roku gazeta policzyła, że w czternaście lat ludzi w Czarnem przybyło o trzysta dziewięćdziesiąt procent. Zniszczony wojną Kołobrzeg był dopiero drugi, Koszalin trzeci.
 
 W sześćdziesiątym roku jedynym udogodnieniem w domach był prąd. W sześćdziesiątym piątym rada zabiegała o wodociąg i kanalizację. Bez nich trudno było budować bloki. Władze województwa w Koszalinie tych starań nie poparły. W siedemdziesiątym roku cała sieć kanalizacyjna miała niecałe półtora kilometra. Z dwudziestu jeden kilometrów jezdni ulepszoną nawierzchnię miały niecałe cztery.
 
@@ -1530,9 +1592,9 @@ Po mieszkanie w bloku czekało się latami. Najpierw mieszkańcy Czarnego zapisy
 
 Budowę oczyszczalni ścieków zaczęto w osiemdziesiątym szóstym roku. Równocześnie przygotowywano działki pod domy na Zatorzu. Mimo nowych bloków, z trzystu siedemdziesięciu jeden budynków, które naliczono w grudniu osiemdziesiątego ósmego roku, dwieście pięćdziesiąt pięć pochodziło jeszcze sprzed końca wojny.
 
-_Źródła 102, 311._
+_Źródła 102, 311, 644._
 
-### 88. Pierwsze mieszkanki pałacu (1958–2010)
+### 91. Pierwsze mieszkanki pałacu (1958–2010)
 
 W czwartek dwudziestego pierwszego sierpnia tysiąc dziewięćset pięćdziesiątego ósmego roku w pałacu na wzgórzu zamkowym zaczęły pracę siostry franciszkanki. Dom miał w niedługim czasie przyjąć pierwsze mieszkanki. Najpierw trzeba było go posprzątać.
 
@@ -1542,6 +1604,8 @@ Latem tysiąc dziewięćset pięćdziesiątego roku w pałacu mieszkały dzieci 
 
 Po trzech miesiącach pracy sióstr pałac nadawał się już do zamieszkania. Najpierw znalazły się tutaj emerytki. Ich pobyt okazał się krótki. Pod koniec stycznia następnego roku przyjechały kobiety z niepełnosprawnością intelektualną. Wkrótce, dwudziestego pierwszego lutego, zamek w Czarnem objęto wpisem do rejestru zabytków. Dzień wcześniej wpisano do niego miejscowy kościół. W ogłoszeniu konserwator wyliczył, co z zamku zostało. Części murów, jedna baszta, resztki drugiej i fosa. Uznał je za rzadki przykład gotyckiej budowli obronnej z piętnastego wieku. W kościele ochroną objęto także wyposażenie, między innymi ołtarz, ambonę i chrzcielnicę.
 
+W czerwcu tysiąc dziewięćset siedemdziesiątego drugiego roku zajrzał tu reporter. Wokół pałacu kwitły tulipany i róże. Kobiety zamiatały alejki i czyściły krowy szczotką. W szafach leżały obrusy i szale ich roboty. Dyrektor Antoni Studziński tłumaczył, że najważniejsza jest cierpliwość. Kiedy ktoś przyjeżdżał, podbiegały do niego i ściskały mu ręce. Nie było ważne, do kogo przyjechał.
+
 Zmiany w działalności odnotowuje sam dom. Pod datą dwudziestego piątego sierpnia dwa tysiące dziesiątego roku zapisano, że powiat określił jego przeznaczenie dla osób przewlekle psychicznie chorych.
 
 Pałac jest na dawnych pocztówkach i dziś też można go fotografować. Warto przy tym pamiętać, że za oknami są czyjeś pokoje.
@@ -1550,9 +1614,11 @@ W maju tysiąc dziewięćset osiemdziesiątego dziewiątego roku przyjechała tu
 
 Siedem lat wcześniej dyrektor pierwszy raz wysłał mieszkanki na wycieczkę, do Krakowa. Wszyscy się bali. Potem wyjazdy stały się nagrodą, na którą się czekało. W historii domu tylko raz zdarzyło się, że rodzina zabrała chorą z powrotem.
 
-_Źródła 37, 3, 239, 340, 538._
+Najtrudniejsze były święta. Tylko kilka rodzin pamiętało o swoich chorych. Dyrektor Włodzimierz Foryszewski wprowadził więc zwyczaj, że pracownicy zabierali część kobiet na święta do własnych domów. Pod koniec osiemdziesiątego ósmego roku obok pałacu otwarto nowy, jasny budynek. Zaczęło się od strachu. W Górnej Grupie palił się podobny dom i w Czarnem pomyślano o starym, ciasnym pałacu.
 
-### 89. Ośrodek zdrowia i przedszkole (1945–1993)
+_Źródła 37, 3, 239, 340, 538, 662, 663._
+
+### 92. Ośrodek zdrowia i przedszkole (1945–1993)
 
 Latem tysiąc dziewięćset czterdziestego piątego roku wśród niemieckich mieszkańców Czarnego panowały tyfus i błonica. Brakowało żywności i leków. W mieście był tymczasowy szpital, ale z braku pieniędzy go zamknięto. Potem leczyli lekarze przyjmujący prywatnie.
 
@@ -1566,9 +1632,9 @@ Miejsc brakowało jeszcze długo. W sześćdziesiątym piątym roku było ich sz
 
 _Źródła 102, 35, 312._
 
-### 90. Ile znaczy liczba na kamieniu (1946–2022)
+### 93. Ile znaczy liczba na kamieniu (1946–2022)
 
-W październiku tysiąc dziewięćset sześćdziesiątego ósmego roku czytelnicy gazety w Trieście dowiedzieli się o lesie pod Czarnem. Polska komisja badająca zbrodnie nazistowskie ogłosiła, że znalazła w nim masowe groby z czasów wojny. Naliczono w nich ponad czterdzieści tysięcy ciał. Blaszek z numerami nie znaleziono. Miejsce wskazał rolnik Antoni Rudziński. W czasie wojny pracował w pobliżu jako robotnik przymusowy. Widział, jak grupy ludzi wchodzą pod strażą do lasu i nie wracają. Widział też ciężarówki z ciałami.
+W październiku tysiąc dziewięćset sześćdziesiątego ósmego roku czytelnicy gazety w Trieście dowiedzieli się o lesie pod Czarnem. Polska komisja badająca zbrodnie nazistowskie ogłosiła, że znalazła w nim masowe groby z czasów wojny. Naliczono w nich ponad czterdzieści tysięcy ciał. Blaszek z numerami, jak podała gazeta, nie znaleziono. Miejsce wskazał rolnik Antoni Rudziński. W czasie wojny pracował w pobliżu jako robotnik przymusowy. Widział, jak grupy ludzi wchodzą pod strażą do lasu i nie wracają. Widział też ciężarówki z ciałami.
 
 Komisja chciała też wyjaśnić, dlaczego nikt dotąd nie zawiadomił władz, skoro w okolicy mówiono o grobach od ponad dwudziestu lat. Wielu ludzi, tłumaczono gazecie, nie wiedziało, do kogo z tym pójść. Trudno w to uwierzyć. Już w sierpniu tysiąc dziewięćset czterdziestego szóstego roku mieszkańcy zebrali się na wiecu nad mogiłami pomordowanych w stalagu. W Czarnem o nich pamiętano.
 
@@ -1582,7 +1648,25 @@ Nie znaczy to, że cmentarz jest pusty. Szukano obok niego. Niepewna jest liczba
 
 _Źródła 133, 134, 135, 136, 98, 100, 102._
 
-### 91. Za bramą dawnego terenu wojskowego (Od 1946 roku)
+### 94. Cztery złote na pomnik (1965–2008)
+
+Zimą tysiąc dziewięćset sześćdziesiątego dziewiątego roku Mieczysława Ślebodę z Polanowa poprosiła o pieniądze córka. Chodziło o cztery złote na pomnik w Czarnem. Ojciec znał to miejsce. Był tam jeńcem numer dwanaście tysięcy osiemset szesnaście. Dał dwadzieścia złotych i napisał o tym do gazety. Kolegów z pięćdziesiątego pułku, którzy siedzieli z nim w obozie, poprosił o wpłatę po pięćdziesiąt.
+
+O cmentarzu pisano w prasie już cztery lata wcześniej. Zrobiono wtedy próbny wykop. Zmarli leżeli warstwami, wrzuceni byle jak. Na mogiłach ktoś poukładał małe betonowe tablice z nazwiskami, które wyglądały na jugosłowiańskie. Wcześniej ktoś inny zrobił z nich krawężnik. Potem komisja z Koszalina wezwała przez gazetę dawnych jeńców, żeby się zgłaszali i opowiadali. Mimo to przez ponad rok nie umiano znaleźć wspólnych grobów.
+
+Znalazł je Antoni Rudziński. Chodził po młodym lesie z metalowym prętem i wbijał go w ziemię. Tam, gdzie kiedyś kopano, pręt wchodził lekko. Dwudziestego września sześćdziesiątego ósmego roku otwarto pierwszy grób. Reporter patrzył, jak robotnicy podają sobie skórzaną sakiewkę. Rozsypywała się w rękach. Były w niej włoskie liry, niemieckie fenigi i kilka przedwojennych polskich groszy. W jednej z czaszek robotnik znalazł kawałek metalu. Reporter był pewien, że to blaszka z numerem jeńca. Lekarz sądowy z Poznania powiedział, że leżą tu przede wszystkim młodzi mężczyźni, pochowani bez ubrań.
+
+Sześć tygodni później dwie klasy liceum z Koszalina wróciły z wycieczki do Czarnego i obiecały cztery tysiące złotych na pomnik. Po nich wpłacali inni. Szkoła w Rzeczycy dała tysiąc trzysta czterdzieści pięć złotych, a najwięcej, ponad sześć tysięcy, spółdzielnia kominiarzy ze Szczecinka. Na początku lutego było już ponad sto tysięcy. Miasto poprosiło wtedy o coś jeszcze. Skoro ma powstać pomnik, niech powstanie i szkoła zawodowa, bo młodzi muszą dojeżdżać po naukę gdzie indziej. W maju gazeta napisała, że budowa niedługo się zacznie. O budowie takiej szkoły w tamtych latach nic nie znaleźliśmy. Szkołę ponadgimnazjalną Czarne dostało dopiero w dwa tysiące szóstym roku.
+
+Dziewiątego maja sześćdziesiątego dziewiątego roku nad grobami stanęli harcerze z całego powiatu. Złożyli przyrzeczenie, a wieczorem na rynku zapłonęło ognisko. Dokładnie dwa lata później odsłonięto pomnik. Zrobił to Sebastian Kubow, dawny jeniec tego obozu.
+
+Czternaście lat po odsłonięciu przyjechała tu Walentyna Winogradowa spod Kalinina. Ojca widziała ostatni raz, kiedy miała dwanaście lat. Długo nic o nim nie wiedziała. W końcu Czerwony Krzyż ustalił, że trafił ranny do Hammerstein i tu zginął. W mieście nie było hotelu, więc przyjęli ją do siebie Irena i Karol Niwińscy. Została tydzień. Codziennie chodziła na cmentarz.
+
+W dwa tysiące ósmym roku kilkoro mieszkańców postawiło przy pomniku tablice ze zdjęciami i opisem obozu. Napisali je także po angielsku, rosyjsku, francusku i niemiecku, bo wciąż przyjeżdżały tu rodziny jeńców. Marek Mozol, jeden z nich, mówił, że wielu sąsiadów kojarzyło to miejsce tylko z pomnikiem i z grzybami.
+
+_Źródła 596, 586, 587, 589, 590, 591, 592, 597, 598, 593, 599, 595._
+
+### 95. Za bramą dawnego terenu wojskowego (Od 1946 roku)
 
 Do koszar po wojskach radzieckich polskie wojsko przyszło jesienią tysiąc dziewięćset czterdziestego szóstego roku. Które to były oddziały, Stefan Żurawski nie pisze. Z nazwy znamy późniejszy dwudziesty ósmy Pułk Czołgów Średnich. Jego akta w archiwum Instytutu Pamięci Narodowej opisano latami tysiąc dziewięćset pięćdziesiąt jeden do tysiąc dziewięćset dziewięćdziesiąt.
 
@@ -1604,7 +1688,7 @@ Dziewiątego czerwca tysiąc dziewięćset dziewięćdziesiątego drugiego roku 
 
 _Źródła 38, 6, 3, 265, 266, 273, 54, 102, 313, 333, 535._
 
-### 92. Ćwiczenia, których nie było (Listopad 1982 – luty 1983)
+### 96. Ćwiczenia, których nie było (Listopad 1982 – luty 1983)
 
 W Czarnem zamykano ludzi nie tylko w więzieniu. Przez trzy miesiące trzymano ich także w koszarach. Był listopad tysiąc dziewięćset osiemdziesiątego drugiego roku. Stan wojenny trwał już blisko rok. Pod bramę dwudziestego ósmego Pułku Czołgów zjechali mężczyźni między innymi z Lublina, Białegostoku, Warszawy i Kielc. Mieli w ręku wezwania na trzymiesięczne ćwiczenia wojskowe. Jeden z nich bał się, że wcielą go do ZOMO, czyli oddziałów milicji używanych do rozpędzania demonstracji. Odetchnął, gdy zobaczył, że przyjechali sami związkowcy.
 
@@ -1620,7 +1704,7 @@ Kadra pułku, czytamy w opracowaniu o tych obozach, nie była im niechętna. Wyk
 
 _Źródła 137, 138, 139._
 
-### 93. Pięćdziesiąt złotych za godzinę (1985–2004)
+### 97. Pięćdziesiąt złotych za godzinę (1985–2004)
 
 We wrześniu tysiąc dziewięćset osiemdziesiątego piątego roku jedno z przedsiębiorstw w Czarnem ogłosiło w Głosie Pomorza, że szuka palaczy kotłów centralnego ogrzewania. Praca była zmianowa i wymagała uprawnień.
 
@@ -1638,7 +1722,7 @@ _Źródła 41, 42, 52, 536._
 
 ## VII. Grudzień za murami
 
-### 94. W oczekiwaniu na wiadomości (Czerwiec – 7 grudnia 1989)
+### 98. W oczekiwaniu na wiadomości (Czerwiec – 7 grudnia 1989)
 
 W czwartek siódmego grudnia tysiąc dziewięćset osiemdziesiątego dziewiątego roku w Zakładzie Karnym w Czarnem zaczął się bunt. Więźniowie czekali tego dnia na wiadomości z Warszawy.
 
@@ -1656,7 +1740,7 @@ W Czarnem czekano w bezruchu już od trzech tygodni. Od siedemnastego listopada,
 
 _Źródła 43, 48, 47, 49, 104, 541._
 
-### 95. Trzy dni w Czarnem (7–9 grudnia 1989)
+### 99. Trzy dni w Czarnem (7–9 grudnia 1989)
 
 W zakładzie przebywało około półtora tysiąca osób. Kiedy mówimy, że więźniowie przejęli kontrolę nad budynkami, łatwo pomyśleć o całym tym tłumie jak o jednej grupie. Tymczasem w zbiorowości, w której jedni wyłamywali drzwi, inni musieli się zastanawiać, gdzie przed nimi uciec. Po wycofaniu się funkcjonariuszy z zajętej części zakładu ludzie zagrożeni przez współwięźniów zostali z nimi wewnątrz murów.
 
@@ -1672,7 +1756,7 @@ W opracowaniu Natalii Stankowskiej dotyczącym więziennictwa w latach przemian 
 
 _Źródła 48, 44, 46, 50, 105, 109, 110._
 
-### 96. Cztery, siedem, sześć (Grudzień 1989 – grudzień 1990)
+### 100. Cztery, siedem, sześć (Grudzień 1989 – grudzień 1990)
 
 W sobotę dziewiątego grudnia tysiąc dziewięćset osiemdziesiątego dziewiątego roku, jeszcze przed szturmem na zbuntowane więzienie, który zaczął się po jedenastej, w kioskach leżał Głos Pomorza z wiadomością o czterech ofiarach śmiertelnych. W poniedziałek ta sama gazeta pisała o siedmiu zabitych. We wtorek o sześciu. W piątek podała prawdopodobne wyjaśnienie. Różne grupy natknęły się na te same zwłoki i przez radio wyszły z tego trzy ofiary zamiast jednej. Liczba sześciu zabitych już się potem nie zmieniła.
 
@@ -1686,7 +1770,7 @@ Do aktu oskarżenia za te strzały nie doszło. Dwudziestego trzeciego grudnia t
 
 _Źródła 104, 105, 106, 44, 107, 108, 110, 48._
 
-### 97. 2507 świadków (1993–2005)
+### 101. 2507 świadków (1993–2005)
 
 Osobna sprawa dotyczyła tego, co działo się w grudniu tysiąc dziewięćset osiemdziesiątego dziewiątego roku, kiedy bunt w więzieniu był już stłumiony. Więźniów bito na terenie zakładu i podczas przewożenia do innych więzień. Nazywało się to ścieżką zdrowia. Człowiek musiał przejść między dwoma szeregami funkcjonariuszy z pałkami. Dwudziestego drugiego marca tysiąc dziewięćset dziewięćdziesiątego trzeciego roku do sądu w Człuchowie wpłynął akt oskarżenia przeciwko czterdziestu czterem funkcjonariuszom Służby Więziennej.
 
@@ -1700,7 +1784,7 @@ Czwartego stycznia dwa tysiące piątego roku sąd umorzył sprawę ostatnich pi
 
 _Źródła 111, 112, 114, 115, 113, 45._
 
-### 98. Kto stał za kamerą (1989–2026)
+### 102. Kto stał za kamerą (1989–2026)
 
 W piątek piętnastego grudnia tysiąc dziewięćset osiemdziesiątego dziewiątego roku, niecały tydzień po zakończeniu buntu, Głos Pomorza wydrukował na trzeciej stronie kalendarium dramatu. Podpisał je Ireneusz Wojtkiewicz. Na sąsiedniej stronie gazeta informowała o postępowaniu. Można już było pytać ludzi, którzy właśnie wrócili z zakładu, i zbierać pierwsze wiadomości ze szpitali. Na wyniki śledztw było za wcześnie.
 
@@ -1714,9 +1798,25 @@ W dwa tysiące czternastym roku w Polskim Radiu o swoim filmie dokumentalnym By�
 
 _Źródła 44, 45, 50, 49, 116._
 
+### 103. Kogut na scenie (1966–2010)
+
+We wrześniu dwa tysiące trzeciego roku w więzieniu w Czarnem wystąpił kogut. Pożyczył go od sąsiada wychowawca, Marian Zemler. Bał się, że ptak zacznie piać i machać skrzydłami. Kogut stał jednak spokojnie, jakby grał od lat. Na widowni siedzieli też uczniowie i mieszkanki domu pomocy.
+
+Teatr działał tu od kilku lat. Zaczęło się od pantomimy, potem była sztuka o narkotykach, potem „Nasz dom”. Autorem i reżyserem był jeden z osadzonych. Reporterowi opowiadał, że kiedyś napisał sześć powieści, bo zachwycił go średnik. Próby odbywały się we wtorki i piątki. W niedzielę na tej samej scenie stawał ołtarz. W październiku dwa tysiące drugiego roku przyjechał Wojciech Siemion i po swoim występie rozmawiał z więziennymi aktorami.
+
+Wcześniej z zakładu wychodziły rzeczy z metalu. W grudniu sześćdziesiątego szóstego roku otwarto warsztaty i zaczęto w nich robić gwoździe, kolce i drut kolczasty. W szczytowych latach pracowało tam ponad ośmiuset ludzi. Po dziewięćdziesiątym roku drut się nie sprzedawał i warsztaty zamieniono w drukarnię. Więźniowie drukowali książki i formularze, także te, których używają sądy, policja i prokuratura.
+
+Osobno uczyły się psy. Od siedemdziesiątego dziewiątego roku szkolono je w Czarnem dla wszystkich polskich więzień. Najpierw miały wyczuwać broń, materiały wybuchowe i bimber. Dwadzieścia parę lat później ważniejsze od bimbru były narkotyki.
+
+Po buncie z osiemdziesiątego dziewiątego roku zostały dwa zniszczone pawilony. Dopiero w dwa tysiące pierwszym roku na ich miejscu stanął nowy, z metalowych kontenerów. Wzór wzięto z Anglii i Niemiec. Budowali go sami więźniowie, a w mieście mówiono, że powstaje polskie Alcatraz. Siedem lat później do zakładu przyjechali posłowie. Według gazety nigdy wcześniej komisja Sejmu nie obradowała w więzieniu.
+
+W lipcu dwa tysiące dziewiątego roku pod mur zjechali ludzie z farbą w puszkach. Zaprosił ich Paweł Kopczak z Czarnego i dostał na to zgodę dyrekcji. Dał im jeden temat, wolność. Następnego lata przyjechało już około dziewięćdziesięciu osób. Zużyli siedemset puszek i pomalowali czterysta metrów muru. Obok, na warsztatach, malowało sześćdziesięcioro dzieci.
+
+_Źródła 609, 608, 610, 604, 605, 606, 607, 612, 613._
+
 ## VIII. Powrót na przejazd
 
-### 99. Kto zostaje w mieście (1994–2025)
+### 104. Kto zostaje w mieście (1994–2025)
 
 Przez pierwsze powojenne dziesięciolecia szkoła przy Parkowej coraz szczelniej wypełniała się uczniami. Potem ograniczano działalność dużych zakładów i zmieniała się wielkość garnizonu. Od tego, czy ludzie znajdą pracę na miejscu, mogło zależeć, gdzie dawni uczniowie poślą do szkoły własne dzieci.
 
@@ -1728,27 +1828,31 @@ We wrześniu dwa tysiące dwudziestego piątego roku szkoła świętowała osiem
 
 W wydanym przez gminę folderze znajdujemy pod rokiem dwa tysiące siódmym sześć tysięcy dwustu pięćdziesięciu mieszkańców miasta. Razem z wsiami gmina liczyła według tego wydawnictwa dziewięć tysięcy siedemset pięćdziesiąt osób. Tę samą liczbę strategia gminy podaje już na pierwszy grudnia dwa tysiące trzeciego roku, więc folder najpewniej powtórzył starsze dane. Wojsko nadal było częścią miejscowego życia. We wrześniu dwa tysiące dwudziestego czwartego roku na zdjęciach z Czarnego można zobaczyć uroczystość pięćdziesiątego drugiego Batalionu Remontowego Ziemi Człuchowskiej. Święto jednostki wiąże się z rocznicą nadania jej sztandaru.
 
+Dwadzieścia lat wcześniej, w czerwcu dwa tysiące czwartego roku, siedemnastu żołnierzy tego batalionu żegnano przed wyjazdem do Iraku. Mieli zostać tam pół roku i naprawiać sprzęt, tak jak w Czarnem. Dowódca mówił, że każdy sam zdecydował, czy jedzie.
+
 Spis powszechny z marca dwa tysiące jedenastego roku naliczył w mieście sześć tysięcy osiemdziesiąt dziewięć osób. Kobiet było o dwieście czterdzieści trzy więcej niż mężczyzn. Potem możemy śledzić meldunki, które liczą co innego niż spis. Na początku dwa tysiące osiemnastego roku w mieście było zameldowanych pięć tysięcy ośmiuset czterdziestu mieszkańców.
 
 Najnowsze pełne roczne zestawienie, które mamy przed sobą, też dotyczy meldunków. Na początku dwa tysiące dwudziestego piątego roku przy nazwie miasta widnieje pięć tysięcy dwieście dwadzieścia pięć osób. Pod koniec grudnia pięć tysięcy sto trzydzieści jeden. W ciągu roku ubyły w bilansie dziewięćdziesiąt cztery osoby. Poza granicami miasta, w pozostałej części gminy, ubyły sześćdziesiąt dwie.
 
 Liczb z różnych lat nie da się prosto porównać. Pruski rachmistrz w grudniu tysiąc osiemset osiemdziesiątego piątego roku ustalał, kogo zastał na miejscu. Współczesny urząd podaje nam, kto był tu zameldowany na stałe lub czasowo. Ktoś może w dalszym ciągu mieć adres w Czarnem, a od poniedziałku do piątku mieszkać w innym mieście.
 
-_Źródła 6, 3, 53, 54, 265, 266, 267, 268, 269, 270, 271, 272._
+_Źródła 6, 3, 53, 54, 265, 266, 267, 268, 269, 270, 271, 272, 658._
 
-### 100. Prośba o jedną minutę (2016–2019)
+### 105. Prośba o jedną minutę (2016–2019)
 
 Czego chcieli mieszkańcy? W lutym dwa tysiące szesnastego roku rada przyjęła strategię na lata do dwa tysiące dwudziestego drugiego. Przedtem zapytano o zdanie trzysta osób z całej gminy. Z siedmiu zamierzeń najwyżej oceniły przejęcie i zagospodarowanie budynku dworca. Dostało średnio cztery i czterdzieści dwie setne w pięciostopniowej skali. W tym samym dokumencie wśród zagrożeń zapisano likwidację kolejnych pociągów pasażerskich.
 
 Pytani poparli też utworzenie żłobka, bo w gminie nie było żadnego. Rada uchwaliła go w grudniu tego samego roku. Od lutego dwa tysiące siedemnastego roku istniał jako gminna jednostka przy ulicy Świerczewskiego. Kiedy przyjęto pierwsze dzieci, nie wiemy.
 
+Generał Świerczewski, przy którego ulicy powstał żłobek, mógł stracić ją już w dwa tysiące trzecim roku. Zabiegał o to Włodzimierz Foryszewski. Miał pismo z Instytutu Pamięci Narodowej i mówił o generale ostro, że to bandyta. Mieszkańcy osiedla woleli jednak zostać przy starych nazwach. Gazeta przypuszczała, że bali się kosztów wymiany dowodów. Rada wniosek odrzuciła.
+
 W lutym dwa tysiące dziewiętnastego roku burmistrz poprosił wojewodę o pomoc w sprawie jednej minuty. Pociąg „Bory Tucholskie” z Gdyni do Piły miał przez około trzy miesiące jeździć objazdem przez Czarne. Chodziło o to, żeby zatrzymał się tu i w Człuchowie. Burmistrz pisał o uczniach, o studentach i o chorych, którzy jeżdżą do szpitali w Gdańsku. Miał nadzieję, że pociąg zostanie na tej trasie na stałe.
 
 Odpowiedzi wojewody nie znamy. Nie wiemy też, czy pociąg się zatrzymywał ani co stało się z budynkiem dworca.
 
-_Źródła 266, 275, 274._
+_Źródła 266, 275, 274, 627._
 
-### 101. Sześćset lat i telefon na korbkę (1995–2026)
+### 106. Sześćset lat i telefon na korbkę (1995–2026)
 
 W czerwcu tysiąc dziewięćset dziewięćdziesiątego piątego roku miasto obchodziło sześćsetne urodziny. Odnowiono elewacje, pomalowano krawężniki. Przyjechał marszałek Sejmu Józef Zych i dostał honorowe obywatelstwo. Strażacy odebrali nowy sztandar. W pałacu, w którym mieści się dom pomocy, historycy wygłosili referaty. Takiej widowni, zapewniała gazeta, w amfiteatrze nigdy dotąd nie było. Na koniec strzelały sztuczne ognie.
 
@@ -1770,7 +1874,35 @@ W jubileuszowej gazetce ktoś zauważył z żalem, że miasto nie doczekało si�
 
 _Źródła 140, 102, 141, 142, 250, 251, 252, 256, 265, 54._
 
-### 102. Po podniesieniu szlabanu (Do 21 grudnia 2026)
+### 107. Goście z Langlingen (1998–2010)
+
+W czerwcu dwa tysiące pierwszego roku Czarne obchodziło sześćset szóste urodziny. Ulicami szły orkiestry, człuchowscy rycerze walczyli na cepy, śpiewały „Pomorzanki”. Na widowni siedzieli goście z Langlingen, niemieckiej gminy, z którą Czarne podpisało umowę w marcu dziewięćdziesiątego ósmego roku. Przy jednym ze stolików Wiktor Zybajło podpisywał swoją książkę o dziejach miasta i gminy.
+
+Rok później układano plany. Do Langlingen mieli pojechać młodzi strażacy, a „Pomorzanki” na tamtejsze dożynki. Niemców chciano zabrać na spływ kajakami po Czernicy. Wędkarze z Langlingen uczyli się nad Czernicą łowić na muchę. Edward Jankowski, który w dwa tysiące piątym roku prowadził w krajowych zawodach w łowieniu na muchę, był ich nauczycielem. Złowili kilka ładnych lipieni. W mieście każdą rybę trzeba było wypuścić z powrotem do rzeki.
+
+W tym samym roku powstało w Czarnem Strzeleckie Bractwo Kurkowe. Takie bractwa istniały w miastach od średniowiecza. Należeli do niego nauczyciele i przedsiębiorcy, a hetmanem był zastępca dyrektora więzienia. We wrześniu dwa tysiące siódmego roku wybierali króla. Trzeba było zestrzelić drewnianego kura. Trzymał się długo, dopiero w dziewiątej kolejce strącił go Manfred Ruckemann. Przed kościołem strzeliła armata. Potem bracia walczyli jeszcze o buławę hetmana Koniecpolskiego, tego samego, który w tysiąc sześćset dwudziestym siódmym roku pobił pod miastem Szwedów.
+
+Trzy lata później hetman znalazł się na pieniądzach. Gmina wydała własne monety na sześćset piętnaste urodziny. Dziesięć miedziaków czarneńskich można było kupić za dziesięć złotych, sto srebrnych talarów za dwieście. Najrzadszych wybito sześć sztuk. Tego lata miasto wybierało też flagę. Zostały cztery projekty i trzeba było czekać na opinię heraldyków.
+
+_Źródła 620, 621, 622, 623, 624, 625._
+
+### 108. Hala, plac zabaw i rzęsa (2000–2010)
+
+Przy ulicy Moniuszki stał kiedyś ogródek jordanowski. Urządzenia tak się zużyły, że trzeba było je rozebrać. Został wielki betonowy muchomor.
+
+W dwa tysiące szóstym roku mieszkańcy spróbowali wygrać nowy plac zabaw w konkursie. Trzeba było głosować w internecie. Uzbierali kilkanaście tysięcy głosów i przegrali. Rok później gmina znalazła około siedemdziesięciu tysięcy złotych i zbudowała plac sama.
+
+Z halą sportową było trudniej. W grudniu dwutysięcznego roku kamień węgielny wmurowano uroczyście, z Donaldem Tuskiem, który był wtedy wicemarszałkiem Senatu. Uczniom obiecano, że za dwa lata zagrają w środku. Po dwóch i pół roku wciąż brakowało półtora miliona złotych. Bankom nie wystarczał weksel. Gdyby gmina nie spłacała kredytu na czas, mogły zabrać halę. Gdyby kredytu nie dostała, musiałaby oddać dotację. Udało się. Trzeciego września dwa tysiące trzeciego roku na parkiet weszli najpierw nie sportowcy, tylko tancerze.
+
+Tego samego lata skończono pierwszy etap przebudowy oczyszczalni. Pracowała w niej rzęsa, zielona drobnica, która latem przykrywa stawy. W okolicy nikt inny tak ścieków nie czyścił.
+
+We wrześniu dwa tysiące szóstego roku otwarto szkołę ponadgimnazjalną, najmłodszą w okolicy. Rok później dostała imię Jana Pawła Drugiego. Uczniowie wystawili sztukę „Wesele” i wciągnęli na scenę burmistrza Człuchowa. Wiosną dwa tysiące ósmego roku miała stu czterdziestu dwóch uczniów i szukała następnych w sąsiedniej gminie.
+
+Zimą dwa tysiące dziesiątego roku zaczęto grać na nowym boisku „Orlik”. Wybrano też trasę obwodnicy, z dwoma rondami i dwoma mostami. Miała kosztować około czterdziestu milionów.
+
+_Źródła 630, 626, 627, 628, 629, 598, 633, 631, 632._
+
+### 109. Po podniesieniu szlabanu (Do 21 grudnia 2026)
 
 W sierpniu dwa tysiące dwudziestego szóstego roku burmistrz Piotr Zabrocki mówił w lokalnym radiu o pracach przy czterech ulicach, Dworcowej, Kolejowej, Południowej i Strzeleckiej. Według niego pozyskano na nie ponad trzydzieści trzy miliony złotych dofinansowania. W zapowiedzi pojawił się rok dwa tysiące dwudziesty dziewiąty. Jak ostatecznie będą wyglądać te ulice, jeszcze nie wiemy.
 
@@ -2953,3 +3085,165 @@ _Źródła 55, 56, 57, 51, 1, 29._
 582. [Die Bau- und Kunstdenkmäler der Provinz Westpreussen, Kreis Schlochau, 1887](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) — T. 1, z. 4, s. 397, hasło Hammerstein. Pełne napisy z czterech dzwonów kościoła katolickiego. Odczyt ze skanu.
 
 583. [Pommersches Güter-Adreßbuch, 1939](https://archive.org/details/PommerschesAdressbuecher) — S. XXXIV, spółdzielnie powiatu człuchowskiego, nr 27: Raiffeisenbank und Warengenossenschaft Hammerstein. Odczyt ze skanu.
+
+584. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=170) — Berlin 1898, powiat Schlochau, miasto Hammerstein (nr 2) i dobra Adlig Hammerstein (nr 107). Odczyt ze skanu.
+
+585. [Jan Korytkowski, Arcybiskupi gnieźnieńscy, t. 1](https://www.digitale-sammlungen.de/de/view/bsb11486970?page=108) — Poznań 1888, s. 94–95. Dziesięciny arcybiskupa z lat 1510–1511: Hammerstein, 11 łanów. Odczyt ze skanu.
+
+586. [„Głos Słupski”, Obozy jenieckie oskarżają](https://bibliotekacyfrowa.eu/Content/65740/PDF/71937.pdf#page=7) — 20–21 II 1965, nr 44, s. 7. Zenon Pawlak opisuje próbne wykopy na cmentarzach jenieckich. Odczyt ze skanu.
+
+587. [„Głos Słupski”, Apel do b. jeńców wojennych](https://bibliotekacyfrowa.eu/Content/66173/PDF/72286-0001.pdf#page=2) — 16 III 1966, nr 64, s. 2. Odczyt ze skanu.
+
+588. [„Głos Słupski”, Nowe świadectwa zbrodni hitlerowskich](https://bibliotekacyfrowa.eu/Content/68721/73460-0001.pdf#page=2) — 15 X 1968, nr 248, s. 1–2. Komunikat o odkryciu grobów pod Czarnem. Odczyt ze skanu.
+
+589. [„Głos Słupski”, Cmentarny las](https://bibliotekacyfrowa.eu/Content/68731/73470-0001.pdf#page=5) — 26–27 X 1968, nr 258, s. 5 i 7. Reportaż z odkrywania grobów w lesie koło Czarnego. Odczyt ze skanu.
+
+590. [„Głos Słupski”, Na pomnik w Czarnem](https://bibliotekacyfrowa.eu/Content/68739/73479-0001.pdf#page=1) — 6 XI 1968, nr 267, s. 1. List uczniów I LO im. Dubois w Koszalinie. Odczyt ze skanu.
+
+591. [„Głos Słupski”, Zebrano już 80 tys. zł](https://bibliotekacyfrowa.eu/Content/69537/PDF/74658-0001.pdf#page=1) — 7 I 1969, nr 6, s. 1. Odczyt ze skanu.
+
+592. [„Głos Słupski”, Już ponad 100 tys. zł na koncie budowy pomnika w Czarnem](https://bibliotekacyfrowa.eu/Content/69652/PDF/74681-0001.pdf#page=9) — 1–2 II 1969, nr 28, s. 9. Stan zbiórki na pomnik jeńców. Odczyt ze skanu.
+
+593. [„Głos Słupski”, zdjęcie z odsłonięcia pomnika jeńców w Czarnem](https://bibliotekacyfrowa.eu/Content/71038/PDF/77208.pdf#page=1) — 12 V 1971, nr 132, s. 1. Podpis pod zdjęciem CAF z wiecu 9 maja. Odczyt z tekstu rozpoznanego maszynowo.
+
+594. [„Głos Pomorza”, artykuł o gabinecie Gracjana Bojara-Fijałkowskiego](https://bibliotekacyfrowa.eu/Content/3589/Image001.pdf#page=9) — 22–23 III 1986, nr 69, s. 9. Sylwetka pisarza i lista jego książek. Odczyt z tekstu rozpoznanego maszynowo.
+
+595. [„Dziennik Człuchowski”, Fajerwerkowa niepodległość](https://bibliotekacyfrowa.eu/Content/82585/89883.pdf#page=8) — 14 XI 2008, nr 46, s. 8. Relacja z 11 listopada, w niej tablice przy pomniku w Czarnem. Odczyt ze skanu.
+
+596. [„Głos Słupski”, Wzruszyła mnie...](https://bibliotekacyfrowa.eu/Content/69653/PDF/74682-0001.pdf#page=5) — 3 II 1969, nr 29, s. 5. List Mieczysława Ślebody z Polanowa, dawnego jeńca Stalagu II B. Odczyt ze skanu.
+
+597. [„Głos Słupski”, Pod wrzosami leżą chłopcy](https://bibliotekacyfrowa.eu/Content/69853/PDF/74767.pdf#page=3) — 11 V 1969, nr 117, s. 3. Harcerski alert na cmentarzu jeńców. Odczyt ze skanu.
+
+598. [„Dziennik Człuchowski”, „Wesele” zamiast kaszanki z cebulką](https://bibliotekacyfrowa.eu/Content/82264/89388.pdf#page=9) — 5 X 2007, nr 40, s. 9. Nadanie imienia Zespołowi Szkół Ponadgimnazjalnych. Odczyt ze skanu.
+
+599. [„Głos Pomorza”, W Czarnem zginął jej ojciec](https://bibliotekacyfrowa.eu/Content/3428/Image001.pdf#page=11) — 22–23 VI 1985, nr 144, s. 11. Wizyta córki radzieckiego jeńca na cmentarzu w Czarnem. Odczyt z tekstu rozpoznanego maszynowo.
+
+600. [„Dziennik Człuchowski”, Jak strażacy walczyli z Czernicą](https://bibliotekacyfrowa.eu/Content/67438/PDF/74155.pdf#page=7) — 22 XI 2002, nr 47, s. 7. Historia i praca OSP w Czarnem. Odczyt ze skanu.
+
+601. [„Głos Słupski”, Sztandar dla OSP w Czarnem](https://bibliotekacyfrowa.eu/Content/66223/PDF/72335-0001.pdf#page=3) — 21–22 V 1966, nr 121, s. 3. Odczyt ze skanu.
+
+602. [„Dziennik Człuchowski”, „Dziękuję” za chleb](https://bibliotekacyfrowa.eu/Content/81957/89192.pdf#page=9) — 16 IX 2005, nr 37, s. 9. Sześćdziesięciolecie OSP, dożynki i turniej wsi. Odczyt ze skanu.
+
+603. [„Dziennik Człuchowski”, Nowy wóz strażacki](https://bibliotekacyfrowa.eu/Content/82481/89841.pdf#page=1) — 25 I 2008, nr 4, s. 1. Odczyt ze skanu.
+
+604. [„Dziennik Człuchowski”, artykuł o gospodarstwie pomocniczym przy zakładzie karnym](https://bibliotekacyfrowa.eu/Content/74590/81509.pdf#page=6) — 7 XI 2003, nr 45, s. 6. Rozmowa z dyrektorem Jerzym Maciągiem o pracy więźniów. Odczyt ze skanu.
+
+605. [„Dziennik Człuchowski”, Strażnik na cztery łapy](https://bibliotekacyfrowa.eu/Content/81576/89221.pdf#page=12) — 31 III 2006, nr 13, s. 12. O ośrodku szkolenia psów służby więziennej. Odczyt ze skanu.
+
+606. [„Dziennik Bałtycki”, Alcatraz w Czarnem](https://bibliotekacyfrowa.eu/Content/71213/68867.pdf#page=29) — 5 X 2001, nr 233, s. 29. Piotr Furtak o pawilonie z metalowych kontenerów. Odczyt z tekstu rozpoznanego maszynowo.
+
+607. [„Dziennik Człuchowski”, Kalisz: To nowoczesne więzienie](https://bibliotekacyfrowa.eu/Content/82498/89848.pdf#page=6) — 14 III 2008, nr 11, s. 6. Posiedzenie sejmowej komisji sprawiedliwości w zakładzie karnym. Odczyt ze skanu.
+
+608. [„Dziennik Człuchowski”, Istnieję dlatego, że siedzę](https://bibliotekacyfrowa.eu/Content/67377/PDF/74108.pdf#page=8) — 4 I 2002, nr 1, s. 8. O więziennym teatrze. Odczyt ze skanu.
+
+609. [„Dziennik Człuchowski”, Koguta cień](https://bibliotekacyfrowa.eu/Content/74584/81503.pdf#page=3) — 26 IX 2003, nr 39, s. 3. Więzienny teatr. O wcześniejszych sztukach: 4 I 2002, nr 1, s. 8. Odczyt ze skanu.
+
+610. [„Dziennik Człuchowski”, Siemion w więzieniu](https://bibliotekacyfrowa.eu/Content/67424/PDF/74149.pdf#page=3) — 11 X 2002, nr 41, s. 3. O Steffenie Möllerze: 17 VI 2005, nr 24, s. 2. Odczyt ze skanu.
+
+611. [„Dziennik Człuchowski”, Steffen Möller w więzieniu](https://bibliotekacyfrowa.eu/Content/81787/89174.pdf#page=2) — 17 VI 2005, nr 24, s. 2. Odczyt ze skanu.
+
+612. [„Dziennik Człuchowski”, Sztuka na więziennych murach](https://bibliotekacyfrowa.eu/Content/82419/89578.pdf#page=6) — 24 VII 2009, nr 30, s. 6. O drugiej edycji: 23 VII 2010, nr 29, s. 9 („Graffiti nie jest przestępstwem”). Odczyt ze skanu.
+
+613. [„Dziennik Człuchowski”, Graffiti nie jest przestępstwem](https://bibliotekacyfrowa.eu/Content/82636/89807.pdf#page=9) — 23 VII 2010, nr 29, s. 9. Odczyt ze skanu.
+
+614. [„Głos Słupski”, wiadomość o nowych sklepach i lokalach na sezon](https://bibliotekacyfrowa.eu/Content/71025/PDF/77250-0001.pdf#page=4) — 22 VI 1971, nr 173, s. 4. Odczyt z tekstu rozpoznanego maszynowo.
+
+615. [„Głos Słupski”, przegląd restauracji na trasie turystów](https://bibliotekacyfrowa.eu/Content/71980/PDF/77860.pdf#page=4) — 28 VIII 1972, nr 241, s. 4. Reporterzy oceniają lokale, wśród nich „Klubową” w Czarnem. Odczyt z tekstu rozpoznanego maszynowo.
+
+616. [„Głos Słupski”, zdjęcie z domu towarowego w Czarnem](https://bibliotekacyfrowa.eu/Content/71687/PDF/77600.pdf#page=1) — 26 IV 1972, nr 117, s. 1 i 3. Odczyt z tekstu rozpoznanego maszynowo.
+
+617. [„Głos Pomorza”, artykuł o gminnej spółdzielni w Czarnem](https://bibliotekacyfrowa.eu/Content/3874/Image001.pdf#page=8) — 27 XII 1988, nr 299, s. 8. O najlepszej gminnej spółdzielni w kraju za 1987 r. Odczyt z tekstu rozpoznanego maszynowo.
+
+618. [„Głos Pomorza”, zdjęcie sklepu motoryzacyjnego w Czarnem](https://bibliotekacyfrowa.eu/Content/3888/Image001.pdf#page=8) — 12 I 1989, nr 10, s. 8. Odczyt z tekstu rozpoznanego maszynowo.
+
+619. [„Głos Pomorza”, Lemiesze i... części do poloneza](https://bibliotekacyfrowa.eu/Content/3864/Image001.pdf#page=5) — 13 XII 1988, s. 5. Mirosław Krom o Spółdzielni Usług Rolniczo-Technicznych w Czarnem. Odczyt z tekstu rozpoznanego maszynowo.
+
+620. [„Dziennik Człuchowski”, Świętowało całe miasto](https://bibliotekacyfrowa.eu/Content/67595/74099.pdf#page=3) — 15 VI 2001, nr 24, s. 3. Dni Czarnego 2001 i umowa z Langlingen. Odczyt ze skanu.
+
+621. [„Dziennik Człuchowski”, Rozmówki polsko-niemieckie](https://bibliotekacyfrowa.eu/Content/67396/PDF/74121.pdf#page=6) — 29 III 2002, nr 13, s. 6. Odczyt ze skanu.
+
+622. [„Dziennik Człuchowski”, Łowi i uczy](https://bibliotekacyfrowa.eu/Content/81788/89175.pdf#page=2) — 24 VI 2005, nr 25, s. 2. O wędkarzu Edwardzie Jankowskim. Odczyt ze skanu.
+
+623. [„Dziennik Człuchowski”, Wiwat król Manfred!](https://bibliotekacyfrowa.eu/Content/82263/89387.pdf#page=12) — 28 IX 2007, nr 39, s. 12. Drugi król Strzeleckiego Bractwa Kurkowego. Odczyt ze skanu.
+
+624. [„Dziennik Człuchowski”, Gmina ma czarneńskie talary i miedziaki z hetmanem Koniecpolskim](https://bibliotekacyfrowa.eu/Content/82633/89804.pdf#page=7) — 2 VII 2010, nr 26, s. 7. Monety na 615 lat miasta. O fladze: 20 VIII 2010, s. 14. Odczyt ze skanu.
+
+625. [„Dziennik Człuchowski”, Który projekt wygra?](https://bibliotekacyfrowa.eu/Content/82641/89811.pdf#page=14) — 20 VIII 2010, s. 14. Konkurs na flagę gminy. Odczyt z tekstu rozpoznanego maszynowo.
+
+626. [„Dziennik Człuchowski”, Kielnia poszła w ruch](https://bibliotekacyfrowa.eu/Content/59943/66546.pdf#page=3) — 15 XII 2000, nr 50, s. 3. Odczyt ze skanu.
+
+627. [„Dziennik Człuchowski”, Ani kasy ani działki; „Generał to bandyta”](https://bibliotekacyfrowa.eu/Content/74564/81491.pdf#page=10) — 4 VII 2003, nr 27, s. 10. Odpowiedzi gminy na wnioski o grunty po zborze i synagodze. Odczyt ze skanu.
+
+628. [„Dziennik Człuchowski”, wiadomość o otwarciu hali sportowej w Czarnem](https://bibliotekacyfrowa.eu/Content/74581/81500.pdf#page=1) — 5 IX 2003, nr 36, s. 1. Kamień węgielny: 15 XII 2000, nr 50, s. 3 („Kielnia poszła w ruch”). Odczyt ze skanu.
+
+629. [„Dziennik Człuchowski”, Oczyścić gminę rzęsą](https://bibliotekacyfrowa.eu/Content/74579/81498.pdf#page=3) — 22 VIII 2003, nr 34, s. 3. Przebudowa oczyszczalni ścieków. Odczyt ze skanu.
+
+630. [„Dziennik Człuchowski”, Wyczekiwany, wymarzony i bezpieczny](https://bibliotekacyfrowa.eu/Content/82264/89388.pdf#page=2) — 5 X 2007, nr 40, s. 2. Nowy plac zabaw przy ulicy Moniuszki. Odczyt ze skanu.
+
+631. [„Dziennik Człuchowski”, Orlik w Czarnem już ukończony](https://bibliotekacyfrowa.eu/Content/82616/89611.pdf#page=4) — 5 III 2010, nr 9, s. 4. Odczyt ze skanu.
+
+632. [„Dziennik Człuchowski”, Będą dwa ronda i dwa mosty](https://bibliotekacyfrowa.eu/Content/82604/89605.pdf#page=3) — 22 I 2010, nr 3, s. 3. Wybór przebiegu obwodnicy Czarnego. Odczyt ze skanu.
+
+633. [„Dziennik Człuchowski”, Zapraszają absolwentów do siebie](https://bibliotekacyfrowa.eu/Content/82503/89853.pdf#page=7) — 18 IV 2008, s. 7. Odczyt z tekstu rozpoznanego maszynowo.
+
+634. [„Konitzer Tageblatt”, Jarmark i gwardia na poligonie](https://bibliotekacyfrowa.eu/Content/84190/90160.pdf#page=2) — 26 VIII 1887, nr 198, s. 2. Korespondencja z Czarnego z 24 sierpnia. Odczyt ze skanu.
+
+635. [„Konitzer Tageblatt”, Jarmark kapusty](https://bibliotekacyfrowa.eu/Content/84405/90212.pdf#page=2) — 26 X 1887, s. 2. Ostatni jarmark roku. Data wyliczona z sąsiednich numerów. Odczyt z tekstu rozpoznanego maszynowo.
+
+636. [„Konitzer Tageblatt”, Uchwała o rzeźni](https://bibliotekacyfrowa.eu/Content/84183/90153.pdf#page=2) — 18 VIII 1887, s. 2. Uchwała rady miejskiej z 13 sierpnia. Data wyliczona z sąsiednich numerów. Odczyt z tekstu rozpoznanego maszynowo.
+
+637. [„Konitzer Tageblatt”, Plan drugiej kolei](https://bibliotekacyfrowa.eu/Content/84160/90128.pdf#page=3) — 20 VII 1887, nr 166, s. 3. Projekt prywatnej kolei ze Złotowa do Czarnego. Odczyt ze skanu.
+
+638. [„Konitzer Tageblatt”, Zaspy na torach](https://bibliotekacyfrowa.eu/Content/84952/91909.pdf#page=2) — 17 III 1889, nr 65, s. 2. Lista linii zamkniętych przez śnieg. Odczyt ze skanu.
+
+639. [„Konitzer Tageblatt”, Działki z dóbr i plan straży pożarnej](https://bibliotekacyfrowa.eu/Content/84963/91920.pdf#page=3) — 30 III 1889, nr 76, s. 3. Korespondencja z Czarnego z 25 marca. Odczyt ze skanu.
+
+640. [„Konitzer Tageblatt”, Pomnik cesarza na rynku](https://bibliotekacyfrowa.eu/Content/85103/92073.pdf#page=2) — 18 VIII 1889, nr 192, s. 2. Zapowiedź odsłonięcia pomnika Wilhelma I. Odczyt ze skanu.
+
+641. [„Konitzer Tageblatt”, Burmistrz Heller wprowadza zastępcę](https://bibliotekacyfrowa.eu/Content/84171/90139.pdf#page=2) — 2 VIII 1887, s. 2. Posiedzenie rady miejskiej z 28 lipca. Data wyliczona z sąsiednich numerów. Odczyt z tekstu rozpoznanego maszynowo.
+
+642. [„Konitzer Tageblatt”, Zoepke zastępcą burmistrza](https://bibliotekacyfrowa.eu/Content/84160/90128.pdf#page=2) — 20 VII 1887, nr 166, s. 2. Wybór zastępcy burmistrza. Odczyt ze skanu.
+
+643. [„Konitzer Tageblatt”, Pszczelarze zakładają towarzystwo](https://bibliotekacyfrowa.eu/Content/84172/90140.pdf#page=3) — 3 VIII 1887, s. 3. Założenie towarzystwa pszczelarzy w Karlsbergu. Data wyliczona z sąsiednich numerów. Odczyt z tekstu rozpoznanego maszynowo.
+
+644. [„Głos Słupski”, wiadomość o ludności województwa](https://bibliotekacyfrowa.eu/Content/65900/PDF/72124.pdf#page=6) — 27 VIII 1965, nr 205, s. 6. Ludność miast województwa koszalińskiego w latach 1950–1964. Odczyt ze skanu.
+
+645. [„Głos Słupski”, Przodownicy w „zielonym konkursie”](https://bibliotekacyfrowa.eu/Content/65799/PDF/72036-0001.pdf#page=3) — 13 V 1965, nr 114, s. 3. J. Lesiak o konkursie łąkarskim w Czarnem. Odczyt ze skanu.
+
+646. [„Głos Słupski”, Najlepiej w Czarnem](https://bibliotekacyfrowa.eu/Content/66067/PDF/72169-0001.pdf#page=4) — 19 X 1965, nr 250, s. 4. Wstępne wyniki konkursu łąkarskiego w powiecie. Nagrody: 1 III 1966, nr 51, s. 3. Odczyt ze skanu.
+
+647. [„Głos Słupski”, ogłoszenie Spółdzielni Inwalidów w Człuchowie](https://bibliotekacyfrowa.eu/Content/65751/PDF/71955.pdf#page=4) — 9 III 1965, nr 58, s. 4. Nabór do zakładu drzewnego w Czarnem. Ogłoszenie kolei: 2 VIII 1965, nr 183, s. 8. Odczyt ze skanu.
+
+648. [„Głos Słupski”, ...odpowiedzialnie, z zaangażowaniem](https://bibliotekacyfrowa.eu/Content/66332/PDF/72471-0001.pdf#page=3) — 9 XI 1966, nr 268, s. 3. Relacja z narady, w której mówiono o cegielni w Czarnem. O rurkach: 24 VIII 1966, nr 202, s. 2. Odczyt ze skanu.
+
+649. [„Głos Słupski”, ogłoszenie zakładów „Elmor”](https://bibliotekacyfrowa.eu/Content/69872/PDF/74783.pdf#page=7) — 30 V 1969, nr 136, s. 7. Nabór do oddziału w Czarnem. Także 12 IX 1972, s. 4, i „Głos Pomorza” z 31 I 1986, s. 8, oba z tekstu rozpoznanego maszynowo. Odczyt ze skanu.
+
+650. [„Głos Słupski”, artykuł o szkole wikliniarskiej w Szczecinku](https://bibliotekacyfrowa.eu/Content/69677/PDF/74703-0001.pdf#page=3) — 3 III 1969, nr 53, s. 3. O absolwentkach, które dojeżdżają do pracy w Czarnem. Odczyt ze skanu.
+
+651. [„Głos Słupski”, wiadomość o wystawie w Czarnem](https://bibliotekacyfrowa.eu/Content/65876/PDF/72076.pdf#page=3) — 30 VI 1965, nr 155, s. 3. Grafiki Stanisława Bekasenasa w klubie-kawiarni. O zamknięciu lokalu: 27 VII 1966, nr 178, s. 4. Odczyt ze skanu.
+
+652. [„Głos Słupski”, ceny biletów w kinach](https://bibliotekacyfrowa.eu/Content/68097/PDF/73223-0001.pdf#page=4) — 6 II 1968, nr 32, s. 4. W wykazie kino „Przodownik” w Czarnem. Odczyt ze skanu.
+
+653. [„Głos Słupski”, Wzorowa biblioteka](https://bibliotekacyfrowa.eu/Content/72537/PDF/78663.pdf#page=6) — 28 IV 1973, nr 106, s. 6. List mieszkańca Czarnego do redakcji. Odczyt z tekstu rozpoznanego maszynowo.
+
+654. [„Głos Pomorza”, W tej bibliotece każdy znajdzie coś interesującego](https://bibliotekacyfrowa.eu/Content/3551/Image001.pdf#page=8) — 6 II 1986, s. 8. Henryk Ostrowski o bibliotece w Czarnem i jej wypożyczalniach na wsiach. Odczyt ze skanu.
+
+655. [„Głos Słupski”, relacja z dnia wyborów w powiecie człuchowskim](https://bibliotekacyfrowa.eu/Content/69875/PDF/74787.pdf#page=4) — 2 VI 1969, nr 139, s. 4. O makulaturze: 30 X 1969, nr 289, s. 3. Odczyt ze skanu.
+
+656. [„Głos Słupski”, relacja z narady o czynach społecznych w powiecie człuchowskim](https://bibliotekacyfrowa.eu/Content/72428/PDF/78022.pdf#page=2) — 14 XII 1972, nr 349, s. 2. Odczyt z tekstu rozpoznanego maszynowo.
+
+657. [„Głos Słupski”, ogłoszenie o remoncie budynku miejskiej rady](https://bibliotekacyfrowa.eu/Content/66168/PDF/72280-0001.pdf#page=6) — 7 III 1966, nr 56, s. 6. O przetargu na ulice: 22 III 1965, nr 68, s. 4. Odczyt ze skanu.
+
+658. [„Dziennik Człuchowski”, To samo, ale w Iraku](https://bibliotekacyfrowa.eu/Content/78238/85383.pdf#page=7) — 2 VII 2004, nr 27, s. 7. Przedruk z „Dziennika Bałtyckiego” z 23 VI 2004. Odczyt ze skanu.
+
+659. [„Dziennik Człuchowski”, wyniki drugiej tury wyborów burmistrza Czarnego](https://bibliotekacyfrowa.eu/Content/82664/89827.pdf#page=7) — 10 XII 2010, nr 49, s. 7. Odczyt ze skanu.
+
+660. [„Dziennik Człuchowski”, Nasze parafie: Czarne](https://bibliotekacyfrowa.eu/Content/82461/89591.pdf#page=8) — 23 X 2009, nr 43, s. 8–9. Historia parafii, lista proboszczów, zgromadzenia. Odczyt ze skanu.
+
+661. [„Dziennik Człuchowski”, dodatek o inwestycjach gminy Czarne](https://bibliotekacyfrowa.eu/Content/82609/89610.pdf#page=18) — 26 II 2010, nr 8, dodatek, s. II. O starym kościele, ulicach i projekcie o Stalagu II B. O stanie kościoła: 31 III 2006, nr 13, s. 12. Odczyt ze skanu.
+
+662. [„Głos Słupski”, reportaż z domu opieki społecznej w Czarnem](https://bibliotekacyfrowa.eu/Content/71811/PDF/77747.pdf#page=3) — 8 VI 1972, nr 153, s. 3. Roman Otto. Rozmowa z dyrektorem Antonim Studzińskim. Odczyt z tekstu rozpoznanego maszynowo.
+
+663. [„Głos Pomorza”, artykuł o domu pomocy społecznej w Czarnem](https://bibliotekacyfrowa.eu/Content/3873/Image001.pdf#page=9) — 23–26 XII 1988, nr 298, s. 9. Odczyt z tekstu rozpoznanego maszynowo.
+
+664. [„Głos Koszaliński”, sprawozdanie z posiedzenia o zbrodniach pilskiego gestapo](https://bibliotekacyfrowa.eu/Content/72833/PDF/78730.pdf#page=9) — 22 VI 1973, s. 9. Jeńcy z Czarnego rozstrzelani w Krągach. Odczyt z tekstu rozpoznanego maszynowo.

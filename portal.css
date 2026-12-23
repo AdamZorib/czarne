@@ -247,3 +247,9 @@ mark{background:#f4dfae;color:inherit;border-radius:2px}
 @media(max-width:670px){.okolica .primary{display:block}.okolica .art{position:static;width:100%;height:auto;aspect-ratio:2.4}.okolica .cardfoot{margin-inline:5%}.okolica .cardlabel{padding:18px 12% 16px 5%}.okolica .cardlabel p{font-size:15px}.okolica .cardlabel .eyebrow{font-size:10px}}
 
 @media(max-width:580px){.okolica .cardfoot a+a{font-size:13px;gap:6px}.okolica .art img{object-position:center 35%}}
+
+/* Oddzielny arkusz 2269 poza wschodnim brzegiem planszy 2367–2368 */
+#pins .pin[hidden]{display:none}
+#mapa .sheets{width:max-content;max-width:100%;margin-bottom:16px}
+#gwiezdzin .art img{object-position:center 55%}
+@media (max-width:390px){#mapa .sheets button{font-size:13px;padding:4px 10px}}

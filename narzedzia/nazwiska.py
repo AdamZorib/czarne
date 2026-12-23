@@ -40,8 +40,8 @@ def main():
     places = data['places']
     def link(i, kind, anchor):
         slug = places[i]['id']
-        story = kind == 'p' and slug == 'czarne'
-        root = 'miasto/' + ('opowiesc.html' if story else 'index.html') if slug == 'czarne' else BASE + slug + '/'
+        story = kind == 'p' and slug in ('czarne','gwiezdzin')
+        root = 'miasto/' + ('opowiesc.html' if story else 'index.html') if slug == 'czarne' else BASE + slug + '/' + ('opowiesc.html' if story else '')
         return root + ('#' + quote(anchor) if anchor else '')
     e = html.escape
     many, single, missing = [], [], []

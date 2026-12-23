@@ -42,7 +42,7 @@ function locate(s,term,at=0){
 }
 // Odmiana słów: „szkole” ma trafić także na „szkoła”, a „w Sokolu” na „Sokole”.
 const small=new Set('w we z ze i a o u na do od po za nad pod przy dla oraz the der die das in im'.split(' '));
-const placeForms={olszanow:'olszanowo',elzanow:'olszanowo',elsenau:'olszanowo',biernatk:'biernatka',bincz:'bincze',lozy:'loza',loze:'loza',wyczech:'wyczechy',raciniew:'raciniewo',domislaw:'domislaw',nadziejew:'nadziejewo',sokol:'sokole',krzemieniew:'krzemieniewo',sierpow:'sierpowo',kijn:'kijno',czarnem:'czarne',czarneg:'czarne'};
+const placeForms={gwiezdzin:'gwiezdzin',forstenau:'gwiezdzin',foerstenau:'gwiezdzin',lesniewo:'gwiezdzin',vurstenow:'gwiezdzin',fersztnowo:'gwiezdzin',olszanow:'olszanowo',elzanow:'olszanowo',elsenau:'olszanowo',biernatk:'biernatka',bincz:'bincze',lozy:'loza',loze:'loza',wyczech:'wyczechy',raciniew:'raciniewo',domislaw:'domislaw',nadziejew:'nadziejewo',sokol:'sokole',krzemieniew:'krzemieniewo',sierpow:'sierpowo',kijn:'kijno',czarnem:'czarne',czarneg:'czarne'};
 function stem(t){
  if(t.length<5||/[^a-z]/.test(t))return '';
  if(/^kosci[eo]l/.test(t))return 'kosci(?:o|e)l';
@@ -63,7 +63,7 @@ function inPlace(r,t){
 }
 const data=rows.concat(dates.map(([,i,t,desc,a])=>[i,'t',a,t,desc])).map(([i,type,anchor,title,s=''],seq)=>{
  const key=type==='w'?'w-'+i:[type,places[i].id,anchor,(type==='p'||type==='t')?title:'',type==='t'?s.slice(0,40):''].join('|');
- return {i,type,title,s,seq,key,link:url(i,anchor,type==='o'||(type==='p'&&places[i].id==='czarne')),ft:fold(title),fc:fold(s),aliases:fold(places[i].name+' '+places[i].de+' '+german(places[i].de))};
+ return {i,type,title,s,seq,key,link:url(i,anchor,type==='o'||(type==='p'&&['czarne','gwiezdzin'].includes(places[i].id))),ft:fold(title),fc:fold(s),aliases:fold(places[i].name+' '+places[i].de+' '+german(places[i].de))};
 });
 // Biogramy mają własne strony i nie są przypisane do pojedynczej wsi.
 const bioTitle='Paul Panske (1863–1936)';
@@ -71,7 +71,7 @@ const bioDescription='Ksiądz, historyk i archiwista z Granowa. Wydawca przywile
 data.push({i:null,type:'b',title:bioTitle,s:bioDescription,seq:data.length,key:'b-paul-panske',link:'paul-panske.html',ft:fold(bioTitle+' Paweł Piotr Panske Paul Pansky'),fc:fold(bioDescription+' Pelplin Kosznajderia Handfesten der Komturei Schlochau 1921 Documenta Capitaneatus Slochoviensis 1935'),aliases:''});
 // Strony przekrojowe: adres, tytuł, opis i dodatkowe słowa, których ktoś mógłby szukać.
 const crossPages=[
- ['nazwiska.html','Skorowidz nazwisk','Wspólna lista nazwisk z trzynastu kronik z odnośnikami do miejsc, w których się pojawiają.','rodzina rody'],
+ ['nazwiska.html','Skorowidz nazwisk','Wspólna lista nazwisk z czternastu kronik z odnośnikami do miejsc, w których się pojawiają.','rodzina rody'],
  ['ludzie.html','Ludzie stąd','Osiemnaście portretów: sołtys, powroźnik, architekt, serowar i inni.','postacie osoby biografie jakub betner mehling blucher zitzewitz mackensen bernsten gause priebe senkpiel kuntz doring beer pich weck nitz lisitzki gamp dogs albrecht hellmuth'],
  ['wspomnienia.html','Masz zdjęcie albo wspomnienie?','Czego nie wiemy o latach 1945–1989, pytania do rozmowy z mieszkańcami i karta wspomnienia.','osadnicy pgr album fotografie dziadkowie rozmowa wywiad ankieta powojenne spoldzielnia'],
  ['slownik.html','Słownik kronik','Włóka, morga, obszar dworski, lustracja, dym. Krótkie wyjaśnienia i przelicznik na hektary.','wloka morga hektar przelicznik miary talar marka cetnar patron amtsbezirk gutsbezirk landgemeinde rittergut lokacja soltys zasadzca'],
@@ -79,7 +79,7 @@ const crossPages=[
  ['co-zobaczyc.html','Co zobaczyć na miejscu','Pięć kościołów, zamek, dwory, parki i dawne cmentarze: co dziś można obejrzeć.','wycieczka zwiedzanie turystyka zabytki atrakcje trasa kosciol zamek palac park'],
  ['dzieje.html','Dzieje okolicy w dziesięć minut','Krótka historia Czarnego i jedenastu wsi: dziesięć rozdziałów od pierwszych grobów do dziś.','historia skrot streszczenie poczatek zakon krzyzacy prusy lekcja szkola przeglad'],
  ['zadania.html','Sześć zadań z dokumentami','Zadania dla szkół: podatek z 1570 roku, druk gotycki, rozkład jazdy, książka telefoniczna, lista strat i spór o datę.','szkola lekcja uczniowie nauczyciel cwiczenie gotyk zrodlo quiz'],
- ['przodkowie.html','Gdzie szukać przodków','Dawne nazwy, urzędy stanu cywilnego, parafie i zachowane księgi dla trzynastu miejscowości.','genealogia rodzina metryki metryka ksiegi parafialne koscielne archiwum akta usc standesamt kirchenbuch ahnenforschung'],
+ ['przodkowie.html','Gdzie szukać przodków','Dawne nazwy, urzędy stanu cywilnego, parafie i zachowane księgi dla czternastu miejscowości.','genealogia rodzina metryki metryka ksiegi parafialne koscielne archiwum akta usc standesamt kirchenbuch ahnenforschung'],
  ['przodkowie.html#drukowane','Dawne spisy i księgi adresowe','Dziewięć drukowanych książek z lat 1570–1927 z odnośnikami do właściwych stron.','ksiega adresowa ksiazka telefoniczna spis nauczyciele wlasciciele skan gemeindelexikon goldbeck'],
  ['przodkowie.html#imiennicy','Wsie o tej samej nazwie','Dziesięć miejscowości miało imienników w innych powiatach. Jak nie pomylić przodków.','pomylka powiat kreis hansfelde falkenwalde breitenfelde loosen krummensee marienhof ruthenberg barenwalde domslau hammerstein neuwied'],
  ['miasto/index.html#lista-starostow','Kto trzymał Czarne 1478–1772','Dzierżawcy i starostowie miasta: Tworkowski, Knutowie, Konarscy, Sapieha, Radziwiłł, Unruh.','starosta starostowie starostwo tenuta wlasciciel miasta konarski knut sapieha radziwill lanckoronski koscielecki lapinski unruh wejher'],
@@ -115,6 +115,7 @@ const crossPages=[
  ['porownania.html#listy-strat','Listy strat 1914–1919','Ranni, zaginieni i polegli urodzeni w Czarnem i dziesięciu wsiach.','pierwsza wojna swiatowa zolnierze polegli verlustlisten front jency'],
  ['porownania.html#mleczarnie','Mleczarnie','Sześć zakładów z lat 1894–1942: kto je prowadził i co wyrabiał.','mleczarnia mleko ser masło serowarnia molkerei'],
  ['porownania.html#telefony','Kto miał telefon w 1914 i 1942 roku','Abonenci z jedenastu wsi w dwóch książkach telefonicznych.','telefony centrala'],
+ ['porownania.html#gwiezdzin','Gwieździn i Olszanowo','Dwie sąsiednie wsie w spisach od 1570 do 1910 roku.','gwiezdzin forstenau elsenau porownanie'],
  ['porownania.html#olszanowo','Olszanowo obok sąsiadów','Podatki, domy, uczniowie, telefony i rodziny Olszanowa zestawione ze wsiami gminy Czarne.','elsenau rzeczenica porownanie sasiad'],
  ['przodkowie.html#kataster','Spis gospodarzy z lat 1772–1773','Jak szukać nazwisk w indeksie pruskiego katastru. Pisownia każdej wsi i liczba wierszy.','kataster kontributionskataster drefs odessa genealogia nazwiska 1772 1773 spis'],
  ['porownania.html#kolej','Kolej przez gminę','Od pierwszych pociągów w 1877 roku do przystanku w Domisławiu.','stacja dworzec linia chojnice szczecinek'],
@@ -409,7 +410,25 @@ function centerPlace(){
  tx=frame.clientWidth*(.5-scale*p.x/1260);
  ty=frame.clientHeight*(.5-scale*p.y/859);applyMap();
 }
+const sheetIndex=places.findIndex(p=>p.id==='gwiezdzin'),paper=$('#paper'),firstAlt=paper.alt;
+let firstPlace=0;
+function selectSheet(i){
+ const extra=i===sheetIndex;
+ if(!extra)firstPlace=i;
+ if(extra!==(current===sheetIndex)){
+  tx=0;ty=0;scale=1;
+  paper.src=extra?'assets/gwiezdzin-2269.webp':'assets/arkusze-male.webp';
+  paper.alt=extra?'Gwieździn na zachód od przesmyku między dwoma jeziorami, 1935':firstAlt;
+  $('#sheetLarge').href=extra?paper.src:'assets/arkusze.webp';
+  $('#sheetTitle').textContent=extra?'Förstenau · 1935':'Arkusze z lat 1934–1935';
+  applyMap();
+ }
+ pinNodes.forEach((b,k)=>b.hidden=(k===sheetIndex)!==extra);
+ $$('[data-sheet]').forEach(b=>b.setAttribute('aria-pressed',String((b.dataset.sheet==='extra')===extra)));
+}
+$$('[data-sheet]').forEach(b=>b.onclick=()=>pick(b.dataset.sheet==='extra'?sheetIndex:firstPlace,true));
 function pick(i,center=false){
+ selectSheet(i);
  current=i;choose.value=String(i);
  pinNodes.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
  const p=places[i];
@@ -509,7 +528,7 @@ function info(heading,inside){
 }
 const countType=k=>rows.filter(r=>r[1]===k).length;
 $$('[data-about]').forEach(b=>b.onclick=()=>info('O projekcie',
- '<p><b>Ziemia Czarne</b> to wspólny przewodnik po trzynastu kronikach Adama Birosza. Łączy historie miasta, wsi i osad gminy Czarne w powiecie człuchowskim z dziejami sąsiedniego Olszanowa w gminie Rzeczenica. To niezależny projekt lokalny opracowany z pomocą AI. Na stronie głównej działa anonimowy licznik odwiedzin GoatCounter. Na stronie opowieści miejskiej przeglądarka zapamiętuje ostatni rozdział i rozmiar liter.</p>'+
+ '<p><b>Ziemia Czarne</b> to wspólny przewodnik po czternastu kronikach Adama Birosza. Łączy historie miasta, wsi i osad gminy Czarne w powiecie człuchowskim z dziejami sąsiednich Olszanowa i Gwieździna w gminie Rzeczenica. To niezależny projekt lokalny opracowany z pomocą AI. Na stronie głównej działa anonimowy licznik odwiedzin GoatCounter. Na stronie opowieści miejskiej przeglądarka zapamiętuje ostatni rozdział i rozmiar liter.</p>'+
  '<p>W <a href="https://czarne.pl/solectwa.html">wykazie gminy</a> jest dziesięć sołectw. Wyczechy i Łoża tworzą jedno sołectwo, a każda z tych miejscowości ma własną kronikę. Miasto Czarne leży na mapie pod nazwą Hammerstein. Historię miasta znajdziesz w <a href="miasto/index.html">osobnej kronice</a>.</p>'+
  '<h3>Jak szukać?</h3><p>Wpisz nazwisko, dawną nazwę lub rok. Możesz pominąć polskie znaki i użyć pisowni „Baerenhuette”. Skrót Ctrl + K lub ⌘ + K otwiera wyszukiwarkę. Wybierz rodzaj wyniku i miejscowość, żeby zawęzić poszukiwania. Na stronie internetowej przyciskiem „Kopiuj link” udostępnisz cały wynik wraz z filtrami. Zakładki pozostają w tej przeglądarce.</p>'+
  '<p>Indeks z '+date+' obejmuje '+dates.length+' dat w kalendarium, '+countType('p')+' wpisów w indeksach osób, '+countType('d')+' materiałów w czytelniach oraz '+countType('z')+' pozycji bibliograficznych. Źródła i nazwiska mogą się powtarzać. Wyszukiwarka obejmuje treść rozdziałów, opisy skanów i bibliografię. Nie odczytuje liter z obrazów.</p>'+
@@ -521,9 +540,9 @@ $$('[data-about]').forEach(b=>b.onclick=()=>info('O projekcie',
 const credits=[[1, "Dawid Ożan", "https://commons.wikimedia.org/wiki/File:Church_in_Bi%C5%84cze_(view_from_north_-_west).jpg", ""], [4, "MOs810", "https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Krzemieniewo,_gm._Czarne)_(Christ_the_King_church_in_Krzemieniewo)_(7).JPG", "4.0"], [8, "MOs810", "https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Sierpowo,_pomorskie)_(Saints_Jude_Thaddeus_church_in_Sierpowo)_(2).JPG", "4.0"], [6, "Andrzej Remus", "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_w_Nadziejewie.JPG", "3.0/pl"], [7, "Andrzej Remus", "https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_w_Raciniewie.JPG", "3.0/pl"], [10, "JakubEdit", "https://commons.wikimedia.org/wiki/File:Obrazzwyczechff.jpg", "4.0"]];
 const mapSource='http://maps.mapywig.org/m/German_maps/series/025K_TK25/';
 $$('[data-cover]').forEach(b=>b.onclick=()=>info('Ilustracje i licencje',
- '<img src="assets/panorama.webp" alt="Panorama, ilustracja AI"><p>Panorama to współczesna ilustracja AI inspirowana krajobrazem Pomorza. Postać, kościół, rzeka i układ zabudowy są wyobrażone. Ilustracja nie odtwarza konkretnego widoku Czarnego. Okładka Olszanowa też jest współczesną ilustracją AI, inspirowaną miejscowym kościołem.</p>'+
+ '<img src="assets/panorama.webp" alt="Panorama, ilustracja AI"><p>Panorama to współczesna ilustracja AI inspirowana krajobrazem Pomorza. Postać, kościół, rzeka i układ zabudowy są wyobrażone. Ilustracja nie odtwarza konkretnego widoku Czarnego. Okładki Olszanowa i Gwieździna to współczesne ilustracje AI inspirowane miejscowymi kościołami.</p>'+
  '<h3>Zdjęcia kościołów</h3><p>Pięć fotografii na stronie <a href="co-zobaczyc.html">Co zobaczyć na miejscu</a> pochodzi z Wikimedia Commons. Autorów, licencje i odnośniki do plików podajemy pod każdym zdjęciem. Fotografie zmniejszono i przycięto do wspólnych proporcji. Kościół w Krzemieniewie sfotografował MOs810, CC BY-SA 4.0.</p><h3>Okładki miejscowości</h3><p>Miniatury pochodzą z dwunastu kronik Adama Birosza. Ich autor wykorzystał AI. Okładka Czarnego jest interpretacją malarską, z wyobrażoną zabudową. W miniaturach dopasowano kadry. Przy części okładek za wzór posłużyły fotografie albo widokówka. Źródła i licencje przedstawiamy za opisami kronik.</p><ul>'+
  credits.map(([i,by,link,lic])=>'<li>'+nameOf(i)+' · '+by+' · <a href="'+esc(link)+'">materiał źródłowy</a> · '+(lic?'<a href="https://creativecommons.org/licenses/by-sa/'+lic+'/">CC BY-SA '+lic.replace('/pl',' PL')+'</a> (także ilustracja)':'fotografia w domenie publicznej')+'</li>').join('')+
- '</ul><h3>Mapa</h3><p>Archiwum Map WIG, seria Meßtischblatt 1∶25 000. Po lewej <a href="'+mapSource+'2367_Hammerstein_1935_300dpi_AMPG.jpg">2367 Hammerstein</a>, AMPG, z poprawkami z 1935 roku. Po prawej <a href="'+mapSource+'2368_(976)_Ruthenberg_1934_IfL.jpg">2368 Ruthenberg</a>, wydanie 1934 z uzupełnieniami z 1935 r., Leibniz-Institut für Länderkunde w Lipsku. Zestawiono i dopasowano wycinki dwóch skanów. Kolor papieru i czytelność obu arkuszy różnią się. Współczesne etykiety są orientacyjne.</p>'+
+ '</ul><h3>Mapa</h3><p>Archiwum Map WIG, seria Meßtischblatt 1∶25 000. Po lewej <a href="'+mapSource+'2367_Hammerstein_1935_300dpi_AMPG.jpg">2367 Hammerstein</a>, AMPG, z poprawkami z 1935 roku. Po prawej <a href="'+mapSource+'2368_(976)_Ruthenberg_1934_IfL.jpg">2368 Ruthenberg</a>, wydanie 1934 z uzupełnieniami z 1935 r., Leibniz-Institut für Länderkunde w Lipsku. Zestawiono i dopasowano wycinki dwóch skanów. Kolor papieru i czytelność obu arkuszy różnią się. Dla Gwieździna osobno pokazano fragment arkusza Förstenau 2269 z 1935 r. ze zbiorów w Berkeley (MapyWIG). Współczesne etykiety są orientacyjne.</p>'+
  '<h3>Dokumenty</h3><p>Fragmenty w dziale odkryć prowadzą do reprodukcji w kronikach. Obok wycinków prasowych są wśród nich strona z wydania przywilejów Paula Panskego z 1921 roku, mapa okolic Sokola i popielnica z leksykonu Maxa Eberta. Oryginały są opisane przy skanach.</p>'));
 })();

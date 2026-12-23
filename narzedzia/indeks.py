@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pobieranie i sprawdzanie lokalnego indeksu 13 kronik. Python 3.10+ oraz lxml."""
+"""Pobieranie i sprawdzanie lokalnego indeksu 14 kronik. Python 3.10+ oraz lxml."""
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.request import urlopen, Request
@@ -9,12 +9,12 @@ import argparse, json, re, datetime
 from lxml import html
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = 'https://adamzorib.github.io/'
-PLACES = 'biernatka bincze domislaw kijno krzemieniewo loza nadziejewo raciniewo sierpowo sokole wyczechy czarne olszanowo'.split()
-NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Raciniewo Sierpowo Sokole Wyczechy Czarne Olszanowo'.split()
-# Pozycje rozpoznane na złożonych arkuszach, w pikselach podglądu 1260 x 859
-PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127),(1104,61)]
+PLACES = 'biernatka bincze domislaw kijno krzemieniewo loza nadziejewo raciniewo sierpowo sokole wyczechy czarne olszanowo gwiezdzin'.split()
+NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Raciniewo Sierpowo Sokole Wyczechy Czarne Olszanowo Gwieździn'.split()
+# Pozycje rozpoznane na arkuszach (Gwieździn na osobnym wycinku 2269), w pikselach podglądu 1260 x 859
+PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127),(1104,61),(432,472)]
 # Epoki bez roku w kalendariach. Liczba służy tylko do ustawienia kolejności na osi czasu.
-ERAS = {'Wczesna epoka żelaza': -600, 'ok. 500 lat przed naszą erą': -500, 'XV wiek': 1401}
+ERAS = {'Połowa IX – połowa X w.': 850, 'Około lub po 982': 982, 'XII – początek XIII w.': 1101, 'Wczesna epoka żelaza': -600, 'ok. 500 lat przed naszą erą': -500, 'XV wiek': 1401}
 
 def read_page(job):
     slug, story, cache = job
@@ -50,7 +50,7 @@ def build(cache):
                 raise ValueError(f'Nieznany cel {slug} {story} {ident}')
             return ident
         def add(kind,link,title,content):
-            a=anchor(link,kind=='o' or (kind=='p' and slug=='czarne'))
+            a=anchor(link,kind=='o' or (kind=='p' and slug in ('czarne','gwiezdzin')))
             rows.append([i,kind,a,title,content])
         name=NAMES[i]
         old=first(page,'//*[@class="former"]').replace('Dawniej ','').strip()
@@ -82,6 +82,8 @@ def build(cache):
                         for el in node[0].itersiblings():
                             if el.tag=='h3':break
                             if el.tag=='figure':pars.append(first(el,'.//figcaption/strong'))
+                if not pars and slug=='gwiezdzin':
+                    pars=[first(art,'.//p')]
                 add('k',key,title,' '.join(pars))
         for el in page.xpath('//*[@id="indeks"]//div[@class="people"]/a|//*[@id="osoby"]/following-sibling::ul[@class="idx"][1]/li'):
             n=first(el,'.//b')

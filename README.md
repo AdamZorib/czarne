@@ -1,12 +1,12 @@
 # Ziemia Czarne
 
-Niezależny portal historyczny Adama Birosza. Łączy 13 kronik: 12 miejscowości z gminy Czarne i sąsiednie Olszanowo z gminy Rzeczenica. Wyczechy i Łoża mają osobne kroniki, choć należą do jednego sołectwa. Wykaz można sprawdzić [na stronie gminy](https://czarne.pl/solectwa.html).
+Niezależny portal historyczny Adama Birosza. Łączy 14 kronik: 12 miejscowości z gminy Czarne oraz Olszanowo i Gwieździn z gminy Rzeczenica. Wyczechy i Łoża mają osobne kroniki, choć należą do jednego sołectwa. Wykaz można sprawdzić [na stronie gminy](https://czarne.pl/solectwa.html).
 
 ## Czarne i Hammerstein
 
 Strona `miasto/index.html` zawiera kronikę, czytelnię, indeks osób i zestawienia. Tekst do czytania jest na `miasto/opowiesc.html`. Pliki Markdown i CSV służą do pracy poza przeglądarką. Po korekcie tekstu zaktualizuj odpowiedni eksport, potem indeks. Okładka miasta jest współczesną ilustracją AI. Nie zastępuje źródła ikonograficznego. Współrzędne punktu na mapie są orientacyjne.
 
-Karta Czarnego jest pierwsza, a w danych miasto zostało dopisane na końcu. Zachowaj porządek w PLACES, NAMES i PINS, aby zachować identyfikatory zapisanych miejscowości.
+Karta Czarnego jest pierwsza, a w danych miasto ma indeks 11, Olszanowo 12, Gwieździn 13. Zachowaj porządek w PLACES, NAMES i PINS, aby zachować identyfikatory zapisanych miejscowości.
 
 ## Podgląd
 
@@ -17,6 +17,10 @@ Aby przetestować także kopiowanie linków i zakładki w warunkach zbliżonych 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
+
+## Gwieździn · 23 grudnia 2026
+
+[Osobna kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/) rozszerza dział „Po sąsiedzku”. Wspólny indeks, kalendarium, skorowidz nazwisk, przewodnik rodzinny, porównania i skrót dziejów uwzględniają wieś. W mapie jest przełącznik na osobny [arkusz 2269 Förstenau z 1935 r.](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_(880)_Foerstenau_1935_uniberk_C057609230.jpg) z kolekcji Berkeley w serwisie MapyWIG. Współrzędne punktu podano względem tego wycinka. Okładka jest współczesną ilustracją AI.
 
 ## Olszanowo · 23 grudnia 2026
 
@@ -74,16 +78,16 @@ Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny
 
 ## Zawartość po dodaniu Czarnego
 
-Indeks z 22 grudnia 2026 r. obejmuje 24 strony, po dwie dla każdej miejscowości. W portalu można wyszukać 5601 pozycji, a w kalendarium jest 1722 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 23 grudnia 2026 r. obejmuje 28 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 5778 pozycji, a w kalendarium są 1792 daty, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
-| Miejscowości | 13 |
-| Części kronik | 790 |
-| Rozdziały opowieści | 425 |
-| Indeksy osób | 725 |
-| Dokumenty i ilustracje | 672 |
-| Bibliografie | 2976 |
+| Miejscowości | 14 |
+| Części kronik | 822 |
+| Rozdziały opowieści | 451 |
+| Indeksy osób | 776 |
+| Dokumenty i ilustracje | 692 |
+| Bibliografie | 3023 |
 
 ## Odświeżanie po zmianach w kronikach
 
@@ -96,14 +100,15 @@ python3 -B narzedzia/sprawdz.py
 
 `indeks.py` zapisuje dwa pliki. `indeks-start.js` ma same tytuły i kalendarium, wczytuje się razem ze stroną. Pełny `indeks.js` z tekstami przeglądarka pobiera dopiero przy pierwszym szukaniu. Oba muszą pochodzić z jednego uruchomienia, pilnuje tego `sprawdz.py`.
 
-Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 22 stron, dodaje dwie lokalne strony z katalogu `miasto` i odbudowuje `indeks.js`, drugie sprawdza gotowy zestaw.
+Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 26 stron, dodaje dwie lokalne strony z katalogu `miasto` i odbudowuje `indeks.js`, drugie odświeża skorowidz nazwisk, a trzecie sprawdza gotowy zestaw.
 
 ```sh
 python3 -B narzedzia/indeks.py
+python3 -B narzedzia/nazwiska.py
 python3 -B narzedzia/sprawdz.py
 ```
 
-Sprawdź zestawienie liczebności, odnośniki i podgląd, a potem opublikuj zaktualizowany `indeks.js`. Opcja `--kontrola` w `indeks.py` pozwala najpierw sprawdzić publiczne strony bez zapisywania indeksu. Przy zmianie układu kronik mogą być potrzebne poprawki w selektorach skryptu. Okładki, podpisy mapy, linki na kartach i wpisy w dziale „Ostatnie odkrycia” są dobierane ręcznie.
+Sprawdź zestawienie liczebności, odnośniki i podgląd, a potem opublikuj pliki `indeks.js`, `indeks-start.js` oraz `nazwiska.html`. Opcja `--kontrola` w `indeks.py` pozwala najpierw sprawdzić publiczne strony bez zapisywania indeksu. Przy zmianie układu kronik mogą być potrzebne poprawki w selektorach skryptu. Okładki, podpisy mapy, linki na kartach i wpisy w dziale „Ostatnie odkrycia” są dobierane ręcznie.
 
 Sam skrypt `sprawdz.py` nie wymaga internetu. Sprawdza pliki, spójność indeksu i główne linki kart. Jeśli masz lokalne kopie stron pod nazwami np. `biernatka.html` i `biernatka-o.html`, dodaj `--cache KATALOG`, aby zweryfikować również fragmenty odnośników w tych kopiach. Surowe kopie stron pozostają poza paczką.
 

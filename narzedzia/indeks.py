@@ -14,7 +14,7 @@ NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Racini
 # Pozycje rozpoznane na arkuszach (Gwieździn na osobnym wycinku 2269), w pikselach podglądu 1260 x 859
 PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127),(1104,61),(432,472)]
 # Epoki bez roku w kalendariach. Liczba służy tylko do ustawienia kolejności na osi czasu.
-ERAS = {'Połowa IX – połowa X w.': 850, 'Około lub po 982': 982, 'XII – początek XIII w.': 1101, 'Wczesna epoka żelaza': -600, 'ok. 500 lat przed naszą erą': -500, 'XV wiek': 1401}
+ERAS = {'Połowa IX – połowa X w.': 850, 'X–XI wiek': 901, 'Około lub po 982': 982, 'XII – początek XIII w.': 1101, 'Wczesna epoka żelaza': -600, 'ok. 500 lat przed naszą erą': -500, 'XV wiek': 1401}
 
 def read_page(job):
     slug, story, cache = job

@@ -148,13 +148,13 @@ Dziewiątego sierpnia zastąpiła im drogę pomorska szlachta z mieszczanami. Os
 
 Lindau trzymał z przeciwnikami zakonu, więc siódemkę można uznać za przechwałkę. Jeśli jednak miał choć trochę racji, załoga nad Czernicą musiała po tej wyprawie bardzo zmaleć.
 
-Na papierze miasto miało już wtedy następnego pana. Pięć lat przed tą wyprawą, w lipcu tysiąc czterysta sześćdziesiątego roku, polski król zastawił je za długi. Dostał je Włodek z Danaborza. Bronił dla króla Człuchowa i tak długo czekał na pieniądze, że zaczął łupić dobra wielkopolskich panów. Był tylko jeden kłopot. W Hammerstein siedział wróg. Król napisał to w dokumencie wprost i obiecał, że wyda miasto, kiedy tylko je odbierze. Tego samego dnia przebaczył też Włodkowi wszystkie napady. Kto kupił od jego ludzi zrabowanego konia albo krowę, mógł je zatrzymać. Włodek długo się tą obietnicą nie cieszył. Wojna skończyła się jesienią tysiąc czterysta sześćdziesiątego szóstego roku, a w maju następnego ścięto go w Kaliszu.
+Na papierze miasto miało już wtedy następnego pana. Pięć lat przed tą wyprawą, w lipcu tysiąc czterysta sześćdziesiątego roku, polski król zastawił je za długi. Dostał je Włodek z Danaborza. Bronił dla króla Człuchowa i tak długo czekał na pieniądze, że zaczął łupić dobra wielkopolskich panów. Był tylko jeden kłopot. W Hammerstein siedział wróg. Król napisał to w dokumencie wprost i obiecał, że wyda miasto, kiedy tylko je odbierze. Tego samego dnia przebaczył też Włodkowi wszystkie napady. Kto kupił od jego ludzi zrabowanego konia albo krowę, mógł je zatrzymać. A ponieważ zamek w Człuchowie otaczali wrogowie, Włodek mógł się z nimi umawiać na rozejm, żeby przewieźć jedzenie. Włodek długo się tą obietnicą nie cieszył. Wojna skończyła się jesienią tysiąc czterysta sześćdziesiątego szóstego roku, a w maju następnego ścięto go w Kaliszu.
 
 Rok po wyprawie na Pomorze załoga niewiele już miała do powiedzenia. W ostatnich dniach lipca tysiąc czterysta sześćdziesiątego szóstego roku na zamku w Człuchowie rozegrała się scena, którą zapisał Długosz. Zamek był wtedy w rękach saskich najemników. Gdy ich dowódca wyszedł z ludźmi za bramę, dwaj księża, nauczyciel i kilku kleryków zamknęli ją za nim. Potem wyłamali drzwi wieży więziennej, spuścili na dno sieci myśliwskie i wyciągnęli siedemnastu więźniów króla. Z góry poleciały na Sasów kamienie. Uciekali na wpół ubrani i boso. Miasta Debrzno i Hammerstein, pisze kronikarz, natychmiast poddały się królowi. Wrogie załogi wyrzucono. Niecałe trzy miesiące później wojna się skończyła, a Czarne zostało przy królu Polski.
 
 Jeszcze raz usłyszymy o tej okolicy w maju tysiąc czterysta dziewięćdziesiątego piątego roku. Ludzie Materny, z którym Gdańsk toczył prywatną wojnę, uprowadzili gdańskich panów. Pościg dogonił ich na łące nad Gwdą, niedaleko Hammerstein, kiedy odpoczywali i zabierali się do jedzenia. Sam Materna pojechał właśnie do wsi po coś do picia i chciał, żeby upieczono mu tam kury. To go uratowało. Porwanych odbito, trzech napastników zginęło, ośmiu zabrano do Gdańska, wśród nich chłopca. Siedmiu ścięto na rynku. Chłopca ktoś wyprosił.
 
-_Źródła 117, 118, 62, 573, 574, 577, 579._
+_Źródła 117, 118, 62, 573, 574, 577, 579, 580._
 
 ### 11. Dwieście florenów na mieście (1478–1545)
 
@@ -2941,3 +2941,5 @@ _Źródła 55, 56, 57, 51, 1, 29._
 578. [Aleksander Kraushar, Sprawa Zygmunta Unruga, t. 2, 1890](https://archive.org/details/sprawazygmuntau00kraugoog) — S. 198–219: sejm z 1726 r., odkupienie dóbr w 1730 r., śmierć Unruga 1 V 1732 r. Odczyt z tekstu cyfrowego.
 
 579. [Codex epistolaris saeculi decimi quinti, t. 1 (1876), nr 177](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=435) — S. 197–199: król przebacza Włodkowi z Danaborza napady, Poznań, 19 VII 1460 r. Po łacinie. Odczyt ze skanu.
+
+580. [Codex epistolaris saeculi decimi quinti, t. 1 (1876), nr 179](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=438) — S. 200–202: ugoda króla z Włodkiem z Danaborza o koszty obrony Człuchowa, Poznań, 19 VII 1460 r. Po łacinie. Odczyt ze skanu.

@@ -376,11 +376,11 @@ Z połowy osiemnastego wieku pochodzi katolicki kościół Wniebowzięcia Najśw
 
 W środku stoi kamienna chrzcielnica. Opisuje się ją jako gotycką. Jej datowanie na czternasty wiek jest przypuszczeniem. Możliwe więc, że jest starsza od ścian o kilka stuleci.
 
-Kościół miał cztery dzwony. Opisał je ksiądz Romuald Frydrychowicz w książce z tysiąc dziewięćset dwudziestego szóstego roku. Tylko jeden, ulany w Szczecinku, był młodszy od kościoła. Najstarszy pochodził z tysiąc pięćset dziewięćdziesiątego ósmego roku i miał na sobie imiona ludzi, którzy za niego zapłacili. Ksiądz tych imion nie przepisał. Na innym David Bieck odlał prośbę do Matki Boskiej i własne nazwisko.
+Kościół miał cztery dzwony. Opisał je ksiądz Romuald Frydrychowicz w książce z tysiąc dziewięćset dwudziestego szóstego roku. Tylko jeden, ulany w Szczecinku, był młodszy od kościoła. Najstarszy pochodził z tysiąc pięćset dziewięćdziesiątego ósmego roku i miał na sobie imiona ludzi, którzy za niego zapłacili. Ksiądz tych imion nie przepisał. Zrobił to czterdzieści lat wcześniej niemiecki inwentarz. Wdowa Kattrna Kunterspin. Johannes van Wolde. Henningk. Na końcu dolnoniemieckie słowo, które znaczy chyba dar. Ponad czterysta lat temu wdowa imieniem Katarzyna dołożyła się do dzwonu. Jej imię dzwoniło długo po niej. Na innym David Bieck odlał prośbę do Matki Boskiej i własne nazwisko.
 
 Skąd w kościele dzwony starsze od niego? Może przetrwały pożar i czekały, aż będzie je gdzie zawiesić. Może przywieziono je skądinąd. Książka tego nie mówi.
 
-_Źródła 23, 3, 13, 14, 63, 64, 120, 190, 217, 218, 226, 303, 565, 570._
+_Źródła 23, 3, 13, 14, 63, 64, 120, 190, 217, 218, 226, 303, 565, 570, 582._
 
 ### 23. Piasek na stu włókach (1664)
 
@@ -444,11 +444,15 @@ Jest też opowieść, którą przechowała rodzina Rekowskich. W roku rozbioru k
 
 Przez miasto przetoczyły się jeszcze wojny napoleońskie. Miejscowy folder wymienia zniszczenia z tysiąc osiemset siódmego roku. Jedno opracowanie pisze, że do tysiąc osiemset szesnastego roku stał budynek ratusza, w którym ewangelicy mieli zbór. W odpowiedziach miasta z tysiąc siedemset siedemdziesiątego siódmego roku czytamy jednak, że ratusza nie było. Może zbudowano go później. Tego nie wiemy. Trzydziestego maja tysiąc osiemset dziewiętnastego roku poświęcono nowy zbór, już murowany. Można w nim było zobaczyć ołtarz i ambonę przeniesione ze starszego budynku. Organy zbudowano nowe, dwunastogłosowe. W wieżyczce były dwa dzwony. Wśród zapamiętanych sprzętów znalazł się też anioł chrzcielny, zawieszony nad głowami wiernych.
 
+Późniejszy spis wymienia trzy dzwony. Największy miał na sobie całą władzę miasta: burmistrza Eggerta, pastora Loecka, skarbnika Magnusa i czterech radnych. Przez dziewięćdziesiąt osiem lat ich nazwiska wisiały nad Hammersteinem. W lipcu tysiąc dziewięćset siedemnastego roku dzwon oddano na wojnę. Nazwiska znamy tylko dlatego, że napis przepisała wcześniej gazeta.
+
+Miasto znało te głosy na pamięć. O zachodzie słońca dzwoniono na pacierz. Kiedy ktoś umarł, dzwon odzywał się trzy razy. Jeśli mały, umarło dziecko. Jeśli duży, dorosły.
+
 Rok wcześniej własny kościół zbudował Wehnershof, wieś w dobrach Hammerstein. Jej mieszkańcy należeli dotąd do parafii w Schönau. Tamtejszy pastor protestował, ale kilku gospodarzy i tak się porozumiało. Postawili mały drewniany kościół. Pod koniec stulecia miał dach z papy, wieżyczkę z dwoma dzwonami i ambonę połączoną z ołtarzem.
 
 Do sądu w Czarnem przychodzili nie tylko mieszczanie. W sierpniu tysiąc osiemset pierwszego roku sędzia Hugo napisał list w sprawie kobiety z Chocińskiego Młyna. Młynarz źle ją traktował, a jej ojciec chciał go za to pozwać. Rok później sędzia wrócił do tej rodziny z gorszego powodu. Dwaj ludzie mieli zabić młynarza. Przyznali, że zapłaciła im jego teściowa. Dostali siedem talarów, trzy koszule, trzy pary butów i pończochy. Młynarz schwytał ich z pomocą dwóch parobków, a Hugo poprowadził śledztwo. Niedoszli zabójcy trafili do więzienia, a młynarz dostał rozwód.
 
-_Źródła 3, 25, 23, 6, 66, 119, 215, 214, 216, 226, 276, 277, 278, 279, 282, 295, 296, 300, 307, 308, 401, 402, 547, 575._
+_Źródła 3, 25, 23, 6, 66, 119, 215, 214, 216, 226, 276, 277, 278, 279, 282, 295, 296, 300, 307, 308, 401, 402, 547, 575, 581._
 
 ### 26. Starosta z mennicy (1753–1795)
 
@@ -2943,3 +2947,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 579. [Codex epistolaris saeculi decimi quinti, t. 1 (1876), nr 177](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=435) — S. 197–199: król przebacza Włodkowi z Danaborza napady, Poznań, 19 VII 1460 r. Po łacinie. Odczyt ze skanu.
 
 580. [Codex epistolaris saeculi decimi quinti, t. 1 (1876), nr 179](https://www.digitale-sammlungen.de/de/view/bsb11329486?page=438) — S. 200–202: ugoda króla z Włodkiem z Danaborza o koszty obrony Człuchowa, Poznań, 19 VII 1460 r. Po łacinie. Odczyt ze skanu.
+
+581. [F. Mertinat, Die Glocken der evangelischen Kirchen in der Grenzmark](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/50389/edition/46108) — „Grenzmärkische Heimatblätter” 18 (1942), s. 135–136, hasło Hammerstein. Trzy dzwony, napisy i zwyczaje dzwonienia. Odczyt ze skanu.
+
+582. [Die Bau- und Kunstdenkmäler der Provinz Westpreussen, Kreis Schlochau, 1887](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) — T. 1, z. 4, s. 397, hasło Hammerstein. Pełne napisy z czterech dzwonów kościoła katolickiego. Odczyt ze skanu.

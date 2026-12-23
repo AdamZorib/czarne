@@ -130,3 +130,5 @@
 .zadanie{margin:22px 0}.zadanie img{display:block;max-width:100%;height:auto;border:1px solid #cfcbbd;border-radius:6px}.zadanie figcaption{margin-top:8px;font-size:.86rem;color:#66665c}.zadanie figcaption a,.odpowiedz a{text-decoration:underline;text-underline-offset:3px}
 .pytania li{margin:0 0 8px}.odpowiedz{margin:18px 0 0;border:1px solid var(--line,#ddd8c8);border-radius:10px;background:#fffdf6;padding:4px 20px}.odpowiedz summary{cursor:pointer;padding:10px 0;font:700 1rem DM,Arial,sans-serif;color:#1d4535}.odpowiedz li{margin:0 0 8px}
 @media print{.odpowiedz{display:none}}
+
+#slowa .rail li{grid-template-columns:minmax(0,330px) minmax(0,1fr)}@media(max-width:760px){#slowa .rail li{grid-template-columns:1fr}#slowa .rail p{grid-row:auto}}

@@ -1,6 +1,6 @@
 # Ziemia Czarne
 
-Niezależny portal historyczny Adama Birosza. Łączy 12 kronik miejscowości z gminy Czarne. Wyczechy i Łoża mają osobne kroniki, choć należą do jednego sołectwa. Wykaz można sprawdzić [na stronie gminy](https://czarne.pl/solectwa.html).
+Niezależny portal historyczny Adama Birosza. Łączy 13 kronik: 12 miejscowości z gminy Czarne i sąsiednie Olszanowo z gminy Rzeczenica. Wyczechy i Łoża mają osobne kroniki, choć należą do jednego sołectwa. Wykaz można sprawdzić [na stronie gminy](https://czarne.pl/solectwa.html).
 
 ## Czarne i Hammerstein
 
@@ -17,6 +17,10 @@ Aby przetestować także kopiowanie linków i zakładki w warunkach zbliżonych 
 ```sh
 python3 -m http.server 8000 --bind 127.0.0.1
 ```
+
+## Olszanowo · 23 grudnia 2026
+
+Dołączono kronikę Olszanowa (niem. Elsenau). Wieś leży w gminie Rzeczenica, dlatego ma osobną kartę „Po sąsiedzku”, a tabele dla gminy Czarne jej nie obejmują. Osobne zestawienie jest w `porownania.html#olszanowo`. W `przodkowie.html#kataster` dodano wskazówki do indeksu pruskiego katastru z lat 1772–1773. Autor indeksu zastrzega przedruk, dlatego portal podaje tylko pisownię nazw i liczbę wierszy.
 
 ## Krzemieniewo, Nadziejewo i Kijno · 21 grudnia 2026
 
@@ -70,16 +74,16 @@ Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny
 
 ## Zawartość po dodaniu Czarnego
 
-Indeks z 22 grudnia 2026 r. obejmuje 24 strony, po dwie dla każdej miejscowości. W portalu można wyszukać 5119 pozycji, a w kalendarium jest 1599 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 22 grudnia 2026 r. obejmuje 24 strony, po dwie dla każdej miejscowości. W portalu można wyszukać 5444 pozycji, a w kalendarium jest 1654 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
-| Miejscowości | 12 |
-| Części kronik | 717 |
-| Rozdziały opowieści | 389 |
-| Indeksy osób | 670 |
-| Dokumenty i ilustracje | 615 |
-| Bibliografie | 2716 |
+| Miejscowości | 13 |
+| Części kronik | 774 |
+| Rozdziały opowieści | 422 |
+| Indeksy osób | 721 |
+| Dokumenty i ilustracje | 664 |
+| Bibliografie | 2850 |
 
 ## Odświeżanie po zmianach w kronikach
 

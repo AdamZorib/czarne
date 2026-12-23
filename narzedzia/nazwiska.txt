@@ -1,13 +1,17 @@
 # Nazwiska do wspólnego skorowidza (nazwiska.html). Wiersz: Nazwisko|odmianka|odmianka !wyjątek # uwaga
 # Wyjątek to nazwa miejscowości albo slug:kotwica. Pomija trafienie, które nie jest nazwiskiem mieszkańca.
 # Wpisujemy osoby z dokumentów sprzed 1950 roku. Nie dopisujemy osób żyjących ani autorów opracowań.
+Affelt
+Agricola # Pastor w Olszanowie i jego rodzina. To także nazwisko dawnych uczonych, dlatego sprawdź, o kogo chodzi.
 Anclam, Tylike von|Tylike
 Auanten
 Bakso
 Balkow
 Balso
+Bansen
 Bartelsche
 Bartz
+Batkau, Batkanin|Batkau|Batkanin
 Becker # Płatnik z Wyczech w 1570 roku i osoby z XX wieku. Pokrewieństwa nic nie dowodzi.
 Beer # Ród z podania o przywileju Bińcza i rodzina garbarza z Czarnego. Nic nie wskazuje na związek między nimi.
 Behling
@@ -17,10 +21,14 @@ Benfke
 Bentler
 Berend, Berent|Berend|Berent
 Berg !Raciniewo !Czarne !Bińcze !Biernatka !Wyczechy !Łoża !Krzemieniewo !Domisław !Nadziejewo !Sierpowo !Kijno
+Berndt
 Bernkows
 Bernsten
 Betner
+Bettac
 Beyer !Bińcze !Krzemieniewo
+Binkowsky
+Birckholtz
 Bleck
 Blum
 Bohnstedt
@@ -45,8 +53,9 @@ Dallmann
 Damerow
 Damrau
 Dennin
-Dieckmann # Pastor z Olszanowa. Nadzorował szkoły w trzech wsiach.
+Dieckmann # Pastor z Olszanowa w latach 1884–1911. Nadzorował też szkoły w sąsiednich wsiach.
 Dietz
+Dittberner, Dittbernerin|Dittberner|Dittbernerin
 Dittmer, Dittmar|Dittmer|Dittmar|Ditmer # Dwaj mieszkańcy sąsiednich wsi przyjęli obywatelstwo Gdańska, jeden w 1727, drugi w 1746 roku.
 Doeke
 Dogs
@@ -61,10 +70,12 @@ Draheim
 Drat
 Dumke, Dumcke|Dumke|Dumcke|Dumske
 Dumkow
+Eggiert, Eggert|Eggiert|Eggert
 Ehrenwerth
 Ephraim
 Eymann
 Fabricius # Joachim w 1591 roku został pastorem Domisławia i Nadziejewa. Johann z Bińcza działał ponad sześćdziesiąt lat później.
+Fahr
 Fahrenheid
 Fetkenauer
 Feuerbach
@@ -72,12 +83,16 @@ Flehmer
 Foytke
 Franck, Frank|Franck|Frank
 Freundlich
+Fuchs
 Galimski|Galimsk
 Gamp
 Gause
 Gehrke !Łoża # Nauczyciel z Sokola uczył także dzieci z Kijna.
 Gerdtke
+Gerloff
 Gerwin
+Gierth
+Gieschke
 Goltz
 Gottschalk
 Götzendorff, von|Gotzendorff|Götzendorf|Götzendorff !Sierpowo
@@ -89,10 +104,12 @@ Grossmann|Grossmann|Grossmanin
 Groth, Grothe|Groth|Grothe
 Grunewald
 Grützmacher
+Günther
 Gutzke
 Gutzmann
+Hahn
 Hartwich
-Hass
+Hass, Haß|Hass|Haß
 Heise !Bińcze
 Heller
 Hertzberg
@@ -107,10 +124,13 @@ Holzenbach
 Hoppa
 Hoppe
 Hotter
+Hüffer
 Hutt
 Ingwer
 Jaffé
 Janke
+Kasch
+Kauckenbeckier
 Kaul
 Ketzell
 Kiełpiński|Kiełpińsk
@@ -118,12 +138,15 @@ Klaaßen
 Klaffke|Klaffkego
 Klagge
 Klarsen # Właściciel mleczarni w Krzemieniewie. W 1913 roku kupił gospodarstwo w Hansfelde, najpewniej w Nadziejewie.
+Klat
+Kleinschmidt
 Kleist
 Klettke
 Klutsche
 Knut, Kasper|Knut
 Koch
 Kofahl
+Koglinin, Koglin|Koglinin|Koglin
 Kohlmeier
 Kollin
 Konarski|Konarsk|Konarsc
@@ -135,32 +158,44 @@ Kramm
 Kranz
 Krause # Nazwisko pospolite. W kronikach noszą je różni ludzie.
 Kretschmer
+Krickau
 Kropp
+Krüger !olszanowo:urna
 Krull, Kroll|Krull|Kroll
+Krumheuer
 Kruse
 Kumerow
 Kumm
 Kuntz
 Kutz
+Kwantin
 Larrau
+Lentzin, Lentz|Lentzin|Lentz
 Lindenblatt
 Lisitzki|Lisitzk
 Lobig # Sprzedawca gospodarstwa z browarem w Hansfelde i jego kupiec z Krzemieniewa występują w tej samej notatce z 1913 roku.
+Lock
+Loewenthal, Löwenthal|Loewenthal|Löwenthal
 Löscher
+Maaß, Maass|Maaß|Maass
 Mackensen
 Manke
 Manteuffel|Manteuff|Manteufel|Mantenfel
+Manthey
 Marquardt
 Marun
 Maske|Maske|Maskke
 Mehling
 Meier
+Michaelis
 Miethke
 Molkenthin
-Müller !Wyczechy !domislaw:kaplica # Nazwisko pospolite. W kronikach noszą je różni ludzie.
+Müller, Muller|Müller|Muller !Wyczechy !domislaw:kaplica # Nazwisko pospolite. W kronikach noszą je różni ludzie.
+Nast
 Neidel
 Neumann, Neuman|Neumann|Neuman
 Nitz !Raciniewo
+Noske
 Orthmann
 Paetz
 Pahl
@@ -171,23 +206,31 @@ Patzwald
 Pauly
 Petzin
 Pfefferkorn
+Pflug, Phlug|Pflug|Pflugowie|Pflugów|Phlug
 Pich
 Polnitz, von|Polnitz
 Pommerening
 Priebe
+Pries
 Przytarski|Przytarsk|Przytarsc
 Przywidzki|Przywidzk|Przycvidsk
 Pukall
 Puttkammer
 Putzwaldt
-Raddatz
+Raddatz, Radatz|Raddatz|Radatz
+Radug
 Ramel
 Raschke
 Raytz
 Reddies # Gospodarz przy hucie w 1896 roku i właściciel gospody w Bińczu w 1942 roku. Czy to jedna rodzina, nie wiemy.
 Rehbronn
+Reichmann
+Rekow
+Rentzell
 Retzlaff
+Richter
 Rieck
+Rix
 Rock
 Roeglien
 Rosenberg
@@ -201,6 +244,7 @@ Saleske
 Salinger
 Schacht
 Schalow
+Scharmer
 Schenrog
 Schikorra
 Schlaak
@@ -216,6 +260,7 @@ Semerau
 Semronn
 Sengpiel
 Senkpiel
+Sietze
 Sommer
 Somnitz
 Spann
@@ -227,9 +272,12 @@ Steffen
 Steinhaus
 Stendell
 Stolpmann
+Teschkie, Teschke|Teschkie|Teschke
 Tetzlaff
 Timm
 Tolks
+Topel
+Traun
 Tulichius
 Unruh
 Utke
@@ -246,16 +294,25 @@ Wentzlaff
 Werner !Czarne
 Wernick
 Wiese
+Wietholz, Bettac z domu Wietholz|Wietholz
+Wieziołowski|Wieziołowsk|Wiesiołowsk
 Wilckens, Wilkens|Wilckens|Wilkens
 Willisen, Willissen|Willisen|Willissen
+Winckiel, Winckel|Winckiel|Winckel
 Winter|Winterów|Winterow|Winterami # Właściciele części Bińcza w XVI wieku.
+Witt
 Wohlgemuth
+Woystin
 Zabel
+Zadaw
+Zander
 Zart
+Zastrau
 Ziegenhagen
 Ziesmann
 Zihm
 Zill
 Zimerman|Zimerman|Zimmerman
 Zitzewitz
+Zühlke
 Zühlsdorff

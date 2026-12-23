@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pobieranie i sprawdzanie lokalnego indeksu 12 kronik. Python 3.10+ oraz lxml."""
+"""Pobieranie i sprawdzanie lokalnego indeksu 13 kronik. Python 3.10+ oraz lxml."""
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.request import urlopen, Request
@@ -9,12 +9,12 @@ import argparse, json, re, datetime
 from lxml import html
 ROOT = Path(__file__).resolve().parents[1]
 PAGES = 'https://adamzorib.github.io/'
-PLACES = 'biernatka bincze domislaw kijno krzemieniewo loza nadziejewo raciniewo sierpowo sokole wyczechy czarne'.split()
-NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Raciniewo Sierpowo Sokole Wyczechy Czarne'.split()
+PLACES = 'biernatka bincze domislaw kijno krzemieniewo loza nadziejewo raciniewo sierpowo sokole wyczechy czarne olszanowo'.split()
+NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Raciniewo Sierpowo Sokole Wyczechy Czarne Olszanowo'.split()
 # Pozycje rozpoznane na złożonych arkuszach, w pikselach podglądu 1260 x 859
-PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127)]
+PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127),(1104,61)]
 # Epoki bez roku w kalendariach. Liczba służy tylko do ustawienia kolejności na osi czasu.
-ERAS = {'Wczesna epoka żelaza': -600, 'XV wiek': 1401}
+ERAS = {'Wczesna epoka żelaza': -600, 'ok. 500 lat przed naszą erą': -500, 'XV wiek': 1401}
 
 def read_page(job):
     slug, story, cache = job
@@ -71,6 +71,8 @@ def build(cache):
                     keys[current]=[clean(el),[]]
                 else:
                     t=clean(el) if el.tag!='tr' else ' · '.join(clean(v) for v in el)
+                    # Krótkie pozycje listy, np. nazwiska, nie kończą się kropką. W wynikach oddziela je przecinek.
+                    if t and el.tag=='li' and el.getnext() is not None and t[-1] not in '.,;:!?”': t+=','
                     if t: keys[current][1].append(t)
             for key, (title,pars) in keys.items():
                 if not pars:

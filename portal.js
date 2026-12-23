@@ -40,6 +40,27 @@ function locate(s,term,at=0){
  if(term==='loza')while(j>=0&&(/[a-z]/.test(s.charAt(j-1))||/[a-z]/.test(s.charAt(j+4))))j=s.indexOf(term,j+1);
  return j;
 }
+// Odmiana słów: „szkole” ma trafić także na „szkoła”, a „w Sokolu” na „Sokole”.
+const small=new Set('w we z ze i a o u na do od po za nad pod przy dla oraz the der die das in im'.split(' '));
+const placeForms={biernatk:'biernatka',bincz:'bincze',lozy:'loza',loze:'loza',wyczech:'wyczechy',raciniew:'raciniewo',domislaw:'domislaw',nadziejew:'nadziejewo',sokol:'sokole',krzemieniew:'krzemieniewo',sierpow:'sierpowo',kijn:'kijno',czarnem:'czarne',czarneg:'czarne'};
+function stem(t){
+ if(t.length<5||/[^a-z]/.test(t))return '';
+ if(/^kosci[eo]l/.test(t))return 'kosci(?:o|e)l';
+ const m=t.match(/^(.{3,}r)ze$|^(.{4,}?)(?:owie|ami|ach|ego|emu|ych|ich|om|ow|em|ie|iu|ej|ym|im|ia|y|i|a|e|u|o)$/);
+ return m?(m[1]||m[2]):t;
+}
+const stemRules=new Map();
+function stemRule(t){
+ if(!stemRules.has(t)){const s=stem(t);stemRules.set(t,s?new RegExp('(^|[^a-z])('+s+'[a-z]*)'):null)}
+ return stemRules.get(t);
+}
+// 2: słowo dokładnie, 1: to samo słowo w innej formie, 0: brak
+function hit(s,t){return locate(s,t)>=0?2:stemRule(t)?.test(s)?1:0}
+function inPlace(r,t){
+ if(r.aliases.includes(t))return true;
+ for(const k in placeForms)if(t.startsWith(k)&&t.length-k.length<4&&r.aliases.includes(placeForms[k]))return true;
+ return false;
+}
 const data=rows.concat(dates.map(([,i,t,desc,a])=>[i,'t',a,t,desc])).map(([i,type,anchor,title,s=''],seq)=>{
  const key=type==='w'?'w-'+i:[type,places[i].id,anchor,(type==='p'||type==='t')?title:'',type==='t'?s.slice(0,40):''].join('|');
  return {i,type,title,s,seq,key,link:url(i,anchor,type==='o'||(type==='p'&&places[i].id==='czarne')),ft:fold(title),fc:fold(s),aliases:fold(places[i].name+' '+places[i].de+' '+german(places[i].de))};
@@ -178,7 +199,7 @@ function loadTexts(){
 }
 $('#query').addEventListener('focus',loadTexts,{once:true});
 function fragment(s,limit){
- const x=fold(s);const starts=terms.map(t=>locate(x,t)).filter(n=>n>=0);
+ const x=fold(s);const starts=terms.map(t=>{const j=locate(x,t);const m=j<0&&stemRule(t)?.exec(x);return m?m.index+m[1].length:j}).filter(n=>n>=0);
  const start=Math.max(0,(starts.length?Math.min(...starts):0)-70);
  const from=start?Math.max(0,s.lastIndexOf(' ',start)+1):0;
  let str=s.slice(from,from+limit);
@@ -191,8 +212,9 @@ function mark(s){
  if(plain.length!==s.length)return esc(s);
  let ranges=[];
  for(const t of terms){
-  let j=0;
-  while((j=locate(plain,t,j))!==-1){ranges.push([j,j+t.length]);j+=t.length}
+  let j=0,exact=false;
+  while((j=locate(plain,t,j))!==-1){ranges.push([j,j+t.length]);j+=t.length;exact=true}
+  if(!exact&&stemRule(t))for(const m of plain.matchAll(new RegExp(stemRule(t).source,'g'))){const at=m.index+m[1].length;ranges.push([at,at+m[2].length])}
  }
  ranges.sort((a,b)=>a[0]-b[0]||b[1]-a[1]);
  let r='',p=0;
@@ -230,24 +252,31 @@ function savedList(){
 $('#savedButton').onclick=()=>{openModal('Zapisane','saved');savedList()};
 function refresh(){
  const q=fold($('#term').value),place=$('#findPlace').value,kind=$('#findType').value;
- terms=[...new Set(q.split(/\s+/).filter(Boolean).map(t=>variants.get(t)||t))].slice(0,16);
+ const words=q.split(/[\s,;.?!„”"()]+/).filter(Boolean),main=words.filter(t=>!small.has(t));
+ terms=[...new Set((main.length?main:words).map(t=>variants.get(t)||t))].slice(0,16);
  const scored=[];
  for(const r of data){
   if(place!==''&&r.i!==+place || kind&&r.type!==kind)continue;
-  let points=0,ok=true;
+  let points=0,ok=true,own=false,other=false;
   for(const t of terms){
-   if(locate(r.ft,t)>=0)points+=10;
+   const a=hit(r.ft,t);
+   if(r.i!==null&&r.type!=='w'&&inPlace(r,t))own=true;else other=true;
+   if(a===2)points+=10;
+   else if(a===1)points+=8;
    else if(locate(r.fc,t)>=0)points+=4;
-   else if(r.aliases.includes(t))points+=1;
+   else if(hit(r.fc,t))points+=3;
+   else if(inPlace(r,t))points+=1;
    else {ok=false;break}
   }
   if(!ok)continue;
+  // „szkoła w Sokolu”: najpierw kronika Sokola, potem sąsiedzi.
+  if(own&&other)points+=16;
   if(q){
    if(locate(r.ft,terms.join(' '))>=0)points+=13;
    if(r.type==='b'&&terms.some(t=>t.length>=4&&r.ft.includes(t)))points+=54;
-   if(r.type==='s')points+=terms.some(t=>t.length>=4&&r.ft.includes(t))?30:12;
-   if(r.type==='p'&&terms.some(t=>locate(r.ft,t)>=0))points+=12;
-   if(r.type==='w'&&terms.every(t=>r.aliases.includes(t)))points+=42;
+   if(r.type==='s')points+=terms.some(t=>t.length>=4&&hit(r.ft,t))?30:12;
+   if(r.type==='p'&&terms.some(t=>hit(r.ft,t)))points+=12;
+   if(r.type==='w'&&terms.every(t=>inPlace(r,t)))points+=42;
    if(locate(r.fc,terms.join(' '))>=0)points+=3;
    points+=({b:2,s:2,w:3,p:4,k:3,o:1,d:2,t:2,z:0})[r.type];
   }else if(!kind && r.type==='w')points=2;else if(!kind&&r.type==='b')points=1;

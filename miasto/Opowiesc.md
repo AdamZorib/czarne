@@ -254,13 +254,13 @@ Reformacja dotarła na ziemię człuchowską w szesnastym wieku. Znamy imię duc
 
 Kiedy nowe wyznanie przyjęło się w samym mieście? Agathon Harnoch, który opisał ewangelickie kościoły w Prusach, uważał, że gmina powstała tu wkrótce po wystąpieniu Lutra. Freytag kładł początek dopiero mniej więcej na koniec szesnastego wieku. Dokumentu, który by to rozstrzygnął, żaden z nich nie wskazał. Nie ma też zgody, kiedy ewangelicy stracili farę, czyli kościół parafialny. Starszy historyk Hartknoch podaje rok tysiąc pięćset dziewięćdziesiąty szósty, inni tysiąc sześćset dziesiąty. Trzymamy się tej drugiej daty.
 
-Straconą farą był kościół Mariacki, z którego ewangelicy przez pewien czas korzystali. Zanim zdobyli pozwolenie, żeby spotykać się w ratuszu, upłynęły dwa lata. W ciągu tygodnia mieszkańcy przychodzili tam w sprawach miejskich. Teraz mieli wracać także na modlitwę.
+Straconą farą był kościół Mariacki, z którego ewangelicy przez pewien czas korzystali. Zanim zdobyli pozwolenie, żeby spotykać się w ratuszu, upłynęły dwa lata. Pastor Erasmus Jancke stracił tymczasem urząd z powodu wyznania. W czerwcu tysiąc sześćset dwunastego roku objął parafię w Kobylnicy koło Słupska. W ciągu tygodnia mieszkańcy przychodzili tam w sprawach miejskich. Teraz mieli wracać także na modlitwę.
 
 Dla katolików dzieje parafii też mają więcej niż jeden początek. Średniowieczna wzmianka mówi o kościele podległym plebanowi z Sokola. Dzisiejszy wykaz diecezjalny przy dacie erygowania parafii w Czarnem podaje rok tysiąc sześćset siedemnasty. Wtedy właśnie kościelne dekrety łączyły parafie i utworzyły dekanat hamersztyński. Data może więc oznaczać uporządkowanie sieci parafii, a nie narodziny tej jednej. W przewodniku po samym budynku znajdziemy rok późniejszy o blisko półtora stulecia.
 
 Ratusz jeszcze wielokrotnie powracał w sporach o prawo do odprawiania nabożeństw. Wcześniej jednak z północy nadeszła wiadomość o zbliżających się żołnierzach.
 
-_Źródła 8, 23, 13, 65, 195, 226, 225, 219._
+_Źródła 8, 23, 13, 65, 195, 226, 225, 219, 693._
 
 ### 17. Starostwo po mężu i po teściu (1613–1676)
 
@@ -448,7 +448,7 @@ Razem z plebanią Buggesa spłonęły księgi kościelne. Beyer trafił w szkoln
 
 Wojna podesłała miastu jeszcze jednego gościa. W lipcu tysiąc siedemset sześćdziesiątego pierwszego roku brygadier Krasnoszczokow, dowódca Kozaków, napadł na pruską placówkę pod Karlinem. Nie udało się. Dostał ranę i kazał się zawieźć do Hammerstein, z dala od strzelaniny. U kogo leżał i czy wyzdrowiał, nie wiemy.
 
-_Źródła 217, 218, 219, 63, 226, 228, 301, 479, 456, 560, 16, 667, 685, 692._
+_Źródła 217, 218, 219, 63, 226, 228, 301, 479, 456, 560, 16, 667, 685, 692, 693._
 
 ### 25. Kto mógł wziąć drzewo z lasu (1764–1819)
 
@@ -3369,3 +3369,5 @@ _Źródła 55, 56, 57, 51, 1, 29._
 691. [Francuskie wykazy oddziałów roboczych Stalagu II B](http://stalag2b.free.fr/leskommandos.htm) — Zdjęcia dokumentów z archiwum w Caen: stan na koniec września 1944 r. według okręgów i na 1 I 1945 r. Odczyt ze skanów.
 
 692. [N. G. Benwitz, Nachrichten über die Entstehung des Dorfes Tarnowke, „Preußische Provinzial-Blätter”, t. 3 (1830)](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=350) — S. 325 i 327–329: Johann Christian Weise, wcześniej rektor w Hammersteinie. Według ksiąg parafii w Tarnówce. Odczyt ze skanu.
+
+693. [Łukasz Sikorra, Czarne (Hammerstein), zbór ewangelicki](https://poewangelicku.pl/przewodnik/dziedzictwo/czarne.html) — Atlas dziedzictwa, poewangelicku.pl. Lista pastorów według Rhesy (1834) i życiorysy z księgi pastorów Prus Wschodnich i Zachodnich. Opracowanie wtórne.

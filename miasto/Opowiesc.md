@@ -1100,7 +1100,7 @@ Nauczyciel Klassen ułożył na odjezdnym wiersz. Żegnaj mi więc, kochany Hamm
 
 Był wśród uchodźców nauczyciel, który przyjechał sam. Żona i dziewięcioro dzieci zostali w Związku Radzieckim. W obozie dowiedział się, że wywieziono ich w zaplombowanych wagonach bydlęcych, nie wiadomo dokąd. Jego list odczytano w Reichstagu dwudziestego piątego czerwca. Pięć dni później obóz zamknięto.
 
-_Źródła 92, 91, 93, 94, 89, 184, 416, 415, 417, 414, 497._
+_Źródła 92, 91, 93, 94, 89, 184, 416, 415, 417, 414, 497, 693._
 
 ### 60. Praczki i zbieracze kul (1931–1932)
 

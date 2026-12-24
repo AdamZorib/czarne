@@ -3259,3 +3259,5 @@ _Źródła 55, 56, 57, 51, 1, 29._
 666. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) — Zakład Kartograficzny Dowództwa Okręgu Generalnego, Poznań 1920, s. 119. Hammerstein: „Czarne *, (Hamersztyn)”. Gwiazdka oznacza nazwę zatwierdzoną przez komisję w Toruniu. Odczyt ze skanu.
 
 667. [Georg Schwengel, dekret arcybiskupa Krzysztofa Szembeka dla archidiakonatu kamieńskiego](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) — Ad historiam ecclesiasticam Pomeraniae apparatus pauper, wyd. Toruń 1912–1915, s. 471–478. Tekst łaciński. Odczyt ze skanu.
+
+668. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) — Dodatek nadzwyczajny z 1 X 1874 do nr 39, s. 1 i 5, nr 35 (Hammerstein). Odczyt ze skanu.

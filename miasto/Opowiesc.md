@@ -3285,3 +3285,5 @@ _Źródła 55, 56, 57, 51, 1, 29._
 676. [Schroetter i Engelhardt, Karte von Ost-Preussen, tabela na arkuszu XIX](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_019_XIX_Filehne_1796-1802_300dpi_RCIN.jpg) — „Statistisch-Topographische Tabelle”, stan z 1800 r., wiersz T: powiat chojnicki.
 
 677. [Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Czarne (0161)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf) — Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a, A i B oraz opis na s. 17. Rok wiercenia, głębokość i użytkownik każdej studni.
+
+678. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) — Pomiar pruskiego Sztabu Generalnego z 1874 r., wydanie 1877, druk z 1917 r. z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547).

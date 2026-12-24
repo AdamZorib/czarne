@@ -3283,3 +3283,5 @@ _Źródła 55, 56, 57, 51, 1, 29._
 675. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) — Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 r. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB.
 
 676. [Schroetter i Engelhardt, Karte von Ost-Preussen, tabela na arkuszu XIX](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_019_XIX_Filehne_1796-1802_300dpi_RCIN.jpg) — „Statistisch-Topographische Tabelle”, stan z 1800 r., wiersz T: powiat chojnicki.
+
+677. [Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Czarne (0161)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf) — Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a, A i B oraz opis na s. 17. Rok wiercenia, głębokość i użytkownik każdej studni.

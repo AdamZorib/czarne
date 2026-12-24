@@ -12,7 +12,7 @@ Bansen
 Bartelsche
 Bartz
 Batkau, Batkanin|Batkau|Batkanin
-Becker # Płatnik z Wyczech w 1570 roku i osoby z XX wieku. Pokrewieństwa nic nie dowodzi.
+Becker # Szlachta z Gockowa i Wyczech w XVI wieku oraz osoby z XIX i XX wieku. Pokrewieństwa nic nie dowodzi.
 Beer # Ród z podania o przywileju Bińcza i rodzina garbarza z Czarnego. Nic nie wskazuje na związek między nimi.
 Behling
 Behlke
@@ -200,7 +200,7 @@ Orthmann
 Paetz
 Pahl
 Pankenin, Panknin|Pankenin|Panknin
-Panske !Biernatka !Bińcze !Kijno !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sierpowo !Sokole !Wyczechy !Domisław
+Panske !Biernatka !Bińcze !Kijno !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sierpowo !Sokole !Wyczechy !Domisław !Biskupnica !Barkowo
 Patzwal
 Patzwald
 Pauly
@@ -337,3 +337,71 @@ Urbanowski
 Muszyński
 Sidorenko
 Lipkowski
+# --- Wsie dalszego sasiedztwa (24 XII 2026)
+Nueman
+Mielke
+Kaun
+Wilde
+Dunker, Dunkier|Dunker|Dunkier !Czarne
+Kröpke
+Horst
+Balk
+Gyrke
+Zollenkopf
+Hoehne
+Guse
+Wegner
+Ritgen
+Thiede
+Bannhagel
+Podlass
+Słupecki|Słupeck
+Wallenrode|Wallenrod # Konrad von Wallenrode, komtur człuchowski, później wielki mistrz zakonu.
+Urban
+Doroen
+Rocken
+Wehner
+Geelhaar
+Longere
+Gansen
+Block
+Levy
+Grudencz
+Wedelstaedt
+Prondzynski|Prondzynsk
+Bieber
+Münchow
+Michalke
+Rohde
+Pijoch
+Zcenge, Zcenger|Zcenge|Zcenger
+Parchelyn
+Eckhardi
+Steindorf
+Manske
+Asticker
+Hartwig
+Buttke
+Lettau # Powiatowy inspektor szkolny w Człuchowie.
+Hintze
+Wussow # Pruski kapitan, zginął w walce z Kozakami w 1760 roku.
+Rehsener
+Fuhlbrügge
+Wachtmann
+Engfer
+Kube
+Zimmermann
+Sabinski|Sabinsk
+Großhans
+Raffin
+Hübner
+Kruggel
+Fürstenberg
+Stropahl
+Barnikow
+Lübke
+Paher
+Gohlke
+Wrase
+Bahr !Bińcze !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sokole !Wyczechy
+Brüchert

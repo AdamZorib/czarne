@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pobieranie i sprawdzanie lokalnego indeksu 14 kronik. Python 3.10+ oraz lxml."""
+"""Pobieranie i sprawdzanie lokalnego indeksu 21 kronik. Python 3.10+ oraz lxml."""
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.request import urlopen, Request
@@ -13,6 +13,13 @@ PLACES = 'biernatka bincze domislaw kijno krzemieniewo loza nadziejewo raciniewo
 NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Raciniewo Sierpowo Sokole Wyczechy Czarne Olszanowo Gwieździn'.split()
 # Pozycje rozpoznane na arkuszach (Gwieździn na osobnym wycinku 2269), w pikselach podglądu 1260 x 859
 PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127),(1104,61),(432,472)]
+# nowe:start (wpisuje portal_nowe.py)
+NOWE = [('biskupnica', 'Biskupnica', 'Bischofswalde', 1037, 574), ('barkowo', 'Barkowo', 'Barkenfelde', 974, 718), ('rzeczenica', 'Rzeczenica', 'Stegers', 823, 240), ('gockowo', 'Gockowo', 'Gotzkau', 724, 355), ('drzonowo', 'Drzonowo', 'Schönau', 302, 44), ('gwda-wielka', 'Gwda Wielka', 'Groß Küdde', 208, 301), ('gwda-mala', 'Gwda Mała', 'Klein Küdde', 245, 316)]
+PLACES += [v[0] for v in NOWE]
+NAMES += [v[1] for v in NOWE]
+PINS += [v[3:] for v in NOWE]
+DE = {v[0]: v[2] for v in NOWE}
+# nowe:end
 # Epoki bez roku w kalendariach. Liczba służy tylko do ustawienia kolejności na osi czasu.
 ERAS = {'Połowa IX – połowa X w.': 850, 'X–XI wiek': 901, 'Około lub po 982': 982, 'XII – początek XIII w.': 1101, 'Wczesna epoka żelaza': -600, 'ok. 500 lat przed naszą erą': -500, 'XV wiek': 1401}
 
@@ -53,7 +60,7 @@ def build(cache):
             a=anchor(link,kind=='o' or (kind=='p' and slug in ('czarne','gwiezdzin')))
             rows.append([i,kind,a,title,content])
         name=NAMES[i]
-        old=first(page,'//*[@class="former"]').replace('Dawniej ','').strip()
+        old=DE.get(slug) or first(page,'//*[@class="former"]').replace('Dawniej ','').strip()
         chapter=first(book,'//*[@class="former"]')
         intro=first(page,'//*[@class="intro"]/p')
         if not old or not chapter or first(page,'//h1')!=name: raise ValueError(slug)
@@ -82,7 +89,7 @@ def build(cache):
                         for el in node[0].itersiblings():
                             if el.tag=='h3':break
                             if el.tag=='figure':pars.append(first(el,'.//figcaption/strong'))
-                if not pars and slug=='gwiezdzin':
+                if not pars:
                     pars=[first(art,'.//p')]
                 add('k',key,title,' '.join(pars))
         for el in page.xpath('//*[@id="indeks"]//div[@class="people"]/a|//*[@id="osoby"]/following-sibling::ul[@class="idx"][1]/li'):

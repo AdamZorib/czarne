@@ -26,6 +26,8 @@ Hasło o mieście zaczyna się od rzeki. Po polsku autor nazywa ją Czarną. Nie
 
 Kto ogląda starą pocztówkę, może nie znaleźć jej podpisu na współczesnej mapie. Pomaga wtedy ustalić, dokąd płynie woda i które miejscowości leżą najbliżej. W księgach starego powiatu wracają te same wsie. Ich nazwy też będziemy po drodze tłumaczyć.
 
+Zanim był tu zakon, okolicą rządził najpewniej kasztelan. Siedział w Szczytnie nad jeziorem, w drewnianym grodzie na wyspie, i pilnował ziemi pomorskiego księcia. Pól było niewiele, resztę zajmował las. Na początku czternastego wieku zakon zajął Pomorze i odkupił prawa do tego okręgu. Wsie zakładał od wschodu, od Człuchowa i Chojnic. Nad Czernicę dotarł dopiero po kilkudziesięciu latach.
+
 Na wschodnim brzegu rzeki, w okolicy późniejszego zamku, stała strażnica. Gminne opracowanie zabytków cofa jej dzieje do tysiąc trzysta osiemdziesiątego ósmego roku. Okolica należała wtedy do zakonu krzyżackiego, a na jego czele stał wielki mistrz. To od niego w tym samym roku panowie von Wedel pożyczyli pieniądze. Zapisali, że wypłacono je w mieście Hamersteyn. Słowo miasto pojawia się więc siedem lat wcześniej niż miejski przywilej. Na pograniczu państwa zakonnego i ziem książąt pomorskich nawet niewielka obsada takiego miejsca dawała oparcie ludziom, którzy przybywali rozmawiać w imieniu władców. Dopiero kilka lat później da się zajrzeć dokładniej w sprawy tych, którzy mieli zamieszkać tu na stałe.
 
 Cztery lata po tamtej pożyczce przejechali tędy Anglicy. Henryk, hrabia Derby, wracał z Prus i jechał aż do Wenecji. Siedem lat później został królem Anglii jako Henryk Czwarty. Jego skarbnik zapisywał każdy wydatek. Dwudziestego szóstego września tysiąc trzysta dziewięćdziesiątego drugiego roku orszak zatrzymał się w miejscu, które nazwał Hamestede. Wydawca rachunków uznał, że to Hammerstein, i pasuje do tego trasa. Dzień wcześniej płacono w Skarszewach, dzień później w Połczynie. Kupiono siano, owies dla koni, biały chleb i beczułkę piwa. Kim był gospodarz, który to sprzedał, skarbnik nie zapisał.
@@ -36,7 +38,7 @@ Przywilej dla mieszkańców Czarnego wystawiono na innym zamku, w Człuchowie.
 
 Czasem woda przychodziła z nieba. Szóstego maja tysiąc osiemset dziewięćdziesiątego roku przez trzy godziny lało i padał grad wielkości orzechów laskowych. Na ulicach stanęło prawie metr wody. Piorun trafił w komin tartaku, a wieczorny pociąg spóźnił się o godzinę, bo woda uszkodziła nasyp.
 
-_Źródła 16, 1, 5, 3, 58, 381, 435, 552._
+_Źródła 16, 1, 5, 3, 58, 381, 435, 552, 674._
 
 ### 03. Sobota przed świętym Janem (19 czerwca 1395)
 
@@ -3275,3 +3277,5 @@ _Źródła 55, 56, 57, 51, 1, 29._
 672. [Meßtischblatt 2367 Hammerstein, wydanie z 1941 r.](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1941_uniberk_C056992030.jpg) — Ostatnie uzupełnienia z 1939 r. Egzemplarz Uniwersytetu Kalifornijskiego w Berkeley. Napisy Schwedenschanzen, Galgengrund, Sportpl. i dwa razy Lager. Odczyt ze skanu.
 
 673. [Numeryczny model terenu, cieniowanie](https://www.geoportal.gov.pl/pl/dane/numeryczny-model-terenu-nmt/) — Główny Urząd Geodezji i Kartografii, usługa przeglądania Geoportalu, XII 2026. Dopasowanie map do modelu i pomiar długości wałów są nasze.
+
+674. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) — Elbing 1937, s. 3–12 i 28. Kasztelania szczycieńska, zajęcie Pomorza i zakładanie wsi. Autor chwali zakon, bierzemy z książki tylko fakty.

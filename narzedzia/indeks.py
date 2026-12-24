@@ -104,7 +104,7 @@ def build(cache):
             when = first(el,'./a|./th')
             desc = first(el,'./span|./td')
             target = el.xpath('./a/@href')
-            found = re.search(r'(?:1[3-9]|20)\d\d',when)
+            found = re.search(r'(?:1[2-9]|20)\d\d',when)
             if not found and when not in ERAS: raise ValueError(f'Nieznana data {slug} {when}')
             yr = int(found[0]) if found else ERAS[when]
             dest=anchor(target[0] if target else 'kalendarium')

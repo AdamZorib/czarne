@@ -474,7 +474,7 @@ Późniejszy spis wymienia trzy dzwony. Największy miał na sobie całą władz
 
 Miasto znało te głosy na pamięć. O zachodzie słońca dzwoniono na pacierz. Kiedy ktoś umarł, dzwon odzywał się trzy razy. Jeśli mały, umarło dziecko. Jeśli duży, dorosły.
 
-Rok wcześniej własny kościół zbudował Wehnershof, wieś w dobrach Hammerstein. Jej mieszkańcy należeli dotąd do parafii w Schönau. Tamtejszy pastor protestował, ale kilku gospodarzy i tak się porozumiało. Postawili mały drewniany kościół. Pod koniec stulecia miał dach z papy, wieżyczkę z dwoma dzwonami i ambonę połączoną z ołtarzem.
+W tysiąc osiemset osiemnastym roku własny kościół zbudował Wehnershof, wieś w dobrach Hammerstein. Jej mieszkańcy należeli dotąd do parafii w Schönau. Tamtejszy pastor protestował, ale kilku gospodarzy i tak się porozumiało. Postawili mały drewniany kościół. Pod koniec stulecia miał dach z papy, wieżyczkę z dwoma dzwonami i ambonę połączoną z ołtarzem.
 
 Do sądu w Czarnem przychodzili nie tylko mieszczanie. W sierpniu tysiąc osiemset pierwszego roku sędzia Hugo napisał list w sprawie kobiety z Chocińskiego Młyna. Młynarz źle ją traktował, a jej ojciec chciał go za to pozwać. Rok później sędzia wrócił do tej rodziny z gorszego powodu. Dwaj ludzie mieli zabić młynarza. Przyznali, że zapłaciła im jego teściowa. Dostali siedem talarów, trzy koszule, trzy pary butów i pończochy. Młynarz schwytał ich z pomocą dwóch parobków, a Hugo poprowadził śledztwo. Niedoszli zabójcy trafili do więzienia, a młynarz dostał rozwód.
 
@@ -878,7 +878,7 @@ Kilku chłopców schowało się w stajni, żeby pierwszy raz w życiu zapalić. 
 
 Pirsig, zdun, jest jeszcze w książce adresowej z tysiąc dziewięćset szóstego roku. Czy to ten sam mistrz, nie wiemy.
 
-Rok później, ósmego sierpnia, sygnał pożarowy obudził miasto o czwartej rano. Paliło się u karczmarza Platha i u Heysego, mieszczanina, który żył z roli. Ogień przeszedł na sąsiada, Warnkego. Straż przyjechała szybko, ale budynki stały zbyt blisko siebie i niewiele dało się zrobić. Plath i Heyse byli ubezpieczeni. Warnke stracił prawie wszystko i ubezpieczenia nie miał.
+Ósmego sierpnia tysiąc osiemset dziewięćdziesiątego piątego roku sygnał pożarowy obudził miasto o czwartej rano. Paliło się u karczmarza Platha i u Heysego, mieszczanina, który żył z roli. Ogień przeszedł na sąsiada, Warnkego. Straż przyjechała szybko, ale budynki stały zbyt blisko siebie i niewiele dało się zrobić. Plath i Heyse byli ubezpieczeni. Warnke stracił prawie wszystko i ubezpieczenia nie miał.
 
 Trzeci pożar wybuchł w sobotę wieczorem, siedemnastego kwietnia tysiąc osiemset dziewięćdziesiątego siódmego roku. Dzień przed Wielkanocą. W tartaku parowym zapaliły się trociny przed maszyną. Robotnicy już wyszli i nie miał kto gasić. Spłonął cały zakład i wiele stosów desek. Właściciel, handlarz drewnem Stolz z Berlina, nie był ubezpieczony. Gazeta przypuszczała, że tartaku nie odbuduje, a kilkuset ludzi straci pracę. Dokładnej liczby nie odczytamy, bo pierwsza cyfra jest na skanie uszkodzona.
 
@@ -1956,7 +1956,7 @@ W czerwcu dwa tysiące pierwszego roku Czarne obchodziło sześćset szóste uro
 
 Rok później układano plany. Do Langlingen mieli pojechać młodzi strażacy, a „Pomorzanki” na tamtejsze dożynki. Niemców chciano zabrać na spływ kajakami po Czernicy. Wędkarze z Langlingen uczyli się nad Czernicą łowić na muchę. Edward Jankowski, który w dwa tysiące piątym roku prowadził w krajowych zawodach w łowieniu na muchę, był ich nauczycielem. Złowili kilka ładnych lipieni. W mieście każdą rybę trzeba było wypuścić z powrotem do rzeki.
 
-W tym samym roku powstało w Czarnem Strzeleckie Bractwo Kurkowe. Takie bractwa istniały w miastach od średniowiecza. Należeli do niego nauczyciele i przedsiębiorcy, a hetmanem był zastępca dyrektora więzienia. We wrześniu dwa tysiące siódmego roku wybierali króla. Trzeba było zestrzelić drewnianego kura. Trzymał się długo, dopiero w dziewiątej kolejce strącił go Manfred Ruckemann. Przed kościołem strzeliła armata. Potem bracia walczyli jeszcze o buławę hetmana Koniecpolskiego, tego samego, który w tysiąc sześćset dwudziestym siódmym roku pobił pod miastem Szwedów.
+W dwa tysiące piątym roku powstało w Czarnem Strzeleckie Bractwo Kurkowe. Takie bractwa istniały w miastach od średniowiecza. Należeli do niego nauczyciele i przedsiębiorcy, a hetmanem był zastępca dyrektora więzienia. We wrześniu dwa tysiące siódmego roku wybierali króla. Trzeba było zestrzelić drewnianego kura. Trzymał się długo, dopiero w dziewiątej kolejce strącił go Manfred Ruckemann. Przed kościołem strzeliła armata. Potem bracia walczyli jeszcze o buławę hetmana Koniecpolskiego, tego samego, który w tysiąc sześćset dwudziestym siódmym roku pobił pod miastem Szwedów.
 
 Trzy lata później hetman znalazł się na pieniądzach. Gmina wydała własne monety na sześćset piętnaste urodziny. Dziesięć miedziaków czarneńskich można było kupić za dziesięć złotych, sto srebrnych talarów za dwieście. Najrzadszych wybito sześć sztuk. Tego lata miasto wybierało też flagę. Zostały cztery projekty i trzeba było czekać na opinię heraldyków.
 

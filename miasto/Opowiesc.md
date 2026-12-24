@@ -418,13 +418,15 @@ Po Trolesie przyszedł Johann Michael Bugges. Służył trzydzieści sześć lat
 
 Katolików prowadził w połowie stulecia prepozyt, czyli proboszcz, Marcin Kazimierz Dega, kanonik z Kamienia. W tysiąc siedemset czterdziestym dziewiątym roku podlegały mu kościoły w Nadziejewie, Domisławiu, Sokolu i Łoży.
 
+Dega radził sobie sam, bez wikarego. Nie spodobało się to arcybiskupowi Krzysztofowi Szembekowi, który objechał te strony kilka lat wcześniej. Jego poprzednikowi albo jemu samemu dał dwa miesiące na znalezienie pomocnika. Kazał też pilnować, żeby w kościele dzień i noc paliła się lampka. Pieniądze na olej mieli zbierać co kwartał wybrani parafianie.
+
 Katolicki proboszcz żył z ziemi i z dziesięciny. Oddawano mu ją w snopach. W tysiąc siedemset trzydziestym roku wydano w tej sprawie zakaz. Nikt nie mógł zwieźć zboża z pola, zanim nie odłożono kościelnych snopków. Pilnowano nawet, żeby były z każdego gatunku zboża.
 
 Razem z plebanią Buggesa spłonęły księgi kościelne. Beyer trafił w szkolnym spisie na chłopca z Czarnego, Martina Hoffmanna, przyjętego do gimnazjum drugiego września tysiąc siedemset piętnastego roku. Chciał dowiedzieć się o nim czegoś więcej. Mógł tylko napisać, że w Hammerstein niczego ustalić się nie da.
 
 Wojna podesłała miastu jeszcze jednego gościa. W lipcu tysiąc siedemset sześćdziesiątego pierwszego roku brygadier Krasnoszczokow, dowódca Kozaków, napadł na pruską placówkę pod Karlinem. Nie udało się. Dostał ranę i kazał się zawieźć do Hammerstein, z dala od strzelaniny. U kogo leżał i czy wyzdrowiał, nie wiemy.
 
-_Źródła 217, 218, 219, 63, 226, 228, 301, 479, 456, 560, 16._
+_Źródła 217, 218, 219, 63, 226, 228, 301, 479, 456, 560, 16, 667._
 
 ### 25. Kto mógł wziąć drzewo z lasu (1764–1819)
 
@@ -1408,9 +1410,11 @@ Popularne było też kino. W siedemdziesiątym piątym roku miało sto siedemdzi
 
 Miejskie kino nazywało się „Przodownik”. W lutym tysiąc dziewięćset sześćdziesiątego ósmego roku za bilet na zwykły film płaciło się cztery albo trzy złote. Szeroki ekran kosztował dwa złote więcej.
 
+Tymczasem w domach pojawiał się nowy sprzęt. W sześćdziesiątym szóstym roku za telewizor płaciło w mieście trzystu siedemdziesięciu ośmiu abonentów. Cztery lata później było ich już siedmiuset dziewiętnastu. Do kina chodzono na razie jeszcze chętniej niż przedtem. W siedemdziesiątym roku kupiono pięćdziesiąt tysięcy siedemset biletów. Pięć lat później było ich o prawie czternaście tysięcy mniej.
+
 Miejski Ośrodek Kultury długo nie miał gdzie pracować. Pomieszczenia dla niego przerobiono dopiero w połowie lat siedemdziesiątych. W siedemdziesiątym trzecim roku powstało koło turystyczne PTTK „Husaria”, a dziesięć lat później zespół ludowy „Pomorzanki”.
 
-_Źródła 35, 102, 6, 652, 654._
+_Źródła 35, 102, 6, 652, 654, 665._
 
 ### 80. Parafia po wojnie (1946–1991)
 
@@ -1582,6 +1586,8 @@ Polskie władze przejęły miasto zniszczone mniej więcej w czterdziestu procen
 
 Żadne miasto w województwie koszalińskim nie rosło wtedy szybciej. W sierpniu tysiąc dziewięćset sześćdziesiątego piątego roku gazeta policzyła, że w czternaście lat ludzi w Czarnem przybyło o trzysta dziewięćdziesiąt procent. Zniszczony wojną Kołobrzeg był dopiero drugi, Koszalin trzeci.
 
+W grudniu siedemdziesiątego roku rachmistrze obeszli miasto. Naliczyli cztery tysiące trzystu czterdziestu dziewięciu mieszkańców. Bieżącą wodę miało trzysta siedemdziesiąt pięć mieszkań z dziewięciuset osiemdziesięciu pięciu. Po ulicach jeździła jedna prywatna taksówka. Dwa lata wcześniej nie było żadnej.
+
 W sześćdziesiątym roku jedynym udogodnieniem w domach był prąd. W sześćdziesiątym piątym rada zabiegała o wodociąg i kanalizację. Bez nich trudno było budować bloki. Władze województwa w Koszalinie tych starań nie poparły. W siedemdziesiątym roku cała sieć kanalizacyjna miała niecałe półtora kilometra. Z dwudziestu jeden kilometrów jezdni ulepszoną nawierzchnię miały niecałe cztery.
 
 Różnicę widać w spisie powszechnym z siedemdziesiątego ósmego roku. W mieszkaniach z bieżącą wodą żyło w Czarnem sześćdziesiąt jeden procent ludzi. W żadnym innym mieście województwa słupskiego nie było ich tak mało. W Człuchowie i Debrznie miało ją ponad dziewięćdziesiąt siedem procent. Dziesięć lat później w Czarnem było to już dziewięćdziesiąt sześć procent.
@@ -1592,7 +1598,7 @@ Po mieszkanie w bloku czekało się latami. Najpierw mieszkańcy Czarnego zapisy
 
 Budowę oczyszczalni ścieków zaczęto w osiemdziesiątym szóstym roku. Równocześnie przygotowywano działki pod domy na Zatorzu. Mimo nowych bloków, z trzystu siedemdziesięciu jeden budynków, które naliczono w grudniu osiemdziesiątego ósmego roku, dwieście pięćdziesiąt pięć pochodziło jeszcze sprzed końca wojny.
 
-_Źródła 102, 311, 644._
+_Źródła 102, 311, 644, 665._
 
 ### 91. Pierwsze mieszkanki pałacu (1958–2010)
 
@@ -3247,3 +3253,9 @@ _Źródła 55, 56, 57, 51, 1, 29._
 663. [„Głos Pomorza”, artykuł o domu pomocy społecznej w Czarnem](https://bibliotekacyfrowa.eu/Content/3873/Image001.pdf#page=9) — 23–26 XII 1988, nr 298, s. 9. Odczyt z tekstu rozpoznanego maszynowo.
 
 664. [„Głos Koszaliński”, sprawozdanie z posiedzenia o zbrodniach pilskiego gestapo](https://bibliotekacyfrowa.eu/Content/72833/PDF/78730.pdf#page=9) — 22 VI 1973, s. 9. Jeńcy z Czarnego rozstrzelani w Krągach. Odczyt z tekstu rozpoznanego maszynowo.
+
+665. [Rocznik Statystyczny Powiatu Człuchów 1971](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) — Powiatowy Inspektorat Statystyczny w Człuchowie, rok I. S. 30–32 i 80: Czarne w latach 1966–1970. S. 199, 200, 212–213 i 233: mieszkania, szkoła, radio i telewizja. Odczyt ze skanu.
+
+666. [Skorowidz polsko-niemiecki i niemiecko-polski miejscowości województwa pomorskiego i w. m. Gdańska](https://polona.pl/preview/a5f7cba7-79d0-4701-ba77-5fe2f1fdfdbc) — Zakład Kartograficzny Dowództwa Okręgu Generalnego, Poznań 1920, s. 119. Hammerstein: „Czarne *, (Hamersztyn)”. Gwiazdka oznacza nazwę zatwierdzoną przez komisję w Toruniu. Odczyt ze skanu.
+
+667. [Georg Schwengel, dekret arcybiskupa Krzysztofa Szembeka dla archidiakonatu kamieńskiego](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) — Ad historiam ecclesiasticam Pomeraniae apparatus pauper, wyd. Toruń 1912–1915, s. 471–478. Tekst łaciński. Odczyt ze skanu.

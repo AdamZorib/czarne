@@ -78,16 +78,16 @@ Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny
 
 ## Zawartość po dodaniu Czarnego
 
-Indeks z 24 grudnia 2026 r. obejmuje 28 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 13113 pozycji, a w kalendarium są 3633 daty, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 24 grudnia 2026 r. obejmuje 28 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 13888 pozycji, a w kalendarium jest 3807 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
-| Miejscowości | 52 |
-| Części kronik | 2511 |
-| Rozdziały opowieści | 997 |
-| Indeksy osób | 1516 |
-| Dokumenty i ilustracje | 1280 |
-| Bibliografie | 6757 |
+| Miejscowości | 57 |
+| Części kronik | 2709 |
+| Rozdziały opowieści | 1045 |
+| Indeksy osób | 1621 |
+| Dokumenty i ilustracje | 1355 |
+| Bibliografie | 7101 |
 
 ## Odświeżanie po zmianach w kronikach
 
@@ -100,7 +100,7 @@ python3 -B narzedzia/sprawdz.py
 
 `indeks.py` zapisuje dwa pliki. `indeks-start.js` ma same tytuły i kalendarium, wczytuje się razem ze stroną. Pełny `indeks.js` z tekstami przeglądarka pobiera dopiero przy pierwszym szukaniu. Oba muszą pochodzić z jednego uruchomienia, pilnuje tego `sprawdz.py`.
 
-Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 102 stron, dodaje dwie lokalne strony z katalogu `miasto` i odbudowuje `indeks.js`, drugie odświeża skorowidz nazwisk, a trzecie sprawdza gotowy zestaw.
+Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 112 stron, dodaje dwie lokalne strony z katalogu `miasto` i odbudowuje `indeks.js`, drugie odświeża skorowidz nazwisk, a trzecie sprawdza gotowy zestaw.
 
 ```sh
 python3 -B narzedzia/indeks.py

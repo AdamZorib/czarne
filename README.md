@@ -1,12 +1,16 @@
 # Ziemia Czarne
 
-Niezależny portal historyczny Adama Birosza. Łączy 14 kronik: 12 miejscowości z gminy Czarne oraz Olszanowo i Gwieździn z gminy Rzeczenica. Wyczechy i Łoża mają osobne kroniki, choć należą do jednego sołectwa. Wykaz można sprawdzić [na stronie gminy](https://czarne.pl/solectwa.html).
+Niezależny portal historyczny Adama Birosza. Łączy 59 kronik: 12 miejscowości z gminy Czarne oraz 47 z sąsiednich gmin. Wyczechy i Łoża mają osobne kroniki, choć należą do jednego sołectwa. Wykaz można sprawdzić [na stronie gminy](https://czarne.pl/solectwa.html).
 
 ## Czarne i Hammerstein
 
 Strona `miasto/index.html` zawiera kronikę, czytelnię, indeks osób i zestawienia. Tekst do czytania jest na `miasto/opowiesc.html`. Pliki Markdown i CSV służą do pracy poza przeglądarką. Po korekcie tekstu zaktualizuj odpowiedni eksport, potem indeks. Okładka miasta jest współczesną ilustracją AI. Nie zastępuje źródła ikonograficznego. Współrzędne punktu na mapie są orientacyjne.
 
 Karta Czarnego jest pierwsza, a w danych miasto ma indeks 11, Olszanowo 12, Gwieździn 13. Zachowaj porządek w PLACES, NAMES i PINS, aby zachować identyfikatory zapisanych miejscowości.
+
+## Strony tematyczne · 24 grudnia 2026
+
+Nowe strony wspólne powstały z faktów opisanych w kronikach wsi: `po-potopie.html` (1664), `mlyny.html`, `ryby-i-miod.html`, `podania.html`, `granica.html`, `szkoly.html` i `rysopisy.html`. Odnośniki prowadzą do rozdziałów kronik, w których są źródła. Źródła spoza kronik są wypisane na dole strony. Po zmianie w kronice trzeba sprawdzić, czy ten sam fakt nie jest powtórzony na stronie tematycznej.
 
 ## Podgląd
 
@@ -78,16 +82,16 @@ Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny
 
 ## Zawartość po dodaniu Czarnego
 
-Indeks z 24 grudnia 2026 r. obejmuje 28 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 14043 pozycji, a w kalendarium jest 3838 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 24 grudnia 2026 r. obejmuje 28 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 14302 pozycji, a w kalendarium jest 3880 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
-| Miejscowości | 58 |
-| Części kronik | 2746 |
-| Rozdziały opowieści | 1054 |
-| Indeksy osób | 1647 |
-| Dokumenty i ilustracje | 1370 |
-| Bibliografie | 7168 |
+| Miejscowości | 59 |
+| Części kronik | 2813 |
+| Rozdziały opowieści | 1075 |
+| Indeksy osób | 1698 |
+| Dokumenty i ilustracje | 1396 |
+| Bibliografie | 7261 |
 
 ## Odświeżanie po zmianach w kronikach
 
@@ -100,7 +104,7 @@ python3 -B narzedzia/sprawdz.py
 
 `indeks.py` zapisuje dwa pliki. `indeks-start.js` ma same tytuły i kalendarium, wczytuje się razem ze stroną. Pełny `indeks.js` z tekstami przeglądarka pobiera dopiero przy pierwszym szukaniu. Oba muszą pochodzić z jednego uruchomienia, pilnuje tego `sprawdz.py`.
 
-Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 114 stron, dodaje dwie lokalne strony z katalogu `miasto` i odbudowuje `indeks.js`, drugie odświeża skorowidz nazwisk, a trzecie sprawdza gotowy zestaw.
+Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 116 stron, dodaje dwie lokalne strony z katalogu `miasto` i odbudowuje `indeks.js`, drugie odświeża skorowidz nazwisk, a trzecie sprawdza gotowy zestaw.
 
 ```sh
 python3 -B narzedzia/indeks.py

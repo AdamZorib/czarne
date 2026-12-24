@@ -3321,3 +3321,5 @@ _Źródła 55, 56, 57, 51, 1, 29._
 686. [Brillowski, Geschichte der Stadt Conitz, „Preußische Provinzial-Blätter”, t. 3 (1830)](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=58) — S. 48–49: list Heinricha Reussa von Plauen z 17 IX 1454 r. i bitwa pod Chojnicami. S. 223: listy rady Chojnic z 19 XI 1454 r. Odczyt ze skanu.
 
 687. [N. G. Benwitz, Geschichte der Schlösser des Deutschen Ordens Schlochau und Tuchel, „Preußische Provinzial-Blätter”, t. 4 (1830)](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=571) — S. 450–451: zamek i utracone dokumenty miasta. S. 459: pastorzy i zaraza. Odczyt ze skanu.
+
+688. [Günther Maas, Ueber Endmoränen in Westpreussen und angrenzenden Gebieten](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n266/mode/1up) — „Jahrbuch der Königlich Preussischen Geologischen Landesanstalt”, t. 21 za 1900 r., druk 1901, s. 110, przypis 1: warstwy w otworze wiertniczym. Odczyt ze skanu.

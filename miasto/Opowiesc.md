@@ -3279,3 +3279,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 673. [Numeryczny model terenu, cieniowanie](https://www.geoportal.gov.pl/pl/dane/numeryczny-model-terenu-nmt/) — Główny Urząd Geodezji i Kartografii, usługa przeglądania Geoportalu, XII 2026. Dopasowanie map do modelu i pomiar długości wałów są nasze.
 
 674. [Karl Kasiske, Ordenskomturei Schlochau](https://polona.pl/preview/e08740ad-1eab-4da1-91a6-23b9cf0b454d) — Elbing 1937, s. 3–12 i 28. Kasztelania szczycieńska, zajęcie Pomorza i zakładanie wsi. Autor chwali zakon, bierzemy z książki tylko fakty.
+
+675. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) — Mapa 1∶150 000 z pomiarów w latach 1796–1802, rytowana w Berlinie w 1806 r. Egzemplarz ze zbioru Davida Rumseya w serwisie Mapster. Plik ma 38 MB.
+
+676. [Schroetter i Engelhardt, Karte von Ost-Preussen, tabela na arkuszu XIX](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_019_XIX_Filehne_1796-1802_300dpi_RCIN.jpg) — „Statistisch-Topographische Tabelle”, stan z 1800 r., wiersz T: powiat chojnicki.

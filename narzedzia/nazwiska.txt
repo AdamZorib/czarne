@@ -14,21 +14,27 @@ Bahr !Bińcze !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sokole !Wyczechy
 Bakso
 Balk
 Balkow
+Ballerman
 Balso
 Bamgardt
 Bannhagel
 Bansen
 Barnikow
+Bartel !Czarne
 Bartelsche
+Bartsch
 Bartz
 Batkau, Batkanin|Batkau|Batkanin
+Bätke
 Bättin
 Baumann
+Bawenty, Bewenty|Bawent|Bewent
 Becker # Szlachta z Gockowa i Wyczech w XVI wieku oraz osoby z XIX i XX wieku. Pokrewieństwa nic nie dowodzi.
 Beer # Ród z podania o przywileju Bińcza i rodzina garbarza z Czarnego. Nic nie wskazuje na związek między nimi.
 Behling
 Behlke
 Benda
+Benedikt, Bartłomiej|Bartłomiej Benedikt|Benedikt|Benedykt Bartł
 Benfke
 Bentler
 Berend, Berent|Berend|Berent
@@ -36,6 +42,7 @@ Berg !Raciniewo !Czarne !Bińcze !Biernatka !Wyczechy !Łoża !Krzemieniewo !Dom
 Berndt
 Bernkows
 Bernsten
+Betke
 Betner
 Bettac
 Beyer !Bińcze !Krzemieniewo
@@ -48,20 +55,27 @@ Block
 Blum
 Böhm
 Bohnstedt
+Boie
 Bongscho
+Bonin|Bonin|Bohnin
 Borcherth|Borcherth|Borchewth
+Borkenhagen
 Born, von Born, Borna|Born|Borne|Bornego|Borna|Bornowie
+Börner
 Böse
 Brack
 Brämer
 Breding
 Broh
 Brüchert
+Brüggmann
 Brun
 Brunn
 Bryhllin
 Bubock
 Buchholz !Krzemieniewo !Raciniewo
+Bucholcz, Buchholz|Bucholcz|Andreas Buchholz|Andreasa Buchholza
+Bünger
 Buth
 Buttke
 Büttner
@@ -70,12 +84,16 @@ Caminer
 Carstenn
 Castner
 Cieślak
+Conitzer, Konitzer|Conitzer|Konitzer
 Crüger
+Daer
 Dalke
 Dallmann
 Damerow
+Damitz
 Damrau
 Damsow
+Dander
 Dennin
 Dieckmann # Pastor z Olszanowa w latach 1884–1911. Nadzorował też szkoły w sąsiednich wsiach.
 Dietz
@@ -84,10 +102,12 @@ Dittmann
 Dittmer, Dittmar|Dittmer|Dittmar|Ditmer # Dwaj mieszkańcy sąsiednich wsi przyjęli obywatelstwo Gdańska, jeden w 1727, drugi w 1746 roku.
 Doeke
 Dogs
+Döhn
 Dolcken
 Domsin, Fomsin|Domsin|Fomsin
 Donner
 Dorau
+Doręgowski|Doręgowsk
 Doring
 Döring # Autor sztuk urodzony w Wyczechach i drukarnia w Czarnem. O pokrewieństwie nic nie wiadomo.
 Dornen
@@ -102,6 +122,7 @@ Dumke, Dumcke|Dumke|Dumcke|Dumske
 Dumkow
 Dunker, Dunkier|Dunker|Dunkier !Czarne
 Eckhardi
+Eggebrett
 Eggiert, Eggert|Eggiert|Eggert
 Ehrenwerth
 Engfer
@@ -121,7 +142,9 @@ Foytke
 Franck, Frank|Franck|Frank
 Freitag
 Freundlich
+Freyer
 Fritag
+Fritz|Franz Fritz|Franza Fritz|Franzowi Fritz
 Fuchs
 Fuhlbrügge
 Furbach
@@ -136,6 +159,7 @@ Gehrke !Łoża # Nauczyciel z Sokola uczył także dzieci z Kijna.
 Gerdtke
 Gerloff
 Gerwin
+Giersche
 Gierth
 Gieschke
 Göde
@@ -152,15 +176,19 @@ Grelle
 Griemacher
 Grobitz
 Grohe
+Gronau|Gronau
 Großhans
 Grossmann|Grossmann|Grossmanin
 Groth, Grothe|Groth|Grothe
 Groyst
 Grudencz
 Grugiel
+Grundwaldt
 Grunewald
+Gruszczyński|Gruszczyńsk
 Grützmacher
 Grzanka
+Güntersberg, Gunttirsberg|Güntersberg|Gunttirsberg
 Günther !Grodzisko
 Guse
 Gutzke
@@ -168,27 +196,35 @@ Gutzmann
 Gyrke
 Hahlweg, Halweg|Hahlweg|Halweg
 Hahn
+Hannemann
+Hansen !Nadziejewo
+Harbart
 Hartwich
 Hartwig
 Hass, Haß|Hass|Haß !chrzastowo:dzwony
 Hasse !Czarne
+Havemann
 Heise !Bińcze
 Heller
 Hencke
 Hennecke
 Hertzberg
+Hilgendorff !Drzonowo !Łoża
+Hinc, Hintz|Hinc|Hintz|Henc !Czarne !Olszanowo
 Hinte, Kinte|Hinte|Kinte
 Hintze
 Hinz
 Hirsch # Dwaj różni ludzie: kupiec z Czarnego i pośrednik w handlu ziemią spoza okolicy.
 Hoefer
 Hoehne
+Hoevell
 Hoffmann # Nazwisko pospolite. W kronikach noszą je różni ludzie.
 Holder-Egger
 Holländer
 Hollatz
 Holtz
 Holzenbach
+Höpfner !Raciniewo
 Hoppa
 Hoppe
 Horst
@@ -198,12 +234,20 @@ Hückel
 Hüffer
 Hutt !Grodzisko
 Ingwer
+Jacobi !Sierpowo
 Jaffé
+Jahnz
 Janke
+Jantz
 Jelonek
+Jeschke
+Jeske, Jeska|Jesk
+Joede, von Joeden-Koniecpolski|Joede
+Kalow
 Kamp
 Kanscke
 Kasch
+Kaszuba !Domisław # To także przydomek: „Kaszuba”, człowiek z Kaszub.
 Katritzki
 Kauckenbeckier
 Kaul
@@ -216,14 +260,19 @@ Klagge
 Klaman
 Klarsen # Właściciel mleczarni w Krzemieniewie. W 1913 roku kupił gospodarstwo w Hansfelde, najpewniej w Nadziejewie.
 Klat
+Klebow
 Kleinschmidt
 Kleist
 Klettke
 Kłomski
+Klopitzki|Klopitzk
 Klutsche
+Kniphof
 Kniprode
 Knut, Kasper|Knut
+Knuth
 Koch !Grodzisko
+Koehn
 Kofahl
 Koglinin, Koglin|Koglinin|Koglin
 Kohlmeier
@@ -238,6 +287,7 @@ Korzanka, Korsanke|Korzank|Korsanke
 Kramm
 Kranz
 Krause # Nazwisko pospolite. W kronikach noszą je różni ludzie.
+Kreizer
 Kretschmer
 Krickau
 Krieger
@@ -250,6 +300,7 @@ Krumheuer
 Kruse
 Kube
 Kuchenbecker
+Kühn
 Kuhse
 Kumerow
 Kumm
@@ -257,12 +308,15 @@ Kuntz
 Kutz
 Kwantin
 Lambrecht
+Landmesser
 Langkawe
 Larrau
+Lawrenz
 Lentzin, Lentz|Lentzin|Lentz
 Lenz
 Lettau # Powiatowy inspektor szkolny w Człuchowie.
 Levy
+Liebherz
 Liesack
 Lindenblatt
 Lipkowski
@@ -272,6 +326,7 @@ Lobig # Sprzedawca gospodarstwa z browarem w Hansfelde i jego kupiec z Krzemieni
 Lock
 Loeck
 Loewenthal, Löwenthal|Loewenthal|Löwenthal
+Löffler
 Longere
 Löscher
 Lübke
@@ -284,7 +339,9 @@ Manke
 Manske
 Manteuffel|Manteuff|Manteufel|Mantenfel
 Manthey
+Mappes
 Marquardt
+Martins
 Marun
 Maske|Maske|Maskke
 Matz !Czarne
@@ -296,21 +353,27 @@ Michaelis
 Michalke
 Mielke
 Miethke
+Milbrandt
+Mix
 Molkenthin
 Mrowski
+Mühlenbeck
 Müller, Muller|Müller|Muller !Wyczechy !domislaw:kaplica # Nazwisko pospolite. W kronikach noszą je różni ludzie.
 Münchow
 Muszyński
 Nast
 Nehring
 Neidel
+Nest !Czarne
 Neumann, Neuman|Neumann|Neuman
+Nieszewąncz, von Nezewantz|Nieszewąncz|Nezewantz
 Nimtz
 Nitz !Raciniewo
 Noske
 Nueman
 Obieszierski
 Oehring
+Orban
 Orthmann
 Paetz
 Paher
@@ -326,17 +389,24 @@ Petzin
 Pfefferkorn
 Pflug, Phlug|Pflug|Pflugowie|Pflugów|Phlug
 Pich
+Piekarski|Piekarsk
 Pijoch
+Pillaske
 Pinski
+Pischke
+Plath
 Plonski
+Podewils
 Podlass
 Polnitz, von|Polnitz
 Pommerening
+Preußler
 Priebe
 Pries
 Prill
 Prondzynski|Prondzynsk
 Pruszak
+Pryba|Prybowie|Pryb
 Przytarski|Przytarsk|Przytarsc
 Przywidzki|Przywidzk|Przycvidsk
 Pukall
@@ -345,6 +415,8 @@ Putzwaldt
 Raddatz, Radatz|Raddatz|Radatz
 Radug
 Raffin
+Rahmel
+Rakow
 Ramel
 Rapp
 Raschke
@@ -355,6 +427,7 @@ Redmann
 Rehbronn
 Rehsener
 Reichmann
+Reichnow
 Rekow
 Remer
 Remmert
@@ -366,16 +439,21 @@ Reuter
 Richter
 Riebeling
 Rieck
+Riemer, Rymer|Riemer|Rymer
 Ringe
 Ritgen
 Rix
 Rock
 Rocken
 Roeglien
+Roggenbuck
 Rogkenbauch
 Rohde
+Röhl
 Rosenberg
+Rosenow
 Ross
+Rößler
 Rost
 Roth
 Rudnick
@@ -398,10 +476,14 @@ Schewe
 Schikorra
 Schindeman
 Schlaak
+Schlemann
 Schmidt # Nazwisko pospolite. W kronikach noszą je różni ludzie.
+Schmökel
+Schnase
 Schöneberg
 Schreiber
 Schröder
+Schuckmann
 Schülke, Schulke|Schülke|Schulke
 Schultz, Schulz|Schultz|Schulz|Szulc # Nazwisko pospolite. W kronikach noszą je różni ludzie.
 Schutsak
@@ -409,12 +491,17 @@ Schütt
 Schütz
 Schwanz
 Schwenke
+Seeger
+Seehafer
+Selo
 Semcro, Simero|Semcro|Simero
 Semerau
+Semran
 Semrau|Semrau|Semrow|Zemrau
 Semronn
 Sengpiel
 Senkpiel
+Senske
 Sidorenko
 Sieg
 Sietze
@@ -424,31 +511,43 @@ Słupecki|Słupeck
 Sommer
 Somnitz
 Spann
+Spitke
+Splett
 Splettstößer, Splettstesser|Splettstößer|Splettstesser
 Spohn
 Spors
 Stahlke
 Stange
+Stanke
 Stark, Sztark|Stark|Sztark
 Steffen
+Steger !Czarne !Gwieździn !Rzeczenica
 Stegir
 Steindorf
 Steinhaus
 Stelter
 Stendell
+Steynberg
+Stolpman
 Stolpmann
+Stöß
 Stropahl
 Szlachcikowska
 Szmet
+Taube !Krzemieniewo !Sierpowo
 Templin
+Templiński|Templińsk
 Teschkie, Teschke|Teschkie|Teschke
 Tetzlaff
 Thiede
+Thiel
 Timm
 Tolks
 Topel
+Trabandt
 Traun
 Trebenitz
+Trieglaff
 Tuchołka
 Tulichius
 Unruh
@@ -456,6 +555,7 @@ Urban
 Urbanowski
 Utke
 Viehstaedt|Viehstaedt|Viehstädt
+Viereck
 Vierke
 Villmann
 Vogler
@@ -467,6 +567,7 @@ Wallenrode|Wallenrod # Konrad von Wallenrode, komtur człuchowski, później wie
 Warmbier
 Warncke, Warnske|Warncke|Warnske
 Warnke
+Waschau
 Wassermann
 Weck
 Wedelstaedt
@@ -476,15 +577,18 @@ Weidelstede
 Weidelstedt, Wedelstaedt|Weidelstedt|Wedelstaedt|Wedelsztedzin
 Weise
 Wejher, Weiher|Wejher|Weiher
+Welnitz
 Wentzlaff
 Wenzel
 Werner !Czarne
 Wernick
+Weylandt
 Wiese
 Wietholz, Bettac z domu Wietholz|Wietholz
 Wieziołowski|Wieziołowsk|Wiesiołowsk
 Wilckens, Wilkens|Wilckens|Wilkens
 Wilde
+Will, Albert|Albert Will|Alberta Will
 Willisen, Willissen|Willisen|Willissen
 Winckiel, Winckel|Winckiel|Winckel
 Winter|Winterów|Winterow|Winterami # Właściciele części Bińcza w XVI wieku.
@@ -504,7 +608,10 @@ Zander
 Zart
 Zastrau
 Zawadzki, Sawatzki|Zawadzk|Sawatzk
+Zawalich
 Zcenge, Zcenger|Zcenge|Zcenger
+Zeller
+Zemelau
 Ziegenhagen|Ziegenhagen|Zegenhagen|Cegenhagen
 Ziesmann
 Zihm

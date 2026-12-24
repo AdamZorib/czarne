@@ -280,6 +280,8 @@ Wiosną tysiąc sześćset dwudziestego trzeciego roku, w marcu i kwietniu, prze
 
 Zapisał za to, do czego się przyznali. Każde miało mieć własnego złego ducha, który wyglądał jak płowa wiewiórka albo czarny piesek. Siedział w skrzyni w izbie albo w szafie. Jeden nazywał się Chim, inny Klaus, jeszcze inny Dribelke. Przynosił grosz dziennie, czasem zboże, chleb i ser. Trzeba go było karmić mlekiem, bułką i młodymi kurami. Można go było kupić, najdrożej za talara. Były też gwoździe i łańcuchy zabrane z szubienicy. Miały sprawić, że piwo się uda i dobrze sprzeda.
 
+Sama szubienica zostawiła ślad na mapach. Podłużne obniżenie przy drodze na zachód, zaraz za miastem, nazywało się Galgen Grund. Dolina szubienicy.
+
 W noc Walpurgi wszyscy mieli lecieć na górę czarownic. Podróżowali na łopacie do chleba, tylko jedna osoba na czarnym koniu o trzech nogach. Na miejscu jedli, grali i tańczyli. Kilkoro miało należeć do bractwa w Hansfelde, czyli w dzisiejszym Nadziejewie.
 
 Benwitz nazwał to niedorzecznością. Zastanawiał się, czy sędziowie nie zapomnieli zapisać pytań, które wywołały takie odpowiedzi. W Chojnicach w tym samym roku zeznania wydobywano torturami. Czy tak było i tutaj, wyciąg nie mówi.
@@ -290,7 +292,7 @@ Trzynaście lat później ta rozmowa trafiła do akt. Barbara zeznała, że duch
 
 Ostatnia taka sprawa, jaką tu znamy, pochodzi z czerwca tysiąc sześćset dziewięćdziesiątego czwartego roku. Sąd z Hammerstein pojechał do Pagdanzig sądzić żonę Matza Donnera. Kobieta sama zażądała próby wody. Przegrała ją, a na torturach przyznała się do wszystkiego. Dziewiątego czerwca usłyszała wyrok śmierci w ogniu. Jej akta przeleżały ponad sto trzydzieści lat w archiwum ewangelickiego kościoła w Hammerstein.
 
-_Źródła 425._
+_Źródła 425, 671, 672._
 
 ### 19. Czterdzieści jeden kilometrów do Czarnego (Kwiecień 1627)
 
@@ -334,7 +336,9 @@ Dwa lata później, w marcu tysiąc sześćset dwudziestego dziewiątego roku, K
 
 Pod Hammerstein spotkał polskich komisarzy. Przyjechali obejrzeć wojsko, ale pieniędzy nie przywieźli. Obiecali zapłatę, a Arnim miał obozować w polu, nie w miastach i wsiach. W połowie maja armia ruszyła nad Wisłę. Miała co najmniej dziesięć tysięcy ludzi. Co zostało po nich w okolicznych spichlerzach, źródła nie mówią.
 
-_Źródła 9, 11, 10, 12, 145, 146, 147, 392, 393, 557, 558._
+Na dawnych mapach las za dworcem ma podpis „Schwedenschanzen”, szwedzkie szańce. Leżą tam trzy proste wały, każdy na ponad dwieście metrów. Między dwoma z nich jest boisko. Czy pamiętają kwiecień tysiąc sześćset dwudziestego siódmego roku? Nikt tego nie sprawdził, a szwedzkimi nazywano wiele wałów, także dużo starszych. Kto idzie na mecz, mija je, może nawet o tym nie wiedząc.
+
+_Źródła 9, 11, 10, 12, 145, 146, 147, 392, 393, 557, 558, 671, 672, 673._
 
 ### 21. Śmierć nauczyciela Betnera (1643–1645)
 
@@ -3265,3 +3269,9 @@ _Źródła 55, 56, 57, 51, 1, 29._
 669. [„Głos Pomorza”, o rolnikach indywidualnych w gminie Czarne](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3342) — 18 III 1985, s. 8. Odczyt z tekstu rozpoznanego maszynowo.
 
 670. [„Głos Słupski”, kalendarz zajęcia miejscowości w 1945 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) — 24 II 1970, nr 55, s. 5. Na podstawie książek Bolesława Dolaty i Edmunda Kosiarza. Odczyt z tekstu rozpoznanego maszynowo.
+
+671. [Sect. Hammerstein, arkusz 975 (2367), 1∶25 000](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_(975)_Sect._Hammerstein_BWNG_UL.jpg) — Bez daty druku. Ma tory kolei otwartej w 1878 r., nie ma obozów poligonu zakładanego od 1884 r. Napisy Schweden-Schanzen, Schweinsfichten i Galgen Grund. Odczyt ze skanu.
+
+672. [Meßtischblatt 2367 Hammerstein, wydanie z 1941 r.](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2367_Hammerstein_1941_uniberk_C056992030.jpg) — Ostatnie uzupełnienia z 1939 r. Egzemplarz Uniwersytetu Kalifornijskiego w Berkeley. Napisy Schwedenschanzen, Galgengrund, Sportpl. i dwa razy Lager. Odczyt ze skanu.
+
+673. [Numeryczny model terenu, cieniowanie](https://www.geoportal.gov.pl/pl/dane/numeryczny-model-terenu-nmt/) — Główny Urząd Geodezji i Kartografii, usługa przeglądania Geoportalu, XII 2026. Dopasowanie map do modelu i pomiar długości wałów są nasze.

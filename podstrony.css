@@ -132,3 +132,5 @@
 @media print{.odpowiedz{display:none}}
 
 #slowa .rail li{grid-template-columns:minmax(0,330px) minmax(0,1fr)}@media(max-width:760px){#slowa .rail li{grid-template-columns:1fr}#slowa .rail p{grid-row:auto}}
+.trzy{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin:0 0 30px}.trzy figure{margin:0}.trzy img{display:block;width:100%;height:auto;border:1px solid #cfcbbd;border-radius:6px}.trzy figcaption{font-size:14px;line-height:1.5;color:var(--muted);margin-top:9px}
+@media(max-width:800px){.trzy{grid-template-columns:1fr}}

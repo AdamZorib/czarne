@@ -136,6 +136,8 @@ _Źródła 3, 4, 5, 59, 62, 60, 204, 205._
 
 Pod mury Czarnego zbliżało się dziesięć kobiet. Niosły kosze z jajkami. Po drodze schylały się, jakby zbierały jagody. Był piątek, trzynastego czerwca tysiąc czterysta pięćdziesiątego piątego roku. Od przeszło roku trwała wojna zakonu z poddanymi, którzy wypowiedzieli mu posłuszeństwo i wezwali na pomoc króla Polski. Załoga miasta miała powody, żeby uważnie przyglądać się każdemu, kto szedł w stronę bramy.
 
+Wojna przeszła już raz tą drogą. We wrześniu poprzedniego roku stanęła w Hammerstein odsiecz dla zakonu. Dowódca Chojnic liczył ją w liście na piętnaście tysięcy ludzi. Są teraz w Hammerstein, pisał siedemnastego września, i jutro przyjdą do nas. Nazajutrz król Kazimierz przegrał pod Chojnicami wielką bitwę. Co przez tę jedną noc zjadło w małym mieście takie wojsko, nikt nie zapisał.
+
 Kobietami byli żołnierze. Wysłał ich Caspar Nostitz, który dowodził krzyżacką załogą w Chojnicach. Resztę ludzi ukrył w zasadzce. Dwie kroniki opowiadają o tym samym dniu i zgadzają się co do przebrania. Różnią się w szczegółach, które dla jednego człowieka oznaczały życie albo śmierć.
 
 Według pierwszej dowódca załogi, Conrad Massaw, zobaczył przybyszów z murów. Brama stała otworem. Wyszedł do dwóch idących przodem i zajrzał im do koszy. Dostał koszem po głowie. Według drugiej był akurat przed miastem, przy cieślach. To oni pierwsi nabrali podejrzeń. Coś długie te kobiety, mówili, i strasznie szeroko stawiają kroki. A jedna ma czerwone nogawice. Massaw ruszył biegiem ku bramie. W obu opowieściach zginął w tym samym miejscu, na moście.
@@ -144,7 +146,7 @@ Wtedy z ukrycia wypadła reszta oddziału. Zdobywcy znaleźli w mieście pienią
 
 Łatwo zapamiętać kosze i czerwone nogawice. Kronikarz też widział w tym dobrą historię. Trudniej zauważyć jej ostatnie zdanie, w którym rodziny z Czarnego wychodzą za bramę. Nie zapisano ani jednego nazwiska. Nie wiemy, dokąd poszli i ilu z nich wróciło. Za to o żołnierzach, którzy zajęli ich miejsce, dziesięć lat później znowu usłyszymy.
 
-_Źródła 60, 61._
+_Źródła 60, 61, 686._
 
 ### 10. Siedmiu wróciło (1456–1495)
 
@@ -346,9 +348,11 @@ Dwa lata później, w marcu tysiąc sześćset dwudziestego dziewiątego roku, K
 
 Pod Hammerstein spotkał polskich komisarzy. Przyjechali obejrzeć wojsko, ale pieniędzy nie przywieźli. Obiecali zapłatę, a Arnim miał obozować w polu, nie w miastach i wsiach. W połowie maja armia ruszyła nad Wisłę. Miała co najmniej dziesięć tysięcy ludzi. Co zostało po nich w okolicznych spichlerzach, źródła nie mówią.
 
+Miastu tamte lata zabrały też papiery. Wiele starych dokumentów przepadło w czasie szwedzkiego plądrowania. Przyszła też zaraza, i to dwa razy, trzy lata przed oblężeniem i trzy lata po nim. Za każdym razem miasto niemal się wyludniło.
+
 Na dawnych mapach las za dworcem ma podpis „Schwedenschanzen”, szwedzkie szańce. Leżą tam trzy proste wały, każdy na ponad dwieście metrów. Między dwoma z nich jest boisko. Czy pamiętają kwiecień tysiąc sześćset dwudziestego siódmego roku? Nikt tego nie sprawdził, a szwedzkimi nazywano wiele wałów, także dużo starszych. Kto idzie na mecz, mija je, może nawet o tym nie wiedząc.
 
-_Źródła 9, 11, 10, 12, 145, 146, 147, 392, 393, 557, 558, 671, 672, 673, 684._
+_Źródła 9, 11, 10, 12, 145, 146, 147, 392, 393, 557, 558, 671, 672, 673, 684, 687._
 
 ### 21. Śmierć nauczyciela Betnera (1643–1645)
 
@@ -416,7 +420,9 @@ _Źródła 565, 1._
 
 W tysiąc sześćset sześćdziesiątym siódmym roku, dwa lata po kolejnym pożarze, wydrukowano w Gdańsku kazanie o ogniu w Czarnem. Nazywało się „Pyrologus Hammersteinensis”. Wygłosił je pastor Martin Düsing. Samego druku nie widzieliśmy. Później w Czarnem już go nie pamiętano. Uczony Hanow zapisał, że od zapomnienia uratowało pastora tylko to kazanie.
 
-O jego następcach wiemy tyle dzięki nauczycielowi ze Szczecinka. Theodor Beyer szukał pod koniec dziewiętnastego wieku śladów dawnych uczniów swojego gimnazjum. Od niego mamy dzień, w którym poświęcono kościół w ratuszu. Był to dwudziesty dziewiąty listopada tysiąc sześćset siedemdziesiątego szóstego roku. Harnoch, który opisał kościoły w Prusach i od którego wiemy, że kościół był w ratuszu, podaje dwudziesty listopada. Dwudziesty dziewiąty wypadał w niedzielę, więc jest bardziej prawdopodobny. Kazanie wygłosił pastor Immanuel Hartmann.
+O jego następcach wiemy tyle dzięki nauczycielowi ze Szczecinka. Theodor Beyer szukał pod koniec dziewiętnastego wieku śladów dawnych uczniów swojego gimnazjum. Od niego mamy dzień, w którym poświęcono kościół w ratuszu. Był to dwudziesty dziewiąty listopada tysiąc sześćset siedemdziesiątego szóstego roku. Harnoch, który opisał kościoły w Prusach i od którego wiemy, że kościół był w ratuszu, podaje dwudziesty listopada. Dwudziesty dziewiąty wypadał w niedzielę i tę samą datę nosi drukowane kazanie, więc to ona jest najpewniej prawdziwa. Kazanie wygłosił pastor Immanuel Hartmann.
+
+Kazanie wydrukowano i to jemu miasto zawdzięcza swoją legendę. Hartmann tłumaczył ludziom, skąd na pieczęci młot, księżyc i gwiazda. Dawno temu, w czasie wojen husyckich, mieszkali tu czescy mistrzowie. Prześladowano ich, więc rudę mogli obrabiać tylko nocą, przy księżycu i gwiazdach. Miasto nazywało się wtedy Hammerstern, od młota i gwiazdy. Dopiero dobry bruk zmienił je w Hammerstein, od kamienia. Piękne, ale nieprawdziwe. Nazwa Hammerstein jest starsza od tej wojny o co najmniej trzydzieści osiem lat.
 
 W następnym roku o sąsiedzie miasta usłyszał sam król. Petrus Jöden miał pod Hammerstein posiadłość Lustingshoff i chodził z mieczem u boku. Okoliczna szlachta oburzyła się, bo miecz był znakiem jej stanu, a Jöden, jak mówiono, był plebejuszem. W sierpniu tysiąc sześćset siedemdziesiątego siódmego roku Jan Trzeci Sobieski wydał w Malborku dokument, w którym uznał go za szlachcica. Miał się o tym przekonać z papierów Jödena. Wymieniono w nich wśród krewnych samego Koniecpolskiego. W dziewiętnastym wieku heraldyk, który ogłosił ten dokument w czasopiśmie, miał wątpliwości. Taki akt należało wpisać do uchwał sejmu, a śladu po nim tam nie znalazł. Gdzie dokładnie leżało Lustingshoff, nie ustaliliśmy.
 
@@ -440,7 +446,7 @@ Razem z plebanią Buggesa spłonęły księgi kościelne. Beyer trafił w szkoln
 
 Wojna podesłała miastu jeszcze jednego gościa. W lipcu tysiąc siedemset sześćdziesiątego pierwszego roku brygadier Krasnoszczokow, dowódca Kozaków, napadł na pruską placówkę pod Karlinem. Nie udało się. Dostał ranę i kazał się zawieźć do Hammerstein, z dala od strzelaniny. U kogo leżał i czy wyzdrowiał, nie wiemy.
 
-_Źródła 217, 218, 219, 63, 226, 228, 301, 479, 456, 560, 16, 667._
+_Źródła 217, 218, 219, 63, 226, 228, 301, 479, 456, 560, 16, 667, 685._
 
 ### 25. Kto mógł wziąć drzewo z lasu (1764–1819)
 
@@ -646,6 +652,8 @@ Dwadzieścia trzy lata później pismo historyków z Kwidzyna opisało, jak odcz
 
 Do tej opowieści trzeba podejść ostrożnie. Kopalni nie potwierdza żaden dokument, jaki znamy, a pieczęci z arabskim napisem nie widzieliśmy. Skąd wziął się na niej arabski, nie wyjaśnił żaden z uczonych, których odpowiedzi wydrukowano. Rok tysiąc trzysta dziewięćdziesiąty piąty, wypisany na drugiej pieczęci, to rok przywileju miasta. Husytów jeszcze wtedy nie było.
 
+Husyci mają za to dobrze znane źródło. To kazanie pastora Hartmanna z tysiąc sześćset siedemdziesiątego szóstego roku. O pieczęci z arabskim napisem pastor nie wspomniał. Kupiec Benwitz z Chojnic, który opisał ją w tysiąc osiemset trzydziestym roku, zauważył coś jeszcze. Nie było na niej nazwy miasta. Pytał więc, jakim przypadkiem w ogóle trafiła do Hammerstein.
+
 Majątek zamkowy ma w książce osobny wiersz. Dwieście dwadzieścia siedem osób, właściciel Livonius. Należały do niego także Sokole i Nadziejewo. Czy to on postawił nowy pałac, nie wiemy.
 
 Wróćmy jeszcze do doktora Hellgrewego. W tysiąc osiemset sześćdziesiątym trzecim roku zaszczepił przeciw ospie dwadzieścioro dzieci. Dwanaścioro zachorowało na różę, zakażenie skóry z gorączką. Jedno zmarło. Doktor opisał to w liście do kolegi z Chojnic, bo tam działo się to samo. Żaden z nich nie wiedział, dlaczego.
@@ -654,7 +662,7 @@ Osiem lat później przeniósł się do Berlina. Najpewniej zabrał ze sobą jed
 
 Dwie inne pieczęcie możemy obejrzeć. W tysiąc dziewięćset piątym roku Wiktor Wittyg wydał książkę o pieczęciach polskich miast i dał w niej ich fotografie. Obie są małe, trochę ponad trzy centymetry. Na tarczy jest młot, a po jego bokach gwiazda i księżyc. Pod młotem są trzy gwoździe. Jedną z nich miasto przybijało jeszcze w tysiąc pięćset siedemdziesiątym pierwszym roku, choć według Wittyga pochodziła jeszcze z poprzedniego stulecia. Druga ma prawie ten sam rysunek, tylko gwiazda i księżyc zamieniły się miejscami. Górników na nich nie ma.
 
-_Źródła 189, 190, 120, 186, 187, 168, 386, 395, 396, 398, 397, 571._
+_Źródła 189, 190, 120, 186, 187, 168, 386, 395, 396, 398, 397, 571, 685._
 
 ### 35. Chrzest przy księżycu (1842–1867)
 
@@ -3307,3 +3315,9 @@ _Źródła 55, 56, 57, 51, 1, 29._
 683. [Otto Blümcke, Pommern während des nordischen siebenjährigen Krieges, „Baltische Studien”, r. 40 (1890)](https://archive.org/details/baltischestudie01pommgoog/page/n644) — S. 180–197: marsz księcia Eryka przez Pomorze w 1563 r. Liczebność według Friedeborna podana na s. 181. Odczyt ze skanu.
 
 684. [Rudel, Die Lage Pommerns vom Beginn des dreißigjährigen Krieges, „Baltische Studien”, r. 40 (1890)](https://archive.org/details/baltischestudie01pommgoog/page/n528) — S. 77–80: Schwedzi w 1627 r. według akt archiwum w Szczecinie. Odczyt ze skanu.
+
+685. [N. G. Benwitz, Die Komthureien Schlochau und Tuchel, „Preußische Provinzial-Blätter”, t. 3 (1830)](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=38) — S. 28–29: dwie pieczęcie miasta i kazanie pastora Hartmanna. S. 38–39: zamek w Hammersteinie. Odczyt ze skanu.
+
+686. [Brillowski, Geschichte der Stadt Conitz, „Preußische Provinzial-Blätter”, t. 3 (1830)](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=58) — S. 48–49: list Heinricha Reussa von Plauen z 17 IX 1454 r. i bitwa pod Chojnicami. S. 223: listy rady Chojnic z 19 XI 1454 r. Odczyt ze skanu.
+
+687. [N. G. Benwitz, Geschichte der Schlösser des Deutschen Ordens Schlochau und Tuchel, „Preußische Provinzial-Blätter”, t. 4 (1830)](https://www.digitale-sammlungen.de/de/view/bsb10013907?page=571) — S. 450–451: zamek i utracone dokumenty miasta. S. 459: pastorzy i zaraza. Odczyt ze skanu.

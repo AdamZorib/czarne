@@ -259,11 +259,11 @@ mark{background:#f4dfae;color:inherit;border-radius:2px}
 .dalsze h3{font-size:clamp(28px,3vw,40px);margin:4px 0 6px}
 .dalsze p{margin:0;font-family:var(--reading);line-height:1.55;max-width:60ch}
 @media (max-width:580px){#mapa .sheets{width:100%}#mapa .sheets button{flex:1;padding-inline:6px;line-height:1.2}}
-.pin:is([data-id="gwda-wielka"],[data-id="polnica"],[data-id="konarzyny"],[data-id="pakotulsko"]) span{top:auto;bottom:24px}
+.pin:is([data-id="gwda-wielka"],[data-id="polnica"],[data-id="konarzyny"],[data-id="nowa-wies"],[data-id="pakotulsko"]) span{top:auto;bottom:24px}
 .pin[data-id="brensk"] span{top:4px;right:23px}
 .pin[data-id="gockowo"] span{right:8px}
 .pin[data-id="lekinia"] span{top:4px;right:23px}
 .pin[data-id="grodzisko"] span{top:4px;left:23px}
-@media(max-width:580px){.pin:is([data-id="gwda-wielka"],[data-id="polnica"],[data-id="konarzyny"],[data-id="pakotulsko"]) span{bottom:20px}}
+@media(max-width:580px){.pin:is([data-id="gwda-wielka"],[data-id="polnica"],[data-id="konarzyny"],[data-id="nowa-wies"],[data-id="pakotulsko"]) span{bottom:20px}}
 
 .older{margin-top:34px}.older>summary{cursor:pointer;display:inline-block;padding:11px 20px;border:1px solid #cfc8b4;border-radius:8px;font-weight:700;color:var(--ink)}.older>summary:hover{background:#efedde}.older[open]>summary{margin-bottom:28px}@media print{.older>summary{display:none}}

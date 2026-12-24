@@ -1,17 +1,29 @@
 # Nazwiska do wspólnego skorowidza (nazwiska.html). Wiersz: Nazwisko|odmianka|odmianka !wyjątek # uwaga
 # Wyjątek to nazwa miejscowości albo slug:kotwica. Pomija trafienie, które nie jest nazwiskiem mieszkańca.
 # Wpisujemy osoby z dokumentów sprzed 1950 roku. Nie dopisujemy osób żyjących ani autorów opracowań.
+# Gwieździn • dawne dokumenty i relacje o mieszkańcach i przybyszach do 1949 r.
+# --- Wsie dalszego sasiedztwa (24 XII 2026)
 Affelt
 Agricola # Pastor w Olszanowie i jego rodzina. To także nazwisko dawnych uczonych, dlatego sprawdź, o kogo chodzi.
+Altmann
 Anclam, Tylike von|Tylike
+Arndt
+Asticker
 Auanten
+Bahr !Bińcze !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sokole !Wyczechy
 Bakso
+Balk
 Balkow
 Balso
+Bamgardt
+Bannhagel
 Bansen
+Barnikow
 Bartelsche
 Bartz
 Batkau, Batkanin|Batkau|Batkanin
+Bättin
+Baumann
 Becker # Szlachta z Gockowa i Wyczech w XVI wieku oraz osoby z XIX i XX wieku. Pokrewieństwa nic nie dowodzi.
 Beer # Ród z podania o przywileju Bińcza i rodzina garbarza z Czarnego. Nic nie wskazuje na związek między nimi.
 Behling
@@ -27,191 +39,304 @@ Bernsten
 Betner
 Bettac
 Beyer !Bińcze !Krzemieniewo
+Bieber
 Binkowsky
 Birckholtz
+Blancke
 Bleck
+Block
 Blum
+Böhm
 Bohnstedt
+Bongscho
 Borcherth|Borcherth|Borchewth
 Born, von Born, Borna|Born|Borne|Bornego|Borna|Bornowie
 Böse
+Brack
 Brämer
+Breding
 Broh
+Brüchert
 Brun
 Brunn
 Bryhllin
 Bubock
 Buchholz !Krzemieniewo !Raciniewo
 Buth
+Buttke
 Büttner
 Butzken, von Butzkendorff|Butzken|Butzkendorff
 Caminer
 Carstenn
 Castner
+Cieślak
 Crüger
+Dalke
 Dallmann
 Damerow
 Damrau
+Damsow
 Dennin
 Dieckmann # Pastor z Olszanowa w latach 1884–1911. Nadzorował też szkoły w sąsiednich wsiach.
 Dietz
 Dittberner, Dittbernerin|Dittberner|Dittbernerin
+Dittmann
 Dittmer, Dittmar|Dittmer|Dittmar|Ditmer # Dwaj mieszkańcy sąsiednich wsi przyjęli obywatelstwo Gdańska, jeden w 1727, drugi w 1746 roku.
 Doeke
 Dogs
+Dolcken
 Domsin, Fomsin|Domsin|Fomsin
 Donner
 Dorau
 Doring
 Döring # Autor sztuk urodzony w Wyczechach i drukarnia w Czarnem. O pokrewieństwie nic nie wiadomo.
+Dornen
+Doroen
 Dorpowski|Dorpowsk
 Dörschlag
 Draheim
 Drat
+Drews
+Dubberke
 Dumke, Dumcke|Dumke|Dumcke|Dumske
 Dumkow
+Dunker, Dunkier|Dunker|Dunkier !Czarne
+Eckhardi
 Eggiert, Eggert|Eggiert|Eggert
 Ehrenwerth
+Engfer
 Ephraim
 Eymann
 Fabricius # Joachim w 1591 roku został pastorem Domisławia i Nadziejewa. Johann z Bińcza działał ponad sześćdziesiąt lat później.
 Fahr
 Fahrenheid
+Falck
+Fedtke
 Fetkenauer
 Feuerbach
+Finck
+Flatog
 Flehmer
 Foytke
 Franck, Frank|Franck|Frank
+Freitag
 Freundlich
+Fritag
 Fuchs
+Fuhlbrügge
+Furbach
+Fürstenberg
 Galimski|Galimsk
 Gamp
+Gansen
 Gause
+Geelhaar
+Gehnke
 Gehrke !Łoża # Nauczyciel z Sokola uczył także dzieci z Kijna.
 Gerdtke
 Gerloff
 Gerwin
 Gierth
 Gieschke
+Göde
+Gohlke
+Gohr
+Goldemann
+Golnik
 Goltz
+Görtz
 Gottschalk
 Götzendorff, von|Gotzendorff|Götzendorf|Götzendorff !Sierpowo
 Greger
 Grelle
 Griemacher
+Grobitz
 Grohe
+Großhans
 Grossmann|Grossmann|Grossmanin
 Groth, Grothe|Groth|Grothe
+Groyst
+Grudencz
+Grugiel
 Grunewald
 Grützmacher
+Grzanka
 Günther !Grodzisko
+Guse
 Gutzke
 Gutzmann
+Gyrke
+Hahlweg, Halweg|Hahlweg|Halweg
 Hahn
 Hartwich
+Hartwig
 Hass, Haß|Hass|Haß !chrzastowo:dzwony
+Hasse !Czarne
 Heise !Bińcze
 Heller
+Hencke
+Hennecke
 Hertzberg
 Hinte, Kinte|Hinte|Kinte
+Hintze
 Hinz
 Hirsch # Dwaj różni ludzie: kupiec z Czarnego i pośrednik w handlu ziemią spoza okolicy.
+Hoefer
+Hoehne
 Hoffmann # Nazwisko pospolite. W kronikach noszą je różni ludzie.
 Holder-Egger
+Holländer
 Hollatz
 Holtz
 Holzenbach
 Hoppa
 Hoppe
+Horst
 Hotter
+Hübner
+Hückel
 Hüffer
 Hutt !Grodzisko
 Ingwer
 Jaffé
 Janke
+Jelonek
+Kamp
+Kanscke
 Kasch
+Katritzki
 Kauckenbeckier
 Kaul
+Kaun
 Ketzell
 Kiełpiński|Kiełpińsk
 Klaaßen
 Klaffke|Klaffkego
 Klagge
+Klaman
 Klarsen # Właściciel mleczarni w Krzemieniewie. W 1913 roku kupił gospodarstwo w Hansfelde, najpewniej w Nadziejewie.
 Klat
 Kleinschmidt
 Kleist
 Klettke
+Kłomski
 Klutsche
+Kniprode
 Knut, Kasper|Knut
 Koch !Grodzisko
 Kofahl
 Koglinin, Koglin|Koglinin|Koglin
 Kohlmeier
+Köhne von Wrancke-Deminski|Wrancke-Deminski
 Kollin
-Konarski|Konarsk|Konarsc
+Konarski|Konarsk|Konarsc !brensk:mlyn1615
 Konig, König|Konig|König !domislaw:dorschlag
 Kopischke
 Kopke
 Korthals
+Korzanka, Korsanke|Korzank|Korsanke
 Kramm
 Kranz
 Krause # Nazwisko pospolite. W kronikach noszą je różni ludzie.
 Kretschmer
 Krickau
+Krieger
+Kröpke
 Kropp
 Krüger !olszanowo:urna
+Kruggel
 Krull, Kroll|Krull|Kroll
 Krumheuer
 Kruse
+Kube
+Kuchenbecker
+Kuhse
 Kumerow
 Kumm
 Kuntz
 Kutz
 Kwantin
+Lambrecht
+Langkawe
 Larrau
 Lentzin, Lentz|Lentzin|Lentz
+Lenz
+Lettau # Powiatowy inspektor szkolny w Człuchowie.
+Levy
+Liesack
 Lindenblatt
+Lipkowski
 Lisitzki|Lisitzk
+Livonius
 Lobig # Sprzedawca gospodarstwa z browarem w Hansfelde i jego kupiec z Krzemieniewa występują w tej samej notatce z 1913 roku.
 Lock
+Loeck
 Loewenthal, Löwenthal|Loewenthal|Löwenthal
+Longere
 Löscher
+Lübke
+Lüdtke
+Łukaszewski
 Maaß, Maass|Maaß|Maass
+Machalski
 Mackensen
 Manke
+Manske
 Manteuffel|Manteuff|Manteufel|Mantenfel
 Manthey
 Marquardt
 Marun
 Maske|Maske|Maskke
+Matz !Czarne
+Mausolf, Muzolff|Mausolf|Muzolff
 Mehling
 Meier
+Melen, von|von Melen
 Michaelis
+Michalke
+Mielke
 Miethke
 Molkenthin
+Mrowski
 Müller, Muller|Müller|Muller !Wyczechy !domislaw:kaplica # Nazwisko pospolite. W kronikach noszą je różni ludzie.
+Münchow
+Muszyński
 Nast
+Nehring
 Neidel
 Neumann, Neuman|Neumann|Neuman
+Nimtz
 Nitz !Raciniewo
 Noske
+Nueman
+Obieszierski
+Oehring
 Orthmann
 Paetz
+Paher
 Pahl
 Pankenin, Panknin|Pankenin|Panknin
 Panske !Biernatka !Bińcze !Kijno !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sierpowo !Sokole !Wyczechy !Domisław !Biskupnica !Barkowo !Strzeczona
+Parchelyn
 Patzwal
 Patzwald
 Pauly
+Pegelau
 Petzin
 Pfefferkorn
 Pflug, Phlug|Pflug|Pflugowie|Pflugów|Phlug
 Pich
+Pijoch
+Pinski
+Plonski
+Podlass
 Polnitz, von|Polnitz
 Pommerening
 Priebe
 Pries
+Prill
+Prondzynski|Prondzynsk
+Pruszak
 Przytarski|Przytarsk|Przytarsc
 Przywidzki|Przywidzk|Przycvidsk
 Pukall
@@ -219,254 +344,177 @@ Puttkammer
 Putzwaldt
 Raddatz, Radatz|Raddatz|Radatz
 Radug
+Raffin
 Ramel
+Rapp
 Raschke
+Räther
 Raytz
 Reddies # Gospodarz przy hucie w 1896 roku i właściciel gospody w Bińczu w 1942 roku. Czy to jedna rodzina, nie wiemy.
+Redmann
 Rehbronn
+Rehsener
 Reichmann
 Rekow
+Remer
+Remmert
 Rentzell
+Reschke
+Reten
 Retzlaff
+Reuter
 Richter
+Riebeling
 Rieck
+Ringe
+Ritgen
 Rix
 Rock
+Rocken
 Roeglien
+Rogkenbauch
+Rohde
 Rosenberg
 Ross
 Rost
+Roth
 Rudnick
+Ruhnke !Raciniewo
 Ruskj
 Russ
+Rußke
 Rutz
+Sabinski|Sabinsk
 Saleske
 Salinger
+Sampolski
+Sauer
 Schacht
+Schade
 Schalow
 Scharmer
 Schenrog
+Schewe
 Schikorra
+Schindeman
 Schlaak
 Schmidt # Nazwisko pospolite. W kronikach noszą je różni ludzie.
+Schöneberg
 Schreiber
 Schröder
 Schülke, Schulke|Schülke|Schulke
 Schultz, Schulz|Schultz|Schulz|Szulc # Nazwisko pospolite. W kronikach noszą je różni ludzie.
 Schutsak
+Schütt
 Schütz
+Schwanz
+Schwenke
 Semcro, Simero|Semcro|Simero
 Semerau
+Semrau|Semrau|Semrow|Zemrau
 Semronn
 Sengpiel
 Senkpiel
+Sidorenko
+Sieg
 Sietze
+Siewert
+Słoma
+Słupecki|Słupeck
 Sommer
 Somnitz
 Spann
-Splettstößer
+Splettstößer, Splettstesser|Splettstößer|Splettstesser
 Spohn
+Spors
 Stahlke
+Stange
 Stark, Sztark|Stark|Sztark
 Steffen
+Stegir
+Steindorf
 Steinhaus
+Stelter
 Stendell
 Stolpmann
+Stropahl
+Szlachcikowska
+Szmet
+Templin
 Teschkie, Teschke|Teschkie|Teschke
 Tetzlaff
+Thiede
 Timm
 Tolks
 Topel
 Traun
+Trebenitz
+Tuchołka
 Tulichius
 Unruh
+Urban
+Urbanowski
 Utke
 Viehstaedt|Viehstaedt|Viehstädt
+Vierke
 Villmann
 Vogler
+Vyrchow
 Wachtman
+Wachtmann
 Walde, a / von dem|Walde
+Wallenrode|Wallenrod # Konrad von Wallenrode, komtur człuchowski, później wielki mistrz zakonu.
+Warmbier
 Warncke, Warnske|Warncke|Warnske
+Warnke
 Wassermann
 Weck
+Wedelstaedt
+Wegner
+Wehner
+Weidelstede
+Weidelstedt, Wedelstaedt|Weidelstedt|Wedelstaedt|Wedelsztedzin
+Weise
 Wejher, Weiher|Wejher|Weiher
 Wentzlaff
+Wenzel
 Werner !Czarne
 Wernick
 Wiese
 Wietholz, Bettac z domu Wietholz|Wietholz
 Wieziołowski|Wieziołowsk|Wiesiołowsk
 Wilckens, Wilkens|Wilckens|Wilkens
+Wilde
 Willisen, Willissen|Willisen|Willissen
 Winckiel, Winckel|Winckiel|Winckel
 Winter|Winterów|Winterow|Winterami # Właściciele części Bińcza w XVI wieku.
 Witt
+Wittstock
 Wohlgemuth
+Wollschläger|Wulschleger|Wolsleger|Wollschläger
+Wolter
 Woystin
+Wrase
+Wussow # Pruski kapitan, zginął w walce z Kozakami w 1760 roku.
+Wygraj
 Zabel
 Zadaw
+Zahrt
 Zander
 Zart
 Zastrau
+Zawadzki, Sawatzki|Zawadzk|Sawatzk
+Zcenge, Zcenger|Zcenge|Zcenger
 Ziegenhagen|Ziegenhagen|Zegenhagen|Cegenhagen
 Ziesmann
 Zihm
 Zill
+Zilm
 Zimerman|Zimerman|Zimmerman
+Zimmermann
 Zitzewitz
+Zollenkopf
+Zöpke
+Zubernak
 Zühlke
 Zühlsdorff
-
-# Gwieździn • dawne dokumenty i relacje o mieszkańcach i przybyszach do 1949 r.
-Grobitz
-Damsow
-Groyst
-Kniprode
-Obieszierski
-Stegir
-Semrau
-Schade
-Kamp
-Kłomski
-Grugiel
-Spors
-Cieślak
-Łukaszewski
-Szlachcikowska
-Urbanowski
-Muszyński
-Sidorenko
-Lipkowski
-# --- Wsie dalszego sasiedztwa (24 XII 2026)
-Nueman
-Mielke
-Kaun
-Wilde
-Dunker, Dunkier|Dunker|Dunkier !Czarne
-Kröpke
-Horst
-Balk
-Gyrke
-Zollenkopf
-Hoehne
-Guse
-Wegner
-Ritgen
-Thiede
-Bannhagel
-Podlass
-Słupecki|Słupeck
-Wallenrode|Wallenrod # Konrad von Wallenrode, komtur człuchowski, później wielki mistrz zakonu.
-Urban
-Doroen
-Rocken
-Wehner
-Geelhaar
-Longere
-Gansen
-Block
-Levy
-Grudencz
-Wedelstaedt
-Prondzynski|Prondzynsk
-Bieber
-Münchow
-Michalke
-Rohde
-Pijoch
-Zcenge, Zcenger|Zcenge|Zcenger
-Parchelyn
-Eckhardi
-Steindorf
-Manske
-Asticker
-Hartwig
-Buttke
-Lettau # Powiatowy inspektor szkolny w Człuchowie.
-Hintze
-Wussow # Pruski kapitan, zginął w walce z Kozakami w 1760 roku.
-Rehsener
-Fuhlbrügge
-Wachtmann
-Engfer
-Kube
-Zimmermann
-Sabinski|Sabinsk
-Großhans
-Raffin
-Hübner
-Kruggel
-Fürstenberg
-Stropahl
-Barnikow
-Lübke
-Paher
-Gohlke
-Wrase
-Bahr !Bińcze !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sokole !Wyczechy
-Brüchert
-Fritag
-Dornen
-Bamgardt
-Warnke
-Lenz
-Hückel
-Mausolf, Muzolff|Mausolf|Muzolff
-Hasse !Czarne
-Zubernak
-Weidelstede
-Pruszak
-Hencke
-Siewert
-Livonius
-Finck
-Kuhse
-Böhm
-Köhne von Wrancke-Deminski|Wrancke-Deminski
-Sauer
-Pegelau
-Dolcken
-Schwanz
-Pinski
-Remer
-Schöneberg
-Hahlweg, Halweg|Hahlweg|Halweg
-Hennecke
-Brack
-Mrowski
-Schindeman
-Stange
-Ringe
-Reten
-Sampolski
-Kuchenbecker
-Redmann
-Nehring
-Loeck
-Ruhnke !Raciniewo
-Gehnke
-Zahrt
-Altmann
-Goldemann
-Baumann
-Freitag
-Roth
-Szmet
-Räther
-Zöpke
-Liesack
-Holländer
-Oehring
-Zilm
-Templin
-Falck
-Melen, von|von Melen
-Rogkenbauch
-Golnik
-Rapp
-Gohr
-Dalke
-Flatog
-Drews
-Reuter
-Schewe

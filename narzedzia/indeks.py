@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pobieranie i sprawdzanie lokalnego indeksu 28 kronik. Python 3.10+ oraz lxml."""
+"""Pobieranie i sprawdzanie lokalnego indeksu 31 kronik. Python 3.10+ oraz lxml."""
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.request import urlopen, Request
@@ -14,7 +14,7 @@ NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Racini
 # Pozycje rozpoznane na arkuszach (Gwieździn na osobnym wycinku 2269), w pikselach podglądu 1260 x 859
 PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127),(1104,61),(432,472)]
 # nowe:start (wpisuje portal_nowe.py)
-NOWE = [('biskupnica', 'Biskupnica', 'Bischofswalde', 1037, 574), ('barkowo', 'Barkowo', 'Barkenfelde', 974, 718), ('rzeczenica', 'Rzeczenica', 'Stegers', 823, 240), ('gockowo', 'Gockowo', 'Gotzkau', 724, 355), ('drzonowo', 'Drzonowo', 'Schönau', 302, 44), ('gwda-wielka', 'Gwda Wielka', 'Groß Küdde', 208, 301), ('gwda-mala', 'Gwda Mała', 'Klein Küdde', 245, 316), ('chrzastowo', 'Chrząstowo', 'Christfelde', 1061, 680), ('grodzisko', 'Grodzisko', 'Rittersberg', 799, 365), ('uniechow', 'Uniechów', 'Heinrichswalde', 831, 306), ('strzeczona', 'Strzeczona', 'Stretzin', 1119, 427), ('miedzyborz', 'Międzybórz', 'Wehnershof', 597, 179), ('ledyczek', 'Lędyczek', 'Landeck', 238, 665), ('cierznie', 'Cierznie', 'Peterswalde', 631, 462)]
+NOWE = [('biskupnica', 'Biskupnica', 'Bischofswalde', 900, 701), ('barkowo', 'Barkowo', 'Barkenfelde', 713, 315), ('rzeczenica', 'Rzeczenica', 'Stegers', 714, 411), ('gockowo', 'Gockowo', 'Gotzkau', 628, 511), ('drzonowo', 'Drzonowo', 'Schönau', 262, 241), ('gwda-wielka', 'Gwda Wielka', 'Groß Küdde', 181, 464), ('gwda-mala', 'Gwda Mała', 'Klein Küdde', 212, 477), ('chrzastowo', 'Chrząstowo', 'Christfelde', 835, 262), ('grodzisko', 'Grodzisko', 'Rittersberg', 693, 520), ('uniechow', 'Uniechów', 'Heinrichswalde', 562, 391), ('strzeczona', 'Strzeczona', 'Stretzin', 805, 493), ('miedzyborz', 'Międzybórz', 'Wehnershof', 518, 358), ('ledyczek', 'Lędyczek', 'Landeck', 61, 695), ('cierznie', 'Cierznie', 'Peterswalde', 393, 523), ('pienieznica', 'Pieniężnica', 'Penkuhl', 454, 121), ('brensk', 'Breńsk', 'Brenzig', 584, 486), ('brzezie', 'Brzezie', 'Eickfier', 391, 183)]
 PLACES += [v[0] for v in NOWE]
 NAMES += [v[1] for v in NOWE]
 PINS += [v[3:] for v in NOWE]

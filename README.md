@@ -63,7 +63,7 @@ Dokumenty są reprodukcjami wydań z 1921 i 1935 roku. Nazwy plików odnoszą si
 
 `zadania.html` to zadania dla szkół. Odpowiedzi opierają się na skanach pokazanych na stronie, w plikach `assets/zadanie-*.webp`.
 
-`porownania.html` jest pisana ręcznie. Po zmianie liczby lub daty w kronice trzeba ją poprawić także tutaj. Tak samo ręcznie powstaje `bitwa.html`, strona o kwietniu 1627 roku, `luty-1945.html`, przejście frontu przez gminę, `kasztelania.html`, cztery grody nad jeziorami i kasztelanowie ze Szczytna, `okolica-1800.html`, mapa Schroettera z lat 1796–1802 na dzisiejszym zdjęciu, `cztery-mapy.html`, jeden kadr na mapach z 1800, 1874 i lat trzydziestych oraz na dzisiejszym zdjęciu, `rok-1986.html`, mapa z końca PRL i studnie głębinowe, `gazety.html`, trzydzieści wiadomości prasowych z lat 1965–2010, `wtedy-i-dzis.html`, porównanie mapy ze zdjęciem lotniczym i rzeźbą terenu, `pradzieje.html`, stanowiska archeologiczne i dawne groby, `dzwony.html`, napisy i losy dzwonów z całej okolicy, `rocznice.html`, okrągłe rocznice w 2027 roku, `ludzie.html`, krótkie portrety mieszkańców, `slownik.html`, wyjaśnienia miar i urzędów z przelicznikiem na hektary, `przodkowie.html`, przewodnik po nazwach, urzędach, księgach i cmentarzach, i `co-zobaczyc.html`, przewodnik po miejscach. Każda ma źródła na końcu. Wszystkie te strony i `nazwiska.html` korzystają z `podstrony.css` i `podstrony.js`.
+`porownania.html` jest pisana ręcznie. Po zmianie liczby lub daty w kronice trzeba ją poprawić także tutaj. Tak samo ręcznie powstaje `bitwa.html`, strona o kwietniu 1627 roku, `luty-1945.html`, przejście frontu przez gminę, `trasa.html`, wycieczka z Gwieździna do Bińcza z mapą z danych OpenStreetMap, `kasztelania.html`, cztery grody nad jeziorami i kasztelanowie ze Szczytna, `okolica-1800.html`, mapa Schroettera z lat 1796–1802 na dzisiejszym zdjęciu, `cztery-mapy.html`, jeden kadr na mapach z 1800, 1874 i lat trzydziestych oraz na dzisiejszym zdjęciu, `rok-1986.html`, mapa z końca PRL i studnie głębinowe, `gazety.html`, trzydzieści wiadomości prasowych z lat 1965–2010, `wtedy-i-dzis.html`, porównanie mapy ze zdjęciem lotniczym i rzeźbą terenu, `pradzieje.html`, stanowiska archeologiczne i dawne groby, `dzwony.html`, napisy i losy dzwonów z całej okolicy, `rocznice.html`, okrągłe rocznice w 2027 roku, `ludzie.html`, krótkie portrety mieszkańców, `slownik.html`, wyjaśnienia miar i urzędów z przelicznikiem na hektary, `przodkowie.html`, przewodnik po nazwach, urzędach, księgach i cmentarzach, i `co-zobaczyc.html`, przewodnik po miejscach. Każda ma źródła na końcu. Wszystkie te strony i `nazwiska.html` korzystają z `podstrony.css` i `podstrony.js`.
 
 Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny rok w słowniku ERAS w `narzedzia/indeks.py`.
 
@@ -78,7 +78,7 @@ Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny
 
 ## Zawartość po dodaniu Czarnego
 
-Indeks z 23 grudnia 2026 r. obejmuje 28 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 6811 pozycji, a w kalendarium jest 2177 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 23 grudnia 2026 r. obejmuje 28 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 6823 pozycji, a w kalendarium jest 2177 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
@@ -86,8 +86,8 @@ Indeks z 23 grudnia 2026 r. obejmuje 28 stron, po dwie dla każdej miejscowości
 | Części kronik | 904 |
 | Rozdziały opowieści | 492 |
 | Indeksy osób | 807 |
-| Dokumenty i ilustracje | 740 |
-| Bibliografie | 3854 |
+| Dokumenty i ilustracje | 741 |
+| Bibliografie | 3865 |
 
 ## Odświeżanie po zmianach w kronikach
 

@@ -432,7 +432,9 @@ O proboszczu katolickim z tych lat mamy tylko krótki wpis. Dwudziestego czwarte
 
 Treder zmarł w tysiąc sześćset dziewięćdziesiątym piątym roku. Po nim służył Jacob Büge ze Szczecinka, a od tysiąc siedemset drugiego roku David Weise ze Sławna. Kronikarz ze Szczecinka zapisał, że w jednym roku, tysiąc siedemset ósmym, zmarli wszyscy pastorzy w pięciu tutejszych miastach. Weise był jednym z nich. Drukowany spis pastorów przesuwa jego śmierć o rok.
 
-Ulricha Trolesa już znamy, to on wyniósł z ognia Biblię. Był tu pastorem prawie dwadzieścia lat, do śmierci w tysiąc siedemset dwudziestym ósmym roku. Zaczynał więc mniej więcej wtedy, gdy przyszła zaraza. Szkołę prowadził tu wcześniej, przed tysiąc sześćset dziewięćdziesiątym rokiem, jego starszy brat Michael. Rektorem był tu potem także Johann Christian Weise. W tysiąc siedemset dwudziestym szóstym roku odszedł na parafię w Tarnówce, a kilka lat później musiał ją opuścić, bo wypędzono stamtąd ewangelickiego pastora.
+Ulricha Trolesa już znamy, to on wyniósł z ognia Biblię. Był tu pastorem prawie dwadzieścia lat, do śmierci w tysiąc siedemset dwudziestym ósmym roku. Zaczynał więc mniej więcej wtedy, gdy przyszła zaraza. Szkołę prowadził tu wcześniej, przed tysiąc sześćset dziewięćdziesiątym rokiem, jego starszy brat Michael. Rektorem był tu potem także Johann Christian Weise. W tysiąc siedemset dwudziestym szóstym roku odszedł na parafię w Tarnówce.
+
+Tam zaczęły się jego kłopoty. Umarł życzliwy dziedzic, a nowy nie lubił ewangelików. Weisego oskarżono, że dał komunię dzieciom katolików. Księgi parafii mówią, że świadków przekupiono. Straszono go grzywną, karami cielesnymi i dożywotnim więzieniem. Pastor spakował najlepsze rzeczy i pewnej nocy wyjechał z rodziną. Zatrzymał się w Samborsku, tuż za granicą, na Pomorzu. Tam wygłosił ostatnie kazanie dla swojej parafii. Do komunii przystąpiło ponad tysiąc ludzi. Dopiero na wyspie Uznam znalazł spokojne miejsce i został tam przeszło trzydzieści lat.
 
 Po Trolesie przyszedł Johann Michael Bugges. Służył trzydzieści sześć lat, do dwudziestego siódmego sierpnia tysiąc siedemset sześćdziesiątego czwartego roku. W maju tysiąc siedemset pięćdziesiątego piątego roku widział, jak płonie miasto, kościół i plebania.
 
@@ -446,7 +448,7 @@ Razem z plebanią Buggesa spłonęły księgi kościelne. Beyer trafił w szkoln
 
 Wojna podesłała miastu jeszcze jednego gościa. W lipcu tysiąc siedemset sześćdziesiątego pierwszego roku brygadier Krasnoszczokow, dowódca Kozaków, napadł na pruską placówkę pod Karlinem. Nie udało się. Dostał ranę i kazał się zawieźć do Hammerstein, z dala od strzelaniny. U kogo leżał i czy wyzdrowiał, nie wiemy.
 
-_Źródła 217, 218, 219, 63, 226, 228, 301, 479, 456, 560, 16, 667, 685._
+_Źródła 217, 218, 219, 63, 226, 228, 301, 479, 456, 560, 16, 667, 685, 692._
 
 ### 25. Kto mógł wziąć drzewo z lasu (1764–1819)
 
@@ -3365,3 +3367,5 @@ _Źródła 55, 56, 57, 51, 1, 29._
 690. [Międzynarodowy Komitet Czerwonego Krzyża, raporty z wizyt w Stalagu II B](http://stalag2b.free.fr/CICRphotos.htm) — 18 X 1940 r.: liczba jeńców i jedzenie. 24 VII 1942 r., dr Masset: stan obozu, groby, tyfus, oddział nr 363 przy rynku. Kopie z archiwum MKCK, po francusku. Odczyt ze skanów.
 
 691. [Francuskie wykazy oddziałów roboczych Stalagu II B](http://stalag2b.free.fr/leskommandos.htm) — Zdjęcia dokumentów z archiwum w Caen: stan na koniec września 1944 r. według okręgów i na 1 I 1945 r. Odczyt ze skanów.
+
+692. [N. G. Benwitz, Nachrichten über die Entstehung des Dorfes Tarnowke, „Preußische Provinzial-Blätter”, t. 3 (1830)](https://www.digitale-sammlungen.de/de/view/bsb10013906?page=350) — S. 325 i 327–329: Johann Christian Weise, wcześniej rektor w Hammersteinie. Według ksiąg parafii w Tarnówce. Odczyt ze skanu.

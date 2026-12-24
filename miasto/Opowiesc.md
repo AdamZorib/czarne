@@ -1508,7 +1508,7 @@ A kto pod koniec lat osiemdziesiątych zatrąbił w nowym polonezie albo dużym 
 
 _Źródła 615, 614, 617, 618, 619._
 
-### 85. Pola w granicach miasta (1945–1975)
+### 85. Pola w granicach miasta (1945–1985)
 
 Po wojnie część mieszkańców Czarnego żyła z ziemi. Piętnastego września tysiąc dziewięćset czterdziestego piątego roku powołano komitet, który miał dopilnować jesiennych siewów. Na jego czele stał burmistrz. Naliczono trzysta pięćdziesiąt sześć hektarów pól, trzydzieści koni i trzy siewniki. Według Wiktora Zybajły ziarno na siew dały stacjonujące w mieście oddziały Armii Czerwonej.
 
@@ -3261,3 +3261,7 @@ _Źródła 55, 56, 57, 51, 1, 29._
 667. [Georg Schwengel, dekret arcybiskupa Krzysztofa Szembeka dla archidiakonatu kamieńskiego](https://polona.pl/preview/76ae15ea-82f7-4f7c-8622-a6cd88bb49ec) — Ad historiam ecclesiasticam Pomeraniae apparatus pauper, wyd. Toruń 1912–1915, s. 471–478. Tekst łaciński. Odczyt ze skanu.
 
 668. [Amtsblatt der Regierung zu Marienwerder, okręgi urzędów stanu cywilnego](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=405) — Dodatek nadzwyczajny z 1 X 1874 do nr 39, s. 1 i 5, nr 35 (Hammerstein). Odczyt ze skanu.
+
+669. [„Głos Pomorza”, o rolnikach indywidualnych w gminie Czarne](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3342) — 18 III 1985, s. 8. Odczyt z tekstu rozpoznanego maszynowo.
+
+670. [„Głos Słupski”, kalendarz zajęcia miejscowości w 1945 roku](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) — 24 II 1970, nr 55, s. 5. Na podstawie książek Bolesława Dolaty i Edmunda Kosiarza. Odczyt z tekstu rozpoznanego maszynowo.

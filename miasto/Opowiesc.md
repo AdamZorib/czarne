@@ -24,6 +24,8 @@ W starym polskim słowniku geograficznym nazwa Czarne pojawia się na jednej str
 
 Hasło o mieście zaczyna się od rzeki. Po polsku autor nazywa ją Czarną. Niemcy nazywają ją Zahne. Dzisiaj to Czernica. W niemieckojęzycznym przywileju sprzed przeszło sześciuset lat nazwa podobna do dzisiejszej nazwy miasta stoi w ustępie o łowieniu ryb.
 
+Jest jednak starszy ślad tej rzeki, i to o siedemdziesiąt cztery lata. Pierwszego maja tysiąc trzysta dwudziestego pierwszego roku trzej książęta spisali w Kamieniu Pomorskim granicę z ziemiami biskupa. Od jeziora Dołgie prowadziła ścieżką do miejsca, które nazywano Sadicker, a potem do rzeki Sarne. Historycy uznali, że to Czernica. Miasta w tym opisie nie ma. Są jeziora, ścieżka, rzeka i miejsce, po którym została sama nazwa.
+
 Kto ogląda starą pocztówkę, może nie znaleźć jej podpisu na współczesnej mapie. Pomaga wtedy ustalić, dokąd płynie woda i które miejscowości leżą najbliżej. W księgach starego powiatu wracają te same wsie. Ich nazwy też będziemy po drodze tłumaczyć.
 
 Zanim był tu zakon, okolicą rządził najpewniej kasztelan. Siedział w Szczytnie nad jeziorem, w drewnianym grodzie na wyspie, i pilnował ziemi pomorskiego księcia. Pól było niewiele, resztę zajmował las. Na początku czternastego wieku zakon zajął Pomorze i odkupił prawa do tego okręgu. Wsie zakładał od wschodu, od Człuchowa i Chojnic. Nad Czernicę dotarł dopiero po kilkudziesięciu latach.
@@ -38,7 +40,7 @@ Przywilej dla mieszkańców Czarnego wystawiono na innym zamku, w Człuchowie.
 
 Czasem woda przychodziła z nieba. Szóstego maja tysiąc osiemset dziewięćdziesiątego roku przez trzy godziny lało i padał grad wielkości orzechów laskowych. Na ulicach stanęło prawie metr wody. Piorun trafił w komin tartaku, a wieczorny pociąg spóźnił się o godzinę, bo woda uszkodziła nasyp.
 
-_Źródła 16, 1, 5, 3, 58, 381, 435, 552, 674._
+_Źródła 16, 1, 5, 3, 58, 381, 435, 552, 674, 679, 680, 681._
 
 ### 03. Sobota przed świętym Janem (19 czerwca 1395)
 
@@ -106,9 +108,11 @@ Przed następnym zjazdem, w tysiąc czterysta siódmym roku, wielki komtur, jede
 
 W sierpniu następnego roku przyjechał wielki mistrz Ulrich von Jungingen. Słudzy napalili mu w łaźni i dostali za to dwa skojce. Grzywna miała ich dwadzieścia cztery. Tyle samo dostali uczniowie. To dzięki tym drobnym monetom wiemy, że w miasteczku była już szkoła. Opiekunowie kościoła odebrali trzy grzywny. Dwaj ludzie z okolicy, Tunkel z Bińcza i Thyrman z Domisławia, dostali po sześć. Za co, skarbnik nie zapisał. Dwa lata później Ulrich zginął pod Grunwaldem.
 
+Przedtem zdążył jeszcze uporządkować granicę. We wrześniu do Hammersteinu wrócili doradcy jego i księcia słupskiego. Spisali, którędy biegnie, miejsce po miejscu. Od Lędyczka w górę Gwdy, aż wpadnie do niej Czernica. Dalej drogą jakiegoś Sürniga, koło miejsca nazwanego siedzibą mistrza i ku jezioru Dołgie. Za jeziorem trzeba było szukać drzewa, na którym ktoś wyciął miecz i tarczę.
+
 Mistrzowie przyjeżdżali jeszcze długo. W grudniu tysiąc czterysta czterdziestego ósmego roku jeden z nich pisał z Hammersteinu do księżnej słupskiej. Sprawa była niewielka. Zmarły książę Bogusław nie zapłacił za gospodę mieszczaninowi ze Świdwina. Ten wciąż czekał na pieniądze.
 
-_Źródła 441, 448, 446, 442, 443, 454._
+_Źródła 441, 448, 446, 442, 443, 454, 682._
 
 ### 08. Dziesięć rodzin za murem (XV–XVI wiek)
 
@@ -198,11 +202,13 @@ Zameczku, stwierdzili, za czasów zakonu nie było. Był sam mur wokół wzniesi
 
 Potem starostwo objęli Konarscy i potrzebowali tego miejsca dla siebie. Umówili się z mieszkańcami, że nowe miasto stanie niżej, pod wzgórzem. Umowa się przyjęła. Kiedy przyjechali lustratorzy, na dole stało ponad sto domków. Za ostatnie domy w murach starostowie zapłacili sto siedemdziesiąt grzywien i ulokowali w nich czeladź. Powyżej wznieśli duży drewniany dwór z piętrem, stodołę, stajnię i owczarnię. Pod murem mieli dwa stawy rybne.
 
+Dwa lata przed lustratorami mogli z tego dworu patrzeć na drogę z niepokojem. Nadciągał Eryk, książę brunszwicki, z tysiącami najemników. Pod Gdańskiem niczego nie wskórał, a żołnierze od dawna czekali na zapłatę. Szesnastego września tysiąc pięćset sześćdziesiątego trzeciego roku stał pod Człuchowem i pytał o drogi. Wybrał tę przez Hammerstein. Wieczorem byli tu już jego ludzie, którzy szukali kwater. Dwa dni później książę był za Szczecinkiem. Co wojsko zostawiło po sobie w mieście, nikt nie zapisał.
+
 Czy lustratorzy mieli rację w sprawie zameczku? Pisali sto lat po odejściu zakonu. Późniejsi badacze mówią o krzyżackim domu rozbudowanym około tysiąc czterechsetnego roku. Sam zakon w przywileju z tysiąc trzysta dziewięćdziesiątego piątego roku zastrzegł sobie plac na dwór albo dom, w mieście lub poza nim. A przywilej dla Białego Boru wystawiono na dworze w Hammerstein. Najpewniej więc stał tu jakiś zakonny budynek. Czy na wzgórzu i czy był z kamienia, mogłaby powiedzieć łopata archeologa.
 
 Gminne opracowanie mówi o dziesięciu rodzinach, a przy dworze wymienia jeszcze ogrody. Lustracja mówi o dwunastu domkach. Liczby są bliskie i pewnie opisują tę samą przeprowadzkę. Dzisiejsze centrum Czarnego leży zapewne tam, gdzie kazała mu stanąć tamta umowa. Zejdźmy więc i my ze wzgórza. Pięć lat później na nowym rynku można było policzyć domy i zapytać gospodarzy, z czego żyją.
 
-_Źródła 62, 3, 59._
+_Źródła 62, 3, 59, 683._
 
 ### 14. Człowiek, który robił stoły (1565–1570)
 
@@ -322,6 +328,8 @@ W dzisiejszych opracowaniach jest raz piętnasty, raz szesnasty. Druk pozwala te
 
 Nazajutrz po południu nadeszły piechota i armata. Czternastego w nocy nad rzeką, pod zamkiem, usypano szaniec i ustawiono w nim osiem dział. Hetman wiedział, że na każdy alarm najemnicy zbierają się w rynku. O świcie kazał trzydziestu jeźdźcom narobić krzyku z innej strony miasta. Kiedy obrońcy zerwali się na miejsca, działa uderzyły prosto w ulicę.
 
+Obrońcy czekali na żywność i proch. Po jedno i drugie wysłano podpułkownika Kötteritza. Zostawił osiemdziesięciu ludzi w młynie nad Gwdą, pod Szczecinkiem, i pojechał szukać zapasów. Następnego dnia do miasta nie było już drogi. Pod młynem zjawiło się około tysiąca Polaków. Żołnierze zrobili wał z gruzu i desek i odparli ich trzy razy. Uratowało ich wojsko pomorskiego księcia. Kötteritz oddał mu przeprawę, a książę nie wydał go Polakom i puścił wolno. Żywność do Hammersteinu nie dotarła.
+
 Piętnastego po południu z miasta wyszedł trębacz z prośbą o miłosierdzie. Szesnastego przyjęto warunki i wydano pułkowników. Siedemnasty, dzień z karty tytułowej, to dzień przysięgi. Najemnicy stanęli w polu przed miastem i podnieśli dwa palce ku niebu. Obiecali nie walczyć z Polską przez rok i sześć niedziel. Chorążowie zsiadali z koni, kłaniali się i rzucali chorągwie pod nogi hetmana. Niektórzy płakali. W niedzielę w kościele w Czarnem odprawiono dziękczynną mszę.
 
 Ilu ich było? Każdy liczył inaczej. Dziennik daje po trzy tysiące jazdy i piechoty, dzisiejsi historycy razem około dwóch i pół tysiąca. Pomorski kronikarz dodał powód, o którym zwycięzcy nie wspomnieli. Głód.
@@ -340,7 +348,7 @@ Pod Hammerstein spotkał polskich komisarzy. Przyjechali obejrzeć wojsko, ale p
 
 Na dawnych mapach las za dworcem ma podpis „Schwedenschanzen”, szwedzkie szańce. Leżą tam trzy proste wały, każdy na ponad dwieście metrów. Między dwoma z nich jest boisko. Czy pamiętają kwiecień tysiąc sześćset dwudziestego siódmego roku? Nikt tego nie sprawdził, a szwedzkimi nazywano wiele wałów, także dużo starszych. Kto idzie na mecz, mija je, może nawet o tym nie wiedząc.
 
-_Źródła 9, 11, 10, 12, 145, 146, 147, 392, 393, 557, 558, 671, 672, 673._
+_Źródła 9, 11, 10, 12, 145, 146, 147, 392, 393, 557, 558, 671, 672, 673, 684._
 
 ### 21. Śmierć nauczyciela Betnera (1643–1645)
 
@@ -3287,3 +3295,15 @@ _Źródła 55, 56, 57, 51, 1, 29._
 677. [Ewa Prussak, Objaśnienia do Mapy hydrogeologicznej Polski 1∶50 000, arkusz Czarne (0161)](https://bazadata.pgi.gov.pl/data/hydro/mhp/gupw/txt/mhpgupw0161objasnienia.pdf) — Państwowy Instytut Geologiczny, Warszawa 2004, tabele 1a, A i B oraz opis na s. 17. Rok wiercenia, głębokość i użytkownik każdej studni.
 
 678. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._1917_nnvmnRT_BN_Sygn.ZZK_S-14_632.jpg) — Pomiar pruskiego Sztabu Generalnego z 1874 r., wydanie 1877, druk z 1917 r. z uzupełnieniami. Egzemplarz Biblioteki Narodowej ZZK S-14 632, porównany z drugim, starszym drukiem bez daty (ZZK S-4 547).
+
+679. [Pommersches Urkundenbuch, t. 6, cz. 1 (1906), nr 3491](https://archive.org/details/kpbc.umk.pl.Pomorze_062_11_23450/page/n29) — S. 28–30: książęta Otto I, Warcisław IV i Barnim III opisują granicę z biskupstwem, Kamień, 1 V 1321 r. Odczyt ze skanu.
+
+680. [Gerhard Müller, Das Fürstentum Kammin, „Baltische Studien”, Nowa Seria, t. 31 (1929)](https://archive.org/details/rcin.org.pl.WA308_1380_P369-Bd31_BALTISCHE-STUDIEN-I_13519) — S. 162–170: granice ziem biskupa z 1321, 1342 i 1350 r. oraz położenie miejsca Sadicker. Dokument z 1342 r. znamy tylko z jego omówienia. Odczyt z tekstu cyfrowego.
+
+681. [Quandt, Zur Urgeschichte der Pomoranen, „Baltische Studien”, r. 22 (1868)](https://archive.org/details/bub_gb_f5QEAAAAQAAJ) — S. 145–146: ta sama granica, Sarne objaśnione jako Zahn. Odczyt z tekstu cyfrowego.
+
+682. [Reinhold Cramer, Geschichte der Lande Lauenburg und Bütow, t. 2, Urkundenbuch (1858), nr 35](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_023_35_246973/page/n47) — S. 38–42: ugoda o granicę spisana w Hammersteinie 23 IX 1408 r., tekst według odpisu Dregera. Odczyt ze skanu.
+
+683. [Otto Blümcke, Pommern während des nordischen siebenjährigen Krieges, „Baltische Studien”, r. 40 (1890)](https://archive.org/details/baltischestudie01pommgoog/page/n644) — S. 180–197: marsz księcia Eryka przez Pomorze w 1563 r. Liczebność według Friedeborna podana na s. 181. Odczyt ze skanu.
+
+684. [Rudel, Die Lage Pommerns vom Beginn des dreißigjährigen Krieges, „Baltische Studien”, r. 40 (1890)](https://archive.org/details/baltischestudie01pommgoog/page/n528) — S. 77–80: Schwedzi w 1627 r. według akt archiwum w Szczecinie. Odczyt ze skanu.

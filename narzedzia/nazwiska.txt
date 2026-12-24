@@ -104,12 +104,12 @@ Grossmann|Grossmann|Grossmanin
 Groth, Grothe|Groth|Grothe
 Grunewald
 Grützmacher
-Günther
+Günther !Grodzisko
 Gutzke
 Gutzmann
 Hahn
 Hartwich
-Hass, Haß|Hass|Haß
+Hass, Haß|Hass|Haß !chrzastowo:dzwony
 Heise !Bińcze
 Heller
 Hertzberg
@@ -125,7 +125,7 @@ Hoppa
 Hoppe
 Hotter
 Hüffer
-Hutt
+Hutt !Grodzisko
 Ingwer
 Jaffé
 Janke
@@ -144,7 +144,7 @@ Kleist
 Klettke
 Klutsche
 Knut, Kasper|Knut
-Koch
+Koch !Grodzisko
 Kofahl
 Koglinin, Koglin|Koglinin|Koglin
 Kohlmeier
@@ -200,7 +200,7 @@ Orthmann
 Paetz
 Pahl
 Pankenin, Panknin|Pankenin|Panknin
-Panske !Biernatka !Bińcze !Kijno !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sierpowo !Sokole !Wyczechy !Domisław !Biskupnica !Barkowo
+Panske !Biernatka !Bińcze !Kijno !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sierpowo !Sokole !Wyczechy !Domisław !Biskupnica !Barkowo !Strzeczona
 Patzwal
 Patzwald
 Pauly
@@ -308,7 +308,7 @@ Zadaw
 Zander
 Zart
 Zastrau
-Ziegenhagen
+Ziegenhagen|Ziegenhagen|Zegenhagen|Cegenhagen
 Ziesmann
 Zihm
 Zill
@@ -405,3 +405,68 @@ Gohlke
 Wrase
 Bahr !Bińcze !Krzemieniewo !Łoża !Nadziejewo !Raciniewo !Sokole !Wyczechy
 Brüchert
+Fritag
+Dornen
+Bamgardt
+Warnke
+Lenz
+Hückel
+Mausolf, Muzolff|Mausolf|Muzolff
+Hasse !Czarne
+Zubernak
+Weidelstede
+Pruszak
+Hencke
+Siewert
+Livonius
+Finck
+Kuhse
+Böhm
+Köhne von Wrancke-Deminski|Wrancke-Deminski
+Sauer
+Pegelau
+Dolcken
+Schwanz
+Pinski
+Remer
+Schöneberg
+Hahlweg, Halweg|Hahlweg|Halweg
+Hennecke
+Brack
+Mrowski
+Schindeman
+Stange
+Ringe
+Reten
+Sampolski
+Kuchenbecker
+Redmann
+Nehring
+Loeck
+Ruhnke !Raciniewo
+Gehnke
+Zahrt
+Altmann
+Goldemann
+Baumann
+Freitag
+Roth
+Szmet
+Räther
+Zöpke
+Liesack
+Holländer
+Oehring
+Zilm
+Templin
+Falck
+Melen, von|von Melen
+Rogkenbauch
+Golnik
+Rapp
+Gohr
+Dalke
+Flatog
+Drews
+Reuter
+Schewe

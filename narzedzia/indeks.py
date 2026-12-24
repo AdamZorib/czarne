@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pobieranie i sprawdzanie lokalnego indeksu 21 kronik. Python 3.10+ oraz lxml."""
+"""Pobieranie i sprawdzanie lokalnego indeksu 28 kronik. Python 3.10+ oraz lxml."""
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.request import urlopen, Request
@@ -14,14 +14,14 @@ NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Racini
 # Pozycje rozpoznane na arkuszach (Gwieździn na osobnym wycinku 2269), w pikselach podglądu 1260 x 859
 PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127),(1104,61),(432,472)]
 # nowe:start (wpisuje portal_nowe.py)
-NOWE = [('biskupnica', 'Biskupnica', 'Bischofswalde', 1037, 574), ('barkowo', 'Barkowo', 'Barkenfelde', 974, 718), ('rzeczenica', 'Rzeczenica', 'Stegers', 823, 240), ('gockowo', 'Gockowo', 'Gotzkau', 724, 355), ('drzonowo', 'Drzonowo', 'Schönau', 302, 44), ('gwda-wielka', 'Gwda Wielka', 'Groß Küdde', 208, 301), ('gwda-mala', 'Gwda Mała', 'Klein Küdde', 245, 316)]
+NOWE = [('biskupnica', 'Biskupnica', 'Bischofswalde', 1037, 574), ('barkowo', 'Barkowo', 'Barkenfelde', 974, 718), ('rzeczenica', 'Rzeczenica', 'Stegers', 823, 240), ('gockowo', 'Gockowo', 'Gotzkau', 724, 355), ('drzonowo', 'Drzonowo', 'Schönau', 302, 44), ('gwda-wielka', 'Gwda Wielka', 'Groß Küdde', 208, 301), ('gwda-mala', 'Gwda Mała', 'Klein Küdde', 245, 316), ('chrzastowo', 'Chrząstowo', 'Christfelde', 1061, 680), ('grodzisko', 'Grodzisko', 'Rittersberg', 799, 365), ('uniechow', 'Uniechów', 'Heinrichswalde', 831, 306), ('strzeczona', 'Strzeczona', 'Stretzin', 1119, 427), ('miedzyborz', 'Międzybórz', 'Wehnershof', 597, 179), ('ledyczek', 'Lędyczek', 'Landeck', 238, 665), ('cierznie', 'Cierznie', 'Peterswalde', 631, 462)]
 PLACES += [v[0] for v in NOWE]
 NAMES += [v[1] for v in NOWE]
 PINS += [v[3:] for v in NOWE]
 DE = {v[0]: v[2] for v in NOWE}
 # nowe:end
 # Epoki bez roku w kalendariach. Liczba służy tylko do ustawienia kolejności na osi czasu.
-ERAS = {'Połowa IX – połowa X w.': 850, 'X–XI wiek': 901, 'Około lub po 982': 982, 'XII – początek XIII w.': 1101, 'Wczesna epoka żelaza': -600, 'ok. 500 lat przed naszą erą': -500, 'XV wiek': 1401}
+ERAS = {'Połowa IX – połowa X w.': 850, 'X–XI wiek': 901, 'Około lub po 982': 982, 'XII – początek XIII w.': 1101, 'Wczesna epoka żelaza': -600, 'ok. 500 lat przed naszą erą': -500, 'XV wiek': 1401, 'ok. 1060': 1060}
 
 def read_page(job):
     slug, story, cache = job

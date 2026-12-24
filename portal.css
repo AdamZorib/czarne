@@ -259,5 +259,5 @@ mark{background:#f4dfae;color:inherit;border-radius:2px}
 .dalsze h3{font-size:clamp(28px,3vw,40px);margin:4px 0 6px}
 .dalsze p{margin:0;font-family:var(--reading);line-height:1.55;max-width:60ch}
 @media (max-width:580px){#mapa .sheets{width:100%}#mapa .sheets button{flex:1;padding-inline:6px;line-height:1.2}}
-.pin[data-id="gwda-wielka"] span{top:auto;bottom:24px}
-@media(max-width:580px){.pin[data-id="gwda-wielka"] span{bottom:20px}}
+.pin:is([data-id="gwda-wielka"],[data-id="gockowo"]) span{top:auto;bottom:24px}
+@media(max-width:580px){.pin:is([data-id="gwda-wielka"],[data-id="gockowo"]) span{bottom:20px}}

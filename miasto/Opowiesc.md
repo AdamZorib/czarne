@@ -710,7 +710,7 @@ Jego następcy ruszali w świat. Kowalk wyjechał do Świecia, Kaulbach do Nakł
 
 A rabin? W tysiąc osiemset czterdziestym czwartym roku ktoś z Mirosławca napisał do żydowskiej gazety, że w Hammersteinie rabina nigdy nie było. Zdenerwowała go tabela, w której miasto go miało.
 
-_Źródła 516, 514, 517, 519, 521, 506, 507, 510, 513, 515, 518, 520, 522._
+_Źródła 516, 514, 517, 519, 521, 506, 507, 510, 513, 515, 518, 520, 522, 693._
 
 ### 38. Burmistrz miasteczka Roma (1867–1921)
 

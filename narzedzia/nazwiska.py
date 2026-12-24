@@ -19,6 +19,16 @@ def sentences(text):
         else: out.append(part)
     return out
 
+# Zdanie wyjęte z rozdziału nie może zaczynać się od „Rok później”, bo nie wiadomo, później od czego
+RELATIVE = re.compile(r'(?:(?:\w+ )?\w+ (?:lata|lat|miesiące|miesięcy|dni|tygodnie|tygodni) (?:później|wcześniej)|(?:Rok|Miesiąc|Tydzień|Pół wieku) (?:później|wcześniej|po)\b|W tym samym|Tego samego|W następnym|Wtedy\b|Potem\b)')
+
+def pick(text, rx):
+    parts = sentences(text)
+    hits = [i for i, s in enumerate(parts) if rx.search(s)]
+    if not hits: return parts[0]
+    i = next((i for i in hits if not RELATIVE.match(parts[i])), hits[0])
+    return parts[i - 1] + ' ' + parts[i] if i and RELATIVE.match(parts[i]) else parts[i]
+
 def cut(s, m, limit=190):
     if len(s) <= limit: return s
     a = max(0, m.start() - 90)
@@ -62,7 +72,7 @@ def main():
             if chapters:
                 # Najpierw rozdział, w którym nazwisko pada najczęściej
                 best = max(chapters, key=lambda h: (h[4], ))
-                part = next(s for s in sentences(best[3]) if rx.search(s)) if rx.search(best[3]) else sentences(best[3])[0]
+                part = pick(best[3], rx)
                 quote_ = cut(part, rx.search(part) or re.match('', part))
             else:
                 best = hits[0]; quote_ = best[2].rstrip('.') + '. ' + best[3]

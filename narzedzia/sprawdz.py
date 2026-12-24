@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kontrola plików portalu. Opcjonalnie sprawdza kotwice w 84 kopiach i 2 lokalnych stronach."""
+"""Kontrola plików portalu. Opcjonalnie sprawdza kotwice w 88 kopiach i 2 lokalnych stronach."""
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from collections import Counter

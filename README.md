@@ -63,7 +63,7 @@ Dokumenty są reprodukcjami wydań z 1921 i 1935 roku. Nazwy plików odnoszą si
 
 `zadania.html` to zadania dla szkół. Odpowiedzi opierają się na skanach pokazanych na stronie, w plikach `assets/zadanie-*.webp`.
 
-`porownania.html` jest pisana ręcznie. Po zmianie liczby lub daty w kronice trzeba ją poprawić także tutaj. Tak samo ręcznie powstaje `bitwa.html`, strona o kwietniu 1627 roku, `luty-1945.html`, przejście frontu przez gminę, `jency.html`, jeńcy Stalagu II B pracujący we wsiach, `trasa.html`, wycieczka z Gwieździna do Bińcza z mapą z danych OpenStreetMap, `kasztelania.html`, cztery grody nad jeziorami i kasztelanowie ze Szczytna, `okolica-1800.html`, mapa Schroettera z lat 1796–1802 na dzisiejszym zdjęciu, `cztery-mapy.html`, jeden kadr na mapach z 1800, 1874 i lat trzydziestych oraz na dzisiejszym zdjęciu, `rok-1986.html`, mapa z końca PRL i studnie głębinowe, `gazety.html`, trzydzieści wiadomości prasowych z lat 1965–2010, `wtedy-i-dzis.html`, porównanie mapy ze zdjęciem lotniczym i rzeźbą terenu, `pradzieje.html`, stanowiska archeologiczne i dawne groby, `zwyczaje.html`, święta i zwyczaje w ciągu roku, `dzwony.html`, napisy i losy dzwonów z całej okolicy, `rocznice.html`, okrągłe rocznice w 2027 roku, `ludzie.html`, krótkie portrety mieszkańców, `slownik.html`, wyjaśnienia miar i urzędów z przelicznikiem na hektary, `przodkowie.html`, przewodnik po nazwach, urzędach, księgach i cmentarzach, i `co-zobaczyc.html`, przewodnik po miejscach. Każda ma źródła na końcu. Wszystkie te strony i `nazwiska.html` korzystają z `podstrony.css` i `podstrony.js`.
+`porownania.html` jest pisana ręcznie. Po zmianie liczby lub daty w kronice trzeba ją poprawić także tutaj. Tak samo ręcznie powstaje `bitwa.html`, strona o kwietniu 1627 roku, `luty-1945.html`, przejście frontu przez gminę i sąsiednie wsie, `po-potopie.html`, gospodarze w 24 wsiach w spisie z 1664 roku, `jency.html`, jeńcy Stalagu II B pracujący we wsiach, `trasa.html`, wycieczka z Gwieździna do Bińcza z mapą z danych OpenStreetMap, `kasztelania.html`, cztery grody nad jeziorami i kasztelanowie ze Szczytna, `okolica-1800.html`, mapa Schroettera z lat 1796–1802 na dzisiejszym zdjęciu, `cztery-mapy.html`, jeden kadr na mapach z 1800, 1874 i lat trzydziestych oraz na dzisiejszym zdjęciu, `rok-1986.html`, mapa z końca PRL i studnie głębinowe, `gazety.html`, trzydzieści wiadomości prasowych z lat 1965–2010, `wtedy-i-dzis.html`, porównanie mapy ze zdjęciem lotniczym i rzeźbą terenu, `pradzieje.html`, stanowiska archeologiczne i dawne groby, `zwyczaje.html`, święta i zwyczaje w ciągu roku, `dzwony.html`, napisy i losy dzwonów z całej okolicy, `rocznice.html`, okrągłe rocznice w 2027 roku, `ludzie.html`, krótkie portrety mieszkańców, `slownik.html`, wyjaśnienia miar i urzędów z przelicznikiem na hektary, `przodkowie.html`, przewodnik po nazwach, urzędach, księgach i cmentarzach, i `co-zobaczyc.html`, przewodnik po miejscach. Każda ma źródła na końcu. Wszystkie te strony i `nazwiska.html` korzystają z `podstrony.css` i `podstrony.js`.
 
 Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny rok w słowniku ERAS w `narzedzia/indeks.py`.
 
@@ -78,16 +78,16 @@ Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny
 
 ## Zawartość po dodaniu Czarnego
 
-Indeks z 24 grudnia 2026 r. obejmuje 28 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 11446 pozycji, a w kalendarium jest 3268 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 24 grudnia 2026 r. obejmuje 28 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 11836 pozycji, a w kalendarium są 3362 daty, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
-| Miejscowości | 43 |
-| Części kronik | 2103 |
-| Rozdziały opowieści | 841 |
-| Indeksy osób | 1332 |
-| Dokumenty i ilustracje | 1154 |
-| Bibliografie | 5973 |
+| Miejscowości | 45 |
+| Części kronik | 2201 |
+| Rozdziały opowieści | 877 |
+| Indeksy osób | 1382 |
+| Dokumenty i ilustracje | 1191 |
+| Bibliografie | 6140 |
 
 ## Odświeżanie po zmianach w kronikach
 
@@ -100,7 +100,7 @@ python3 -B narzedzia/sprawdz.py
 
 `indeks.py` zapisuje dwa pliki. `indeks-start.js` ma same tytuły i kalendarium, wczytuje się razem ze stroną. Pełny `indeks.js` z tekstami przeglądarka pobiera dopiero przy pierwszym szukaniu. Oba muszą pochodzić z jednego uruchomienia, pilnuje tego `sprawdz.py`.
 
-Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 84 stron, dodaje dwie lokalne strony z katalogu `miasto` i odbudowuje `indeks.js`, drugie odświeża skorowidz nazwisk, a trzecie sprawdza gotowy zestaw.
+Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 88 stron, dodaje dwie lokalne strony z katalogu `miasto` i odbudowuje `indeks.js`, drugie odświeża skorowidz nazwisk, a trzecie sprawdza gotowy zestaw.
 
 ```sh
 python3 -B narzedzia/indeks.py

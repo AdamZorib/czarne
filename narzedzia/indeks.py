@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pobieranie i sprawdzanie lokalnego indeksu 31 kronik. Python 3.10+ oraz lxml."""
+"""Pobieranie i sprawdzanie lokalnego indeksu 41 kronik. Python 3.10+ oraz lxml."""
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from urllib.request import urlopen, Request
@@ -14,14 +14,14 @@ NAMES = 'Biernatka Bińcze Domisław Kijno Krzemieniewo Łoża Nadziejewo Racini
 # Pozycje rozpoznane na arkuszach (Gwieździn na osobnym wycinku 2269), w pikselach podglądu 1260 x 859
 PINS = [(945,253),(1160,415),(599,483),(266,481),(469,786),(794,49),(449,138),(744,199),(327,581),(309,366),(623,107),(112,127),(1104,61),(432,472)]
 # nowe:start (wpisuje portal_nowe.py)
-NOWE = [('biskupnica', 'Biskupnica', 'Bischofswalde', 900, 701), ('barkowo', 'Barkowo', 'Barkenfelde', 713, 315), ('rzeczenica', 'Rzeczenica', 'Stegers', 714, 411), ('gockowo', 'Gockowo', 'Gotzkau', 628, 511), ('drzonowo', 'Drzonowo', 'Schönau', 262, 241), ('gwda-wielka', 'Gwda Wielka', 'Groß Küdde', 181, 464), ('gwda-mala', 'Gwda Mała', 'Klein Küdde', 212, 477), ('chrzastowo', 'Chrząstowo', 'Christfelde', 835, 262), ('grodzisko', 'Grodzisko', 'Rittersberg', 693, 520), ('uniechow', 'Uniechów', 'Heinrichswalde', 562, 391), ('strzeczona', 'Strzeczona', 'Stretzin', 805, 493), ('miedzyborz', 'Międzybórz', 'Wehnershof', 518, 358), ('ledyczek', 'Lędyczek', 'Landeck', 61, 695), ('cierznie', 'Cierznie', 'Peterswalde', 393, 523), ('pienieznica', 'Pieniężnica', 'Penkuhl', 454, 121), ('brensk', 'Breńsk', 'Brenzig', 584, 486), ('brzezie', 'Brzezie', 'Eickfier', 391, 183)]
+NOWE = [('biskupnica', 'Biskupnica', 'Bischofswalde', 865, 701), ('barkowo', 'Barkowo', 'Barkenfelde', 867, 315), ('rzeczenica', 'Rzeczenica', 'Stegers', 680, 411), ('gockowo', 'Gockowo', 'Gotzkau', 594, 511), ('drzonowo', 'Drzonowo', 'Schönau', 228, 241), ('gwda-wielka', 'Gwda Wielka', 'Groß Küdde', 146, 464), ('gwda-mala', 'Gwda Mała', 'Klein Küdde', 178, 477), ('chrzastowo', 'Chrząstowo', 'Christfelde', 989, 262), ('grodzisko', 'Grodzisko', 'Rittersberg', 659, 520), ('uniechow', 'Uniechów', 'Heinrichswalde', 716, 391), ('strzeczona', 'Strzeczona', 'Stretzin', 959, 493), ('miedzyborz', 'Międzybórz', 'Wehnershof', 484, 358), ('ledyczek', 'Lędyczek', 'Landeck', 215, 695), ('cierznie', 'Cierznie', 'Peterswalde', 547, 523), ('pienieznica', 'Pieniężnica', 'Penkuhl', 420, 121), ('brensk', 'Breńsk', 'Brenzig', 550, 486), ('brzezie', 'Brzezie', 'Eickfier', 356, 183), ('krepsk', 'Krępsk', 'Kramsk', 873, 573), ('prusinowo', 'Prusinowo', 'Prützenwalde', 488, 709), ('rozwory', 'Rozwory', 'Rosenfelde', 606, 630), ('stolczno', 'Stołczno', 'Stolzenfelde', 933, 547), ('polnica', 'Polnica', 'Pollnitz', 1175, 430), ('slupia', 'Słupia', 'Steinborn', 524, 500), ('wierzchowo', 'Wierzchowo', 'Firchau', 1011, 377), ('debnica', 'Dębnica', 'Damnitz', 803, 210), ('stare-gronowo', 'Stare Gronowo', 'Grunau', 878, 758), ('mosiny', 'Mosiny', 'Mossin', 722, 439)]
 PLACES += [v[0] for v in NOWE]
 NAMES += [v[1] for v in NOWE]
 PINS += [v[3:] for v in NOWE]
 DE = {v[0]: v[2] for v in NOWE}
 # nowe:end
 # Epoki bez roku w kalendariach. Liczba służy tylko do ustawienia kolejności na osi czasu.
-ERAS = {'Połowa IX – połowa X w.': 850, 'X–XI wiek': 901, 'Około lub po 982': 982, 'XII – początek XIII w.': 1101, 'Wczesna epoka żelaza': -600, 'ok. 500 lat przed naszą erą': -500, 'XV wiek': 1401, 'ok. 1060': 1060}
+ERAS = {'Połowa IX – połowa X w.': 850, 'X–XI wiek': 901, 'Około lub po 982': 982, 'XII – początek XIII w.': 1101, 'Wczesna epoka żelaza': -600, 'ok. 500 lat przed naszą erą': -500, 'XV wiek': 1401, 'ok. 1060': 1060, '1080': 1080}
 
 def read_page(job):
     slug, story, cache = job

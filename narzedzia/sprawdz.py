@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Kontrola plików portalu. Opcjonalnie sprawdza kotwice w 60 kopiach i 2 lokalnych stronach."""
+"""Kontrola plików portalu. Opcjonalnie sprawdza kotwice w 80 kopiach i 2 lokalnych stronach."""
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 from collections import Counter
@@ -51,7 +51,7 @@ def verify(cache=None):
         check(record not in seen, f'powtórzona zakładka {record}')
         seen.add(record)
         anchor(i, tag=='o' or (tag=='p' and PLACES[i] in ('czarne','gwiezdzin')), key)
-    files = ['.nojekyll', 'assets/gwiezdzin-2269.webp', 'assets/sasiedzi.webp', 'assets/sasiedzi-male.webp', 'assets/debrzno.webp', 'assets/debrzno-male.webp', 'assets/arkusze.webp', 'assets/udostepnij.jpg']
+    files = ['.nojekyll', 'assets/gwiezdzin-2269.webp', 'assets/sasiedzi.webp', 'assets/sasiedzi-male.webp', 'assets/debrzno.webp', 'assets/debrzno-male.webp', 'assets/czluchow.webp', 'assets/czluchow-male.webp', 'assets/arkusze.webp', 'assets/udostepnij.jpg']
     css = (ROOT / 'portal.css').read_text(encoding='utf-8')
     files.extend(re.findall(r'url\((assets/[^)]+)\)', css))
     links = set(page.xpath('//a/@href'))

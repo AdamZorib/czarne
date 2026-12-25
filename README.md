@@ -1,6 +1,6 @@
 # Ziemia Czarne
 
-Niezależny portal historyczny Adama Birosza. Łączy 69 kronik: 12 miejscowości z gminy Czarne oraz 57 z sąsiednich gmin. Wyczechy i Łoża mają osobne kroniki, choć należą do jednego sołectwa. Wykaz można sprawdzić [na stronie gminy](https://czarne.pl/solectwa.html).
+Niezależny portal historyczny Adama Birosza. Łączy 70 kronik: 12 miejscowości z gminy Czarne oraz 58 z sąsiednich gmin. Wyczechy i Łoża mają osobne kroniki, choć należą do jednego sołectwa. Wykaz można sprawdzić [na stronie gminy](https://czarne.pl/solectwa.html).
 
 ## Czarne i Hammerstein
 
@@ -82,16 +82,16 @@ Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny
 
 ## Zawartość po dodaniu Czarnego
 
-Indeks z 25 grudnia 2026 r. obejmuje 138 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 16822 pozycji, a w kalendarium jest 4288 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 25 grudnia 2026 r. obejmuje 140 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 17052 pozycji, a w kalendarium jest 4335 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
-| Miejscowości | 69 |
-| Części kronik | 3502 |
-| Rozdziały opowieści | 1276 |
-| Indeksy osób | 1983 |
-| Dokumenty i ilustracje | 1569 |
-| Bibliografie | 8423 |
+| Miejscowości | 70 |
+| Części kronik | 3570 |
+| Rozdziały opowieści | 1292 |
+| Indeksy osób | 2021 |
+| Dokumenty i ilustracje | 1583 |
+| Bibliografie | 8516 |
 
 ## Odświeżanie po zmianach w kronikach
 
@@ -104,7 +104,7 @@ python3 -B narzedzia/sprawdz.py
 
 `indeks.py` zapisuje dwa pliki. `indeks-start.js` ma same tytuły i kalendarium, wczytuje się razem ze stroną. Pełny `indeks.js` z tekstami przeglądarka pobiera dopiero przy pierwszym szukaniu. Oba muszą pochodzić z jednego uruchomienia, pilnuje tego `sprawdz.py`.
 
-Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 136 stron, dodaje dwie lokalne strony z katalogu `miasto` i odbudowuje `indeks.js`, drugie odświeża skorowidz nazwisk, a trzecie sprawdza gotowy zestaw.
+Po opublikowaniu zmian w kronikach uruchom poniższe polecenia. Pierwsze pobiera aktualne wersje 138 stron, dodaje dwie lokalne strony z katalogu `miasto` i odbudowuje `indeks.js`, drugie odświeża skorowidz nazwisk, a trzecie sprawdza gotowy zestaw.
 
 ```sh
 python3 -B narzedzia/indeks.py

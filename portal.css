@@ -263,7 +263,7 @@ mark{background:#f4dfae;color:inherit;border-radius:2px}
 .pin[data-id="brensk"] span{top:4px;right:23px}
 .pin[data-id="dabrowa"] span{translate:-16px 0}
 .pin[data-id="gockowo"] span{right:8px}
-.pin:is([data-id="lekinia"],[data-id="rudniki"]) span{top:4px;right:23px}
+.pin:is([data-id="lekinia"],[data-id="rudniki"],[data-id="brzezno-szlacheckie"]) span{top:4px;right:23px}
 .pin:is([data-id="grodzisko"],[data-id="konarzyny"],[data-id="zychce"]) span{top:4px;left:23px}
 @media(max-width:580px){.pin:is([data-id="gwda-wielka"],[data-id="polnica"],[data-id="nowa-wies"],[data-id="dabrowa"],[data-id="pakotulsko"],[data-id="pienieznica"]) span{bottom:20px}}
 

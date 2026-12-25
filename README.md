@@ -82,7 +82,7 @@ Daty bez roku, na przykład „Wczesna epoka żelaza”, mają przypisany umowny
 
 ## Zawartość po dodaniu Czarnego
 
-Indeks z 25 grudnia 2026 r. obejmuje 142 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 17315 pozycji, a w kalendarium jest 4389 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
+Indeks z 25 grudnia 2026 r. obejmuje 142 stron, po dwie dla każdej miejscowości. W portalu można wyszukać 17317 pozycji, a w kalendarium jest 4389 dat, od wczesnej epoki żelaza do 2026 roku. Poszczególne osoby, dokumenty i wydarzenia mogą występować w kilku kronikach.
 
 | Rodzaj | Liczba wpisów |
 | --- | ---: |
@@ -91,7 +91,7 @@ Indeks z 25 grudnia 2026 r. obejmuje 142 stron, po dwie dla każdej miejscowośc
 | Rozdziały opowieści | 1315 |
 | Indeksy osób | 2067 |
 | Dokumenty i ilustracje | 1597 |
-| Bibliografie | 8619 |
+| Bibliografie | 8621 |
 
 ## Odświeżanie po zmianach w kronikach
 

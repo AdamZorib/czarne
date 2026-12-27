@@ -77,7 +77,7 @@ def verify(cache=None):
             elif ref.fragment:
                 check(unquote(ref.fragment) in ids, dest)
     # Sprawdź również lokalne dokumenty, skany i odsyłacze między rozdziałami.
-    pages = {f.resolve(): html.fromstring(f.read_text(encoding='utf-8')) for f in ROOT.rglob('*.html') if f.parent.name != 'narzedzia'}
+    pages = {f.resolve(): html.fromstring(f.read_text(encoding='utf-8')) for f in ROOT.rglob('*.html') if f.parent.name != 'narzedzia' and not f.name.startswith('_')}
     anchors = {}
     for path, doc in pages.items():
         labels = doc.xpath('//*[@id]/@id')

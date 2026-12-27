@@ -141,3 +141,6 @@
 .dzn{margin:0 0 6px}.dzial{padding-top:34px;scroll-margin-top:70px}.dzial .dzt{font-size:clamp(27px,2.3vw,35px);margin:0}.dzial .dzl{color:#5b5f52;margin:7px 0 18px}
 .ways h4{font-family:var(--display);line-height:1.08;font-weight:700;letter-spacing:-.03em;text-wrap:balance;font-size:clamp(23px,1.9vw,30px);margin:9px 0 10px}
 @media(max-width:680px){.dzial{padding-top:26px}.ways h4{font-size:24px}}
+
+/* odnosniki z kronik do wiersza wsi */
+[id^="w-"]{scroll-margin-top:7rem}tr[id^="w-"]:target>*,a[id^="w-"]:target{background:#f3e8cd}

@@ -35,10 +35,14 @@ All `.csv` files: UTF-8 with BOM, separator `;`, first row = column names in Pol
 * Opracowanie wtórne: secondary literature
 * Tekst cyfrowy, Strona internetowa: born-digital text, web page
 
+## Licence
+
+The files in this folder are available under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You may copy, change and publish them, also commercially, if you name the author, link to this page and say what you changed. Credit line: Adam Birosz, *Ziemia Czarne*, <https://adamzorib.github.io/czarne/>, CC BY 4.0. The licence covers our own work: the selection, the notes and the Polish texts. It does not cover quotations, the German catalogue descriptions behind `listy.csv`, or the photographs and scans on the website.
+
 ## How to cite
 
 Adam Birosz, *Ziemia Czarne. Kroniki 76 miejscowości*, file name, <https://adamzorib.github.io/czarne/dane/…>, date of access.
 
 ## Deutsch, kurz
 
-Daten zur Geschichte von 76 Orten im und um den früheren Kreis Schlochau. CSV, UTF-8, Trennzeichen Semikolon, Überschriften und Texte polnisch. Jede Zeile verweist auf die Chronik, die Chronik auf die Quelle. Mit Hilfe von KI geschrieben, nicht begutachtet. Bitte vor der Verwendung an der Quelle prüfen.
+Daten zur Geschichte von 76 Orten im und um den früheren Kreis Schlochau. CSV, UTF-8, Trennzeichen Semikolon, Überschriften und Texte polnisch. Jede Zeile verweist auf die Chronik, die Chronik auf die Quelle. Mit Hilfe von KI geschrieben, nicht begutachtet. Bitte vor der Verwendung an der Quelle prüfen. Lizenz: CC BY 4.0, bitte Adam Birosz, Ziemia Czarne, mit Link nennen.

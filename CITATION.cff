@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Please cite the chronicle or data file you used and check statements against the linked source."
+title: "Ziemia Czarne. Kroniki 76 miejscowości"
+type: dataset
+authors:
+  - family-names: Birosz
+    given-names: Adam
+url: "https://adamzorib.github.io/czarne/"
+repository-code: "https://github.com/AdamZorib/czarne"
+abstract: "Local chronicles, source notes, regesta and data on 76 places in and around the former Kreis Schlochau (West Prussia, today Poland). Texts in Polish, written with the help of AI, not peer reviewed."
+keywords:
+  - Kreis Schlochau
+  - Człuchów
+  - Czarne
+  - Hammerstein
+  - West Prussia
+  - local history
+version: "2026-12-27"
+date-released: 2026-12-27

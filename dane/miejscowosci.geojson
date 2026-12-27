@@ -1,0 +1,1688 @@
+{
+ "type": "FeatureCollection",
+ "name": "Ziemia Czarne: 76 miejscowości",
+ "features": [
+  {
+   "type": "Feature",
+   "id": "biernatka",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1022,
+     53.67
+    ]
+   },
+   "properties": {
+    "id": "biernatka",
+    "nazwa": "Biernatka",
+    "nazwa_przed_1945": "Bärenhütte (majątek), Bärenwalderhütte (kolonia)",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Glashütte Bärenwalde",
+    "rok_zapisu": 1863,
+    "kronika": "https://adamzorib.github.io/biernatka/",
+    "wikidata": "Q369734",
+    "simc": "0742470"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bincze",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1447,
+     53.6489
+    ]
+   },
+   "properties": {
+    "id": "bincze",
+    "nazwa": "Bińcze",
+    "nazwa_przed_1945": "Bärenwalde",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Byntsche",
+    "rok_zapisu": 1376,
+    "kronika": "https://adamzorib.github.io/bincze/",
+    "wikidata": "Q2371717",
+    "simc": "0742486",
+    "geonames": "3103318"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "domislaw",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0353,
+     53.6431
+    ]
+   },
+   "properties": {
+    "id": "domislaw",
+    "nazwa": "Domisław",
+    "nazwa_przed_1945": "Domslaff",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Domeslaw",
+    "rok_zapisu": 1400,
+    "kronika": "https://adamzorib.github.io/domislaw/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kijno",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.9717,
+     53.6433
+    ]
+   },
+   "properties": {
+    "id": "kijno",
+    "nazwa": "Kijno",
+    "nazwa_przed_1945": "Marienhof",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Marienhof",
+    "rok_zapisu": 1861,
+    "kronika": "https://adamzorib.github.io/kijno/",
+    "wikidata": "Q6406171",
+    "simc": "0742517"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "krzemieniewo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0153,
+     53.6067
+    ]
+   },
+   "properties": {
+    "id": "krzemieniewo",
+    "nazwa": "Krzemieniewo",
+    "nazwa_przed_1945": "Krummensee",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Crummensee",
+    "rok_zapisu": 1354,
+    "kronika": "https://adamzorib.github.io/krzemieniewo/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "loza",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0725,
+     53.6917
+    ]
+   },
+   "properties": {
+    "id": "loza",
+    "nazwa": "Łoża",
+    "nazwa_przed_1945": "Loosen",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Bircholcze",
+    "rok_zapisu": 1360,
+    "kronika": "https://adamzorib.github.io/loza/",
+    "wikidata": "Q2841488",
+    "simc": "0742581",
+    "geonames": "3093054"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "nadziejewo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0044,
+     53.6839
+    ]
+   },
+   "properties": {
+    "id": "nadziejewo",
+    "nazwa": "Nadziejewo",
+    "nazwa_przed_1945": "Hansfelde",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Hannusfelde",
+    "rok_zapisu": 1374,
+    "kronika": "https://adamzorib.github.io/nadziejewo/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "raciniewo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0614,
+     53.6747
+    ]
+   },
+   "properties": {
+    "id": "raciniewo",
+    "nazwa": "Raciniewo",
+    "nazwa_przed_1945": "Ruthenberg",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Rutenberge",
+    "rok_zapisu": 1397,
+    "kronika": "https://adamzorib.github.io/raciniewo/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sierpowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.9811,
+     53.6311
+    ]
+   },
+   "properties": {
+    "id": "sierpowo",
+    "nazwa": "Sierpowo",
+    "nazwa_przed_1945": "Breitenfelde",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Breitenfelde",
+    "rok_zapisu": 1352,
+    "kronika": "https://adamzorib.github.io/sierpowo/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sokole",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.9764,
+     53.6564
+    ]
+   },
+   "properties": {
+    "id": "sokole",
+    "nazwa": "Sokole",
+    "nazwa_przed_1945": "Falkenwalde",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Valkenwalde",
+    "rok_zapisu": 1363,
+    "kronika": "https://adamzorib.github.io/sokole/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wyczechy",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0428,
+     53.6883
+    ]
+   },
+   "properties": {
+    "id": "wyczechy",
+    "nazwa": "Wyczechy",
+    "nazwa_przed_1945": "Geglenfelde",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Geylenfelde",
+    "rok_zapisu": 1360,
+    "kronika": "https://adamzorib.github.io/wyczechy/",
+    "wikidata": "Q2595604",
+    "simc": "1005198",
+    "geonames": "3081271"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "czarne",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.9403,
+     53.6836
+    ]
+   },
+   "properties": {
+    "id": "czarne",
+    "nazwa": "Czarne",
+    "nazwa_przed_1945": "Hammerstein",
+    "gmina": "Czarne",
+    "najstarszy_zapis": "Hamersteyn",
+    "rok_zapisu": 1388,
+    "kronika": "https://adamzorib.github.io/czarne/miasto/",
+    "wikidata": "Q1015157",
+    "simc": "0977309",
+    "geonames": "3101161"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "olszanowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1333,
+     53.6917
+    ]
+   },
+   "properties": {
+    "id": "olszanowo",
+    "nazwa": "Olszanowo",
+    "nazwa_przed_1945": "Elsenau",
+    "gmina": "Rzeczenica",
+    "najstarszy_zapis": "Elßenow",
+    "rok_zapisu": 1376,
+    "kronika": "https://adamzorib.github.io/olszanowo/",
+    "wikidata": "Q7088624",
+    "simc": "0750132",
+    "geonames": "12909101"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gwiezdzin",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1928,
+     53.7364
+    ]
+   },
+   "properties": {
+    "id": "gwiezdzin",
+    "nazwa": "Gwieździn",
+    "nazwa_przed_1945": "Förstenau",
+    "gmina": "Rzeczenica",
+    "najstarszy_zapis": "Vurstenow",
+    "rok_zapisu": 1376,
+    "kronika": "https://adamzorib.github.io/gwiezdzin/",
+    "wikidata": "Q1853009",
+    "simc": "0750072",
+    "geonames": "3098070"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "biskupnica",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2212,
+     53.6591
+    ]
+   },
+   "properties": {
+    "id": "biskupnica",
+    "nazwa": "Biskupnica",
+    "nazwa_przed_1945": "Bischofswalde",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Gambarzow",
+    "rok_zapisu": 1344,
+    "kronika": "https://adamzorib.github.io/biskupnica/",
+    "wikidata": "Q2558732",
+    "simc": "0742724",
+    "geonames": "3103276"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "barkowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1898,
+     53.6163
+    ]
+   },
+   "properties": {
+    "id": "barkowo",
+    "nazwa": "Barkowo",
+    "nazwa_przed_1945": "Barkenfelde",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Barkenfelde",
+    "rok_zapisu": 1347,
+    "kronika": "https://adamzorib.github.io/barkowo/",
+    "wikidata": "Q4861107",
+    "simc": "0742693",
+    "geonames": "3103829"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "rzeczenica",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1138,
+     53.7583
+    ]
+   },
+   "properties": {
+    "id": "rzeczenica",
+    "nazwa": "Rzeczenica",
+    "nazwa_przed_1945": "Stegers",
+    "gmina": "Rzeczenica",
+    "najstarszy_zapis": "Mergenow",
+    "rok_zapisu": 1376,
+    "kronika": "https://adamzorib.github.io/rzeczenica/",
+    "wikidata": "Q2003496",
+    "simc": "0750184",
+    "geonames": "3086469"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gockowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.064,
+     53.7242
+    ]
+   },
+   "properties": {
+    "id": "gockowo",
+    "nazwa": "Gockowo",
+    "nazwa_przed_1945": "Gotzkau",
+    "gmina": "Rzeczenica",
+    "najstarszy_zapis": "Gotzkow",
+    "rok_zapisu": 1367,
+    "kronika": "https://adamzorib.github.io/gockowo/",
+    "wikidata": "Q5575643",
+    "simc": "0750050",
+    "geonames": "3099101"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "drzonowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.8519,
+     53.8166
+    ]
+   },
+   "properties": {
+    "id": "drzonowo",
+    "nazwa": "Drzonowo",
+    "nazwa_przed_1945": "Schönau",
+    "gmina": "Biały Bór",
+    "najstarszy_zapis": "Schonaw",
+    "rok_zapisu": 1378,
+    "kronika": "https://adamzorib.github.io/drzonowo/",
+    "wikidata": "Q22807850"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gwda-wielka",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.8048,
+     53.7403
+    ]
+   },
+   "properties": {
+    "id": "gwda-wielka",
+    "nazwa": "Gwda Wielka",
+    "nazwa_przed_1945": "Groß Küdde",
+    "gmina": "Szczecinek",
+    "najstarszy_zapis": "Grossen Kuddou",
+    "rok_zapisu": 1628,
+    "kronika": "https://adamzorib.github.io/gwda-wielka/",
+    "wikidata": "Q5623384",
+    "simc": "0312194",
+    "geonames": "3098074"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gwda-mala",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.8231,
+     53.7357
+    ]
+   },
+   "properties": {
+    "id": "gwda-mala",
+    "nazwa": "Gwda Mała",
+    "nazwa_przed_1945": "Klein Küdde",
+    "gmina": "Szczecinek",
+    "najstarszy_zapis": "Lutken Kuddou",
+    "rok_zapisu": 1628,
+    "kronika": "https://adamzorib.github.io/gwda-mala/",
+    "wikidata": "Q5623382",
+    "simc": "0312188",
+    "geonames": "3098075"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "chrzastowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2332,
+     53.6275
+    ]
+   },
+   "properties": {
+    "id": "chrzastowo",
+    "nazwa": "Chrząstowo",
+    "nazwa_przed_1945": "Christfelde",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Cristfelde",
+    "rok_zapisu": 1350,
+    "kronika": "https://adamzorib.github.io/chrzastowo/",
+    "wikidata": "Q5115060",
+    "simc": "0742776"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "grodzisko",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1018,
+     53.7211
+    ]
+   },
+   "properties": {
+    "id": "grodzisko",
+    "nazwa": "Grodzisko",
+    "nazwa_przed_1945": "Rittersberg",
+    "gmina": "Rzeczenica",
+    "najstarszy_zapis": "circa Grodzisko",
+    "rok_zapisu": 1521,
+    "kronika": "https://adamzorib.github.io/grodzisko/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "uniechow",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1357,
+     53.6001
+    ]
+   },
+   "properties": {
+    "id": "uniechow",
+    "nazwa": "Uniechów",
+    "nazwa_przed_1945": "Heinrichswalde",
+    "gmina": "Debrzno",
+    "najstarszy_zapis": "Heynrichswalde",
+    "rok_zapisu": 1350,
+    "kronika": "https://adamzorib.github.io/uniechow/",
+    "wikidata": "Q748073",
+    "simc": "0743882",
+    "geonames": "3082805"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "strzeczona",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2226,
+     53.5785
+    ]
+   },
+   "properties": {
+    "id": "strzeczona",
+    "nazwa": "Strzeczona",
+    "nazwa_przed_1945": "Stretzin",
+    "gmina": "Debrzno",
+    "najstarszy_zapis": "Tstrezcino",
+    "rok_zapisu": 1340,
+    "kronika": "https://adamzorib.github.io/strzeczona/",
+    "wikidata": "Q9347085",
+    "simc": "0743860",
+    "geonames": "3084442"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "miedzyborz",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0003,
+     53.7765
+    ]
+   },
+   "properties": {
+    "id": "miedzyborz",
+    "nazwa": "Międzybórz",
+    "nazwa_przed_1945": "Wehnershof",
+    "gmina": "Rzeczenica",
+    "najstarszy_zapis": "Wernershoffen",
+    "rok_zapisu": 1664,
+    "kronika": "https://adamzorib.github.io/miedzyborz/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "ledyczek",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.9569,
+     53.5358
+    ]
+   },
+   "properties": {
+    "id": "ledyczek",
+    "nazwa": "Lędyczek",
+    "nazwa_przed_1945": "Landeck",
+    "gmina": "Okonek",
+    "najstarszy_zapis": "Landecke",
+    "rok_zapisu": 1378,
+    "kronika": "https://adamzorib.github.io/ledyczek/",
+    "wikidata": "Q841820",
+    "simc": "0528497",
+    "geonames": "3093712"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "cierznie",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0753,
+     53.5722
+    ]
+   },
+   "properties": {
+    "id": "cierznie",
+    "nazwa": "Cierznie",
+    "nazwa_przed_1945": "Peterswalde",
+    "gmina": "Debrzno",
+    "najstarszy_zapis": "Petirswald",
+    "rok_zapisu": 1351,
+    "kronika": "https://adamzorib.github.io/cierznie/",
+    "wikidata": "Q2238194",
+    "simc": "0743617",
+    "geonames": "3101354"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pienieznica",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.9633,
+     53.8578
+    ]
+   },
+   "properties": {
+    "id": "pienieznica",
+    "nazwa": "Pieniężnica",
+    "nazwa_przed_1945": "Penkuhl",
+    "gmina": "Rzeczenica",
+    "najstarszy_zapis": "Pennikul",
+    "rok_zapisu": 1590,
+    "kronika": "https://adamzorib.github.io/pienieznica/",
+    "wikidata": "Q7191680",
+    "simc": "0750161",
+    "geonames": "3089108"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "brensk",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0386,
+     53.7328
+    ]
+   },
+   "properties": {
+    "id": "brensk",
+    "nazwa": "Breńsk",
+    "nazwa_przed_1945": "Brenzig",
+    "gmina": "Rzeczenica",
+    "najstarszy_zapis": "Brentzig",
+    "rok_zapisu": 1758,
+    "kronika": "https://adamzorib.github.io/brensk/",
+    "wikidata": "Q4962877",
+    "simc": "0750020",
+    "geonames": "3102649"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "brzezie",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.9264,
+     53.8364
+    ]
+   },
+   "properties": {
+    "id": "brzezie",
+    "nazwa": "Brzezie",
+    "nazwa_przed_1945": "Eickfier",
+    "gmina": "Rzeczenica",
+    "najstarszy_zapis": "Brieskakus",
+    "rok_zapisu": 1590,
+    "kronika": "https://adamzorib.github.io/brzezie/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "krepsk",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2256,
+     53.7028
+    ]
+   },
+   "properties": {
+    "id": "krepsk",
+    "nazwa": "Krępsk",
+    "nazwa_przed_1945": "Kramsk",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Crampczk",
+    "rok_zapisu": 1344,
+    "kronika": "https://adamzorib.github.io/krepsk/",
+    "wikidata": "Q2453519",
+    "simc": "0743008",
+    "geonames": "3094707"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "prusinowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0542,
+     53.5328
+    ]
+   },
+   "properties": {
+    "id": "prusinowo",
+    "nazwa": "Prusinowo",
+    "nazwa_przed_1945": "Prützenwalde",
+    "gmina": "Debrzno",
+    "najstarszy_zapis": "Prusenwalde",
+    "rok_zapisu": 1353,
+    "kronika": "https://adamzorib.github.io/prusinowo/",
+    "wikidata": "Q7253145",
+    "simc": "0743706"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "rozwory",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0965,
+     53.5495
+    ]
+   },
+   "properties": {
+    "id": "rozwory",
+    "nazwa": "Rozwory",
+    "nazwa_przed_1945": "Rosenfelde",
+    "gmina": "Debrzno",
+    "najstarszy_zapis": "Rosenfeld",
+    "rok_zapisu": 1346,
+    "kronika": "https://adamzorib.github.io/rozwory/",
+    "wikidata": "Q7375459",
+    "simc": "0743770",
+    "geonames": "3086845"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "stolczno",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2606,
+     53.7117
+    ]
+   },
+   "properties": {
+    "id": "stolczno",
+    "nazwa": "Stołczno",
+    "nazwa_przed_1945": "Stolzenfelde",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Stolczenfelde",
+    "rok_zapisu": 1356,
+    "kronika": "https://adamzorib.github.io/stolczno/",
+    "wikidata": "Q7620760",
+    "simc": "0743221",
+    "geonames": "3084589"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "polnica",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.4008,
+     53.7517
+    ]
+   },
+   "properties": {
+    "id": "polnica",
+    "nazwa": "Polnica",
+    "nazwa_przed_1945": "Pollnitz",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Polnitz",
+    "rok_zapisu": 1344,
+    "kronika": "https://adamzorib.github.io/polnica/",
+    "wikidata": "Q4978416",
+    "simc": "0743072",
+    "geonames": "3088432"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "slupia",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2789,
+     53.5847
+    ]
+   },
+   "properties": {
+    "id": "slupia",
+    "nazwa": "Słupia",
+    "nazwa_przed_1945": "Steinborn",
+    "gmina": "Debrzno",
+    "najstarszy_zapis": "Steynborn",
+    "rok_zapisu": 1358,
+    "kronika": "https://adamzorib.github.io/slupia/",
+    "wikidata": "Q7667473",
+    "simc": "0743830",
+    "geonames": "3085472"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "wierzchowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.4219,
+     53.6061
+    ]
+   },
+   "properties": {
+    "id": "wierzchowo",
+    "nazwa": "Wierzchowo",
+    "nazwa_przed_1945": "Firchau",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Virchow",
+    "rok_zapisu": 1372,
+    "kronika": "https://adamzorib.github.io/wierzchowo/",
+    "wikidata": "Q1527593",
+    "simc": "0743238",
+    "geonames": "3082109"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "debnica",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3608,
+     53.6353
+    ]
+   },
+   "properties": {
+    "id": "debnica",
+    "nazwa": "Dębnica",
+    "nazwa_przed_1945": "Damnitz",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Dampnitz",
+    "rok_zapisu": 1348,
+    "kronika": "https://adamzorib.github.io/debnica/",
+    "wikidata": "Q5320997",
+    "simc": "0742807",
+    "geonames": "3100555"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "stare-gronowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3828,
+     53.5397
+    ]
+   },
+   "properties": {
+    "id": "stare-gronowo",
+    "nazwa": "Stare Gronowo",
+    "nazwa_przed_1945": "Grunau",
+    "gmina": "Debrzno",
+    "najstarszy_zapis": "Grymowo",
+    "rok_zapisu": 1349,
+    "kronika": "https://adamzorib.github.io/stare-gronowo/",
+    "wikidata": "Q7601671",
+    "simc": "0743847",
+    "geonames": "3084884"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mosiny",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3369,
+     53.5953
+    ]
+   },
+   "properties": {
+    "id": "mosiny",
+    "nazwa": "Mosiny",
+    "nazwa_przed_1945": "Mossin",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Massin",
+    "rok_zapisu": 1352,
+    "kronika": "https://adamzorib.github.io/mosiny/",
+    "wikidata": "Q2693374",
+    "simc": "0743043",
+    "geonames": "3091403"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "mysligoszcz",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2994,
+     53.5678
+    ]
+   },
+   "properties": {
+    "id": "mysligoszcz",
+    "nazwa": "Myśligoszcz",
+    "nazwa_przed_1945": "Marienfelde",
+    "gmina": "Debrzno",
+    "najstarszy_zapis": "Mergenfeld",
+    "rok_zapisu": 1362,
+    "kronika": "https://adamzorib.github.io/mysligoszcz/",
+    "wikidata": "Q6949428",
+    "simc": "0743675",
+    "geonames": "3091247"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "przechlewo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.255,
+     53.802
+    ]
+   },
+   "properties": {
+    "id": "przechlewo",
+    "nazwa": "Przechlewo",
+    "nazwa_przed_1945": "Prechlau",
+    "gmina": "Przechlewo",
+    "najstarszy_zapis": "Prechlow",
+    "rok_zapisu": 1350,
+    "kronika": "https://adamzorib.github.io/przechlewo/",
+    "wikidata": "Q2003469",
+    "simc": "0749844",
+    "geonames": "3088017"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bukowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3846,
+     53.593
+    ]
+   },
+   "properties": {
+    "id": "bukowo",
+    "nazwa": "Bukowo",
+    "nazwa_przed_1945": "Buchholz",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Bucholcz",
+    "rok_zapisu": 1352,
+    "kronika": "https://adamzorib.github.io/bukowo/",
+    "wikidata": "Q4987118",
+    "simc": "0742747"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "rychnowy",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.4324,
+     53.6828
+    ]
+   },
+   "properties": {
+    "id": "rychnowy",
+    "nazwa": "Rychnowy",
+    "nazwa_przed_1945": "Richnau",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Rychenow",
+    "rok_zapisu": 1351,
+    "kronika": "https://adamzorib.github.io/rychnowy/",
+    "wikidata": "Q7384813",
+    "simc": "0743161",
+    "geonames": "3086547"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "niezywiec",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.5,
+     53.7008
+    ]
+   },
+   "properties": {
+    "id": "niezywiec",
+    "nazwa": "Nieżywięć",
+    "nazwa_przed_1945": "Niesewanz",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Nezewantz",
+    "rok_zapisu": 1373,
+    "kronika": "https://adamzorib.github.io/niezywiec/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "jeczniki",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.4333,
+     53.6322
+    ]
+   },
+   "properties": {
+    "id": "jeczniki",
+    "nazwa": "Jęczniki",
+    "nazwa_przed_1945": "Groß Jenznick",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Gynczknik",
+    "rok_zapisu": 1350,
+    "kronika": "https://adamzorib.github.io/jeczniki/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "gledowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.405,
+     53.6578
+    ]
+   },
+   "properties": {
+    "id": "gledowo",
+    "nazwa": "Ględowo",
+    "nazwa_przed_1945": "Lichtenhagen",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Lichtenhayn",
+    "rok_zapisu": 1376,
+    "kronika": "https://adamzorib.github.io/gledowo/",
+    "wikidata": "Q655218",
+    "simc": "0742842",
+    "geonames": "3099288"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "kielpin",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3961,
+     53.7108
+    ]
+   },
+   "properties": {
+    "id": "kielpin",
+    "nazwa": "Kiełpin",
+    "nazwa_przed_1945": "Woltersdorf",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Waltersdorff",
+    "rok_zapisu": 1352,
+    "kronika": "https://adamzorib.github.io/kielpin/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "koczala",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0661,
+     53.9022
+    ]
+   },
+   "properties": {
+    "id": "koczala",
+    "nazwa": "Koczała",
+    "nazwa_przed_1945": "Flötenstein",
+    "gmina": "Koczała",
+    "najstarszy_zapis": "Vlisensteyn",
+    "rok_zapisu": 1356,
+    "kronika": "https://adamzorib.github.io/koczala/",
+    "wikidata": "Q1969368",
+    "simc": "0745674",
+    "geonames": "3095874"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "brzezno",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.4809,
+     53.6681
+    ]
+   },
+   "properties": {
+    "id": "brzezno",
+    "nazwa": "Brzeźno",
+    "nazwa_przed_1945": "Deutsch Briesen",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Presina",
+    "rok_zapisu": 1348,
+    "kronika": "https://adamzorib.github.io/brzezno/",
+    "wikidata": "Q4981493",
+    "simc": "0742730"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "koldowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3389,
+     53.682
+    ]
+   },
+   "properties": {
+    "id": "koldowo",
+    "nazwa": "Kołdowo",
+    "nazwa_przed_1945": "Kaldau",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Kałdowo",
+    "rok_zapisu": 1663,
+    "kronika": "https://adamzorib.github.io/koldowo/",
+    "wikidata": "Q2449255",
+    "simc": "0742948",
+    "geonames": "3095824"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sapolno",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3344,
+     53.8067
+    ]
+   },
+   "properties": {
+    "id": "sapolno",
+    "nazwa": "Sąpolno",
+    "nazwa_przed_1945": "Sampohl",
+    "gmina": "Przechlewo",
+    "najstarszy_zapis": "Sampoln",
+    "rok_zapisu": 1326,
+    "kronika": "https://adamzorib.github.io/sapolno/",
+    "wikidata": "Q7666990",
+    "simc": "0749867",
+    "geonames": "3086279"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "czarnoszyce",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.4442,
+     53.7447
+    ]
+   },
+   "properties": {
+    "id": "czarnoszyce",
+    "nazwa": "Czarnoszyce",
+    "nazwa_przed_1945": "Bergelau",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Bergow",
+    "rok_zapisu": 1352,
+    "kronika": "https://adamzorib.github.io/czarnoszyce/",
+    "wikidata": "Q5201630",
+    "simc": "0742799",
+    "geonames": "3101133"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pawlowko",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2817,
+     53.7386
+    ]
+   },
+   "properties": {
+    "id": "pawlowko",
+    "nazwa": "Pawłówko",
+    "nazwa_przed_1945": "Pagelkau",
+    "gmina": "Przechlewo",
+    "najstarszy_zapis": "Pawelau",
+    "rok_zapisu": 1400,
+    "kronika": "https://adamzorib.github.io/pawlowko/",
+    "wikidata": "Q11814693",
+    "simc": "0749761"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "starzno",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0722,
+     53.9711
+    ]
+   },
+   "properties": {
+    "id": "starzno",
+    "nazwa": "Starzno",
+    "nazwa_przed_1945": "Starsen",
+    "gmina": "Koczała",
+    "najstarszy_zapis": "Starsna",
+    "rok_zapisu": 1565,
+    "kronika": "https://adamzorib.github.io/starzno/",
+    "wikidata": "Q9344529",
+    "simc": "0745792",
+    "geonames": "3084743"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lekinia",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0206,
+     53.9033
+    ]
+   },
+   "properties": {
+    "id": "lekinia",
+    "nazwa": "Łękinia",
+    "nazwa_przed_1945": "Lanken",
+    "gmina": "Koczała",
+    "najstarszy_zapis": "Lankyn",
+    "rok_zapisu": 1354,
+    "kronika": "https://adamzorib.github.io/lekinia/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "nowe-gronowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3447,
+     53.5611
+    ]
+   },
+   "properties": {
+    "id": "nowe-gronowo",
+    "nazwa": "Nowe Gronowo",
+    "nazwa_przed_1945": "Neu Grunau",
+    "gmina": "Debrzno",
+    "najstarszy_zapis": "Neu-Grunau",
+    "rok_zapisu": 1856,
+    "kronika": "https://adamzorib.github.io/nowe-gronowo/",
+    "wikidata": "Q7066466",
+    "simc": "0743698"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "konarzyny",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.377,
+     53.823
+    ]
+   },
+   "properties": {
+    "id": "konarzyny",
+    "nazwa": "Konarzyny",
+    "nazwa_przed_1945": "Groß Konarczyn",
+    "gmina": "Konarzyny",
+    "najstarszy_zapis": "Cunerzin",
+    "rok_zapisu": 1326,
+    "kronika": "https://adamzorib.github.io/konarzyny/",
+    "wikidata": "Q1003533",
+    "simc": "0746389",
+    "geonames": "3095346"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "sieroczyn",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.309,
+     53.669
+    ]
+   },
+   "properties": {
+    "id": "sieroczyn",
+    "nazwa": "Sieroczyn",
+    "nazwa_przed_1945": "Buschwinkel",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Buschwinkel",
+    "rok_zapisu": 1800,
+    "kronika": "https://adamzorib.github.io/sieroczyn/",
+    "wikidata": "Q7511261",
+    "simc": "0743178"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "szczytno",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2295,
+     53.7725
+    ]
+   },
+   "properties": {
+    "id": "szczytno",
+    "nazwa": "Szczytno",
+    "nazwa_przed_1945": "Ziethen",
+    "gmina": "Przechlewo",
+    "najstarszy_zapis": "Scicen",
+    "rok_zapisu": 1299,
+    "kronika": "https://adamzorib.github.io/szczytno/",
+    "wikidata": "Q7664487",
+    "simc": "0749927",
+    "geonames": "3083738"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "skowarnki",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.0778,
+     53.5992
+    ]
+   },
+   "properties": {
+    "id": "skowarnki",
+    "nazwa": "Skowarnki",
+    "nazwa_przed_1945": "Schönwerder",
+    "gmina": "Debrzno",
+    "najstarszy_zapis": "Schonewerder",
+    "rok_zapisu": 1356,
+    "kronika": "https://adamzorib.github.io/skowarnki/",
+    "wikidata": "Q7536513",
+    "simc": "0743818",
+    "geonames": "13118915"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pakotulsko",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1978,
+     53.7981
+    ]
+   },
+   "properties": {
+    "id": "pakotulsko",
+    "nazwa": "Pakotulsko",
+    "nazwa_przed_1945": "Pagdanzig",
+    "gmina": "Przechlewo",
+    "najstarszy_zapis": "Packetilcz",
+    "rok_zapisu": 1352,
+    "kronika": "https://adamzorib.github.io/pakotulsko/",
+    "wikidata": "Q7126042",
+    "simc": "0749749",
+    "geonames": "3089539"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "nowa-wies",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3036,
+     53.8469
+    ]
+   },
+   "properties": {
+    "id": "nowa-wies",
+    "nazwa": "Nowa Wieś",
+    "nazwa_przed_1945": "Neuguth",
+    "gmina": "Przechlewo",
+    "najstarszy_zapis": "Nowa Wiesz",
+    "rok_zapisu": 1570,
+    "kronika": "https://adamzorib.github.io/nowa-wies/",
+    "wikidata": "Q7066250",
+    "simc": "0749703"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bielsko",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1214,
+     53.8689
+    ]
+   },
+   "properties": {
+    "id": "bielsko",
+    "nazwa": "Bielsko",
+    "nazwa_przed_1945": "Bölzig",
+    "gmina": "Koczała",
+    "najstarszy_zapis": "Bielski",
+    "rok_zapisu": 1748,
+    "kronika": "https://adamzorib.github.io/bielsko/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "pietrzykowo",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1564,
+     53.9885
+    ]
+   },
+   "properties": {
+    "id": "pietrzykowo",
+    "nazwa": "Pietrzykowo",
+    "nazwa_przed_1945": "Groß Peterkau",
+    "gmina": "Koczała",
+    "najstarszy_zapis": "Peterscow",
+    "rok_zapisu": 1313,
+    "kronika": "https://adamzorib.github.io/pietrzykowo/",
+    "wikidata": "Q7193100",
+    "simc": "0745740",
+    "geonames": "3089046"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "czluchow",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3583,
+     53.6685
+    ]
+   },
+   "properties": {
+    "id": "czluchow",
+    "nazwa": "Człuchów",
+    "nazwa_przed_1945": "Schlochau",
+    "gmina": "Człuchów (miasto)",
+    "najstarszy_zapis": "Slochaw",
+    "rok_zapisu": 1312,
+    "kronika": "https://adamzorib.github.io/czluchow/",
+    "wikidata": "Q640469",
+    "simc": "0977321",
+    "geonames": "3100933"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "debrzno",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2357,
+     53.5385
+    ]
+   },
+   "properties": {
+    "id": "debrzno",
+    "nazwa": "Debrzno",
+    "nazwa_przed_1945": "Preußisch Friedland",
+    "gmina": "Debrzno",
+    "najstarszy_zapis": "Fredeland",
+    "rok_zapisu": 1346,
+    "kronika": "https://adamzorib.github.io/debrzno/",
+    "wikidata": "Q990837",
+    "simc": "0977338",
+    "geonames": "3100489"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "bialy-bor",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     16.8378,
+     53.8986
+    ]
+   },
+   "properties": {
+    "id": "bialy-bor",
+    "nazwa": "Biały Bór",
+    "nazwa_przed_1945": "Baldenburg",
+    "gmina": "Biały Bór",
+    "najstarszy_zapis": "Baldinburg",
+    "rok_zapisu": 1391,
+    "kronika": "https://adamzorib.github.io/bialy-bor/",
+    "wikidata": "Q856028",
+    "simc": "0949767",
+    "geonames": "3103531"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "borowy-mlyn",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3152,
+     53.9682
+    ]
+   },
+   "properties": {
+    "id": "borowy-mlyn",
+    "nazwa": "Borowy Młyn",
+    "nazwa_przed_1945": "Heidemühl",
+    "gmina": "Lipnica",
+    "najstarszy_zapis": "Heidtmuele",
+    "rok_zapisu": 1546,
+    "kronika": "https://adamzorib.github.io/borowy-mlyn/",
+    "wikidata": "Q4946531",
+    "simc": "0746604",
+    "geonames": "3102798"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "zychce",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3604,
+     53.8465
+    ]
+   },
+   "properties": {
+    "id": "zychce",
+    "nazwa": "Żychce",
+    "nazwa_przed_1945": "Sichts",
+    "gmina": "Konarzyny",
+    "najstarszy_zapis": "Zychcza",
+    "rok_zapisu": 1326,
+    "kronika": "https://adamzorib.github.io/zychce/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "dabrowa",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2947,
+     53.8119
+    ]
+   },
+   "properties": {
+    "id": "dabrowa",
+    "nazwa": "Dąbrowa Człuchowska",
+    "nazwa_przed_1945": "Damerau",
+    "gmina": "Przechlewo",
+    "najstarszy_zapis": "Damprofka",
+    "rok_zapisu": 1323,
+    "kronika": "https://adamzorib.github.io/dabrowa/",
+    "wikidata": "Q2788632",
+    "simc": "0749650",
+    "geonames": "3100801"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "lakie",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2914,
+     54.029
+    ]
+   },
+   "properties": {
+    "id": "lakie",
+    "nazwa": "Łąkie",
+    "nazwa_przed_1945": "Lonken",
+    "gmina": "Lipnica",
+    "najstarszy_zapis": "Lancke",
+    "rok_zapisu": 1374,
+    "kronika": "https://adamzorib.github.io/lakie/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "rudniki",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.1696,
+     53.8257
+    ]
+   },
+   "properties": {
+    "id": "rudniki",
+    "nazwa": "Rudniki",
+    "nazwa_przed_1945": "Eisenhammer",
+    "gmina": "Przechlewo",
+    "najstarszy_zapis": "Eisenhamer",
+    "rok_zapisu": 1659,
+    "kronika": "https://adamzorib.github.io/rudniki/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "plonica",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.3644,
+     53.6131
+    ]
+   },
+   "properties": {
+    "id": "plonica",
+    "nazwa": "Płonica",
+    "nazwa_przed_1945": "Platendienst",
+    "gmina": "Człuchów",
+    "najstarszy_zapis": "Platendienst",
+    "rok_zapisu": 1352,
+    "kronika": "https://adamzorib.github.io/plonica/"
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "brzezno-szlacheckie",
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     17.2468,
+     54.0202
+    ]
+   },
+   "properties": {
+    "id": "brzezno-szlacheckie",
+    "nazwa": "Brzeźno Szlacheckie",
+    "nazwa_przed_1945": "Adlig Briesen",
+    "gmina": "Lipnica",
+    "najstarszy_zapis": "Brysen",
+    "rok_zapisu": 1338,
+    "kronika": "https://adamzorib.github.io/brzezno-szlacheckie/",
+    "wikidata": "Q995480",
+    "simc": "0746797",
+    "geonames": "3102339"
+   }
+  }
+ ]
+}

@@ -50,7 +50,7 @@ Przenieś do katalogu głównego repozytorium `adamzorib/czarne` pliki wymienion
 
 - Sprawdź `node --check portal.js`, `node --check miasto/miasto.js` i `python3 narzedzia/sprawdz.py`.
 - Wyszukaj „Klara Pich” i „Elio Materassi”. Otwórz też „Helena Patalas” oraz „Paul Panske”, żeby sprawdzić dotychczasowe wpisy.
-- Wybierz na mapie Czarne, zmień język na niemiecki, przejdź do kroniki i powiększ dokument nr 152.
+- Wybierz na mapie Czarne, zmień język na niemiecki, przejdź do kroniki i powiększ skan „Nowy przywilej miasta, 1526”.
 - Otwórz opowieść, przejdź do rozdziału o fotografii, przeładuj bez fragmentu adresu. Włącz powiększenie liter i wydruk.
 - Program do odnawiania indeksu odczytuje strony miasta z plików. Ich publikacja nie wymaga uruchamiania serwera aplikacji.
 

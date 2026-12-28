@@ -1,14 +1,11 @@
 'use strict';
 (() => {
 const $=s=>document.querySelector(s), $$=s=>Array.from(document.querySelectorAll(s));
-const {places,rows,dates,updated}=window.KRONIKI;
 const base='https://adamzorib.github.io/';
 const esc=v=>String(v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const icon=id=>'<svg class="icon" aria-hidden="true"><use href="#i-'+id+'"/></svg>';
-const nameOf=i=>places[i].name;
-const url=(i,id='',story=false)=> (places[i].id==='czarne'?'miasto/'+(story?'opowiesc.html':'index.html'):base+places[i].id+'/'+(story?'opowiesc.html':''))+(id?'#'+encodeURIComponent(id):'');
-const types={'':'Wszystkie zbiory',w:'Miejscowości',p:'Indeks osób',k:'Kroniki',o:'Opowieści',d:'Dokumenty i zdjęcia',z:'Bibliografia',t:'Kalendarium',b:'Postacie',s:'Zestawienia'};
-const oneType={w:'Miejscowość',p:'Indeks osób',k:'Kronika',o:'Opowieść',d:'Czytelnia',z:'Bibliografia',t:'Kalendarium',b:'Postacie',s:'Zestawienie'};
+const fold=s=>String(s).toLowerCase().replace(/ł/g,'l').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s\u00a0]+/g,' ').trim();
+const german=s=>fold(s.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue'));
 const menu=$('#menu'),burger=$('#burger'),modal=$('#modal');
 function nav(open=false){
  menu.classList.toggle('open',open);
@@ -17,8 +14,56 @@ function nav(open=false){
 }
 burger.onclick=()=>nav(!menu.classList.contains('open'));
 document.addEventListener('click',e=>{if(!e.target.closest('#burger'))nav(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open')){nav();burger.focus()}});
+// Szybki wybór miejscowości: polska i niemiecka nazwa z kafelka, także w zapisie ae, oe, ue. Nie potrzebuje indeksu.
+const cards=$$('#villages .card:not(.last)').map(el=>{const a=el.querySelector('h3')?.textContent||'',b=el.querySelector('.cardlabel [lang="de"]')?.textContent||'';return {el,t:' '+[fold(a),fold(b),german(b)].join(' ')}});
+const pickPlace=$('#wybor');
+let oldNames=()=>false;
+function filterCards(){
+ const q=fold(pickPlace.value),on=!!q;let n=0;
+ // Najpierw początek słowa, a dopiero gdy nic nie pasuje, środek nazwy.
+ let ok=cards.filter(c=>c.t.includes(' '+q));if(!ok.length)ok=cards.filter(c=>c.t.includes(q));if(!ok.length)ok=cards.filter(c=>oldNames(c.el,q));
+ const set=new Set(ok);for(const c of cards){c.el.hidden=on&&!set.has(c);if(!c.el.hidden)n++}
+ $$('#villages > :not(.card),#villages > .last').forEach(el=>{el.hidden=on});
+ $('#wyborIle').textContent=!on?'':n?(n===1?'1 miejscowość':n+' miejscowości'):'Nie ma tu takiej miejscowości. Sprawdź pisownię albo użyj wyszukiwarki na górze strony.';
+}
+pickPlace.addEventListener('input',filterCards);
+$('#wyborForm').onsubmit=e=>{e.preventDefault();cards.find(c=>!c.el.hidden)?.el.querySelector('a').focus()};
+if(pickPlace.value)filterCards();
+// Ostatnio czytane opowieści. Zapisują je strony opowieści w tej samej przeglądarce.
+const readKey='ziemia-czarne.lektura.1';
+function lastRead(){
+ const box=$('#lektura');let all={};
+ try{all=JSON.parse(localStorage.getItem(readKey)||'{}')||{}}catch{}
+ const list=Object.entries(all).filter(([k,v])=>/^[a-z-]+$/.test(k)&&v&&typeof v.id==='string').sort((a,b)=>(b[1].d||0)-(a[1].d||0)).slice(0,4);
+ box.hidden=!list.length;
+ $('#lekturaLista').innerHTML=list.map(([k,v])=>'<li><a href="'+esc((k==='czarne'?'miasto/':base+k+'/')+'opowiesc.html#'+encodeURIComponent(v.id))+'"><b>'+esc(v.n||k)+'</b><span>'+esc(v.t||'')+'</span></a></li>').join('');
+}
+$('#lekturaCzysc').onclick=()=>{
+ try{for(const k of Object.keys(localStorage))if(k===readKey||/^(lektor-.+|(czarne|gwiezdzin)-rozdzial-v1)$/.test(k))localStorage.removeItem(k)}catch{}
+ lastRead();$('#wybor').focus({preventScroll:true});
+};
+lastRead();window.addEventListener('pageshow',e=>{if(e.persisted)lastRead()});
+// Bez indeksu startowego zostają zwykłe odnośniki, menu i filtr kafelków. Resztę uruchamia udane ponowienie.
+function noIndex(){
+ document.body.classList.add('bezindeksu');
+ const box=$('#awaria');box.hidden=false;
+ $('#ponow').onclick=()=>{
+  const btn=$('#ponow'),old=document.querySelector('script[src^="indeks-start.js"]'),tag=document.createElement('script');
+  btn.disabled=true;$('#awariaStan').textContent='Wczytuję…';
+  tag.src=old.getAttribute('src');
+  tag.onload=()=>{if(!window.KRONIKI)return tag.onerror();old.remove();document.body.classList.remove('bezindeksu');box.hidden=true;start();$('#query').focus({preventScroll:true})};
+  tag.onerror=()=>{tag.remove();btn.disabled=false;$('#awariaStan').textContent='Nadal się nie udało. Sprawdź połączenie i spróbuj za chwilę.'};
+  document.head.append(tag);
+ };
+}
+function start(){
+const {places,rows,dates,updated}=window.KRONIKI;
+const nameOf=i=>places[i].name;
+const url=(i,id='',story=false)=> (places[i].id==='czarne'?'miasto/'+(story?'opowiesc.html':'index.html'):base+places[i].id+'/'+(story?'opowiesc.html':''))+(id?'#'+encodeURIComponent(id):'');
+const types={'':'Wszystkie zbiory',w:'Miejscowości',p:'Indeks osób',k:'Kroniki',o:'Opowieści',d:'Dokumenty i zdjęcia',z:'Bibliografia',t:'Kalendarium',b:'Postacie',s:'Zestawienia'};
+const oneType={w:'Miejscowość',p:'Indeks osób',k:'Kronika',o:'Opowieść',d:'Czytelnia',z:'Bibliografia',t:'Kalendarium',b:'Postacie',s:'Zestawienie'};
 document.addEventListener('keydown',e=>{
- if(e.key==='Escape'&&menu.classList.contains('open')){nav();burger.focus()}
  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){
   e.preventDefault();search();$('#term').select();
  }
@@ -31,8 +76,6 @@ $('#findType').innerHTML=Object.entries(types).map(([v,s])=>'<option value="'+v+
 const storageKey='ziemia-czarne.zapisane.1';
 let saved=new Set(),persistent=true,toastTimer,mode='',returnFocus;
 try{saved=new Set(JSON.parse(localStorage.getItem(storageKey)||'[]'))}catch{persistent=false}
-const fold=s=>String(s).toLowerCase().replace(/ł/g,'l').replace(/ß/g,'ss').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[\s\u00a0]+/g,' ').trim();
-const german=s=>fold(s.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue'));
 const variants=new Map(places.map(p=>[german(p.de),fold(p.de)]));
 function locate(s,term,at=0){
  let j=s.indexOf(term,at);
@@ -61,6 +104,8 @@ function inPlace(r,t){
  for(const k in placeForms)if(t.startsWith(k)&&t.length-k.length<4&&r.aliases.includes(placeForms[k]))return true;
  return false;
 }
+oldNames=(el,q)=>{const i=+(el.querySelector('[data-fav]')?.dataset.fav.slice(2)??-1);return q.length>3&&i>=0&&inPlace(lookup.get('w-'+i),q)};
+if($('#wybor').value)setTimeout(filterCards);
 const data=rows.concat(dates.map(([,i,t,desc,a])=>[i,'t',a,t,desc])).map(([i,type,anchor,title,s=''],seq)=>{
  const key=type==='w'?'w-'+i:[type,places[i].id,anchor,(type==='p'||type==='t')?title:'',type==='t'?s.slice(0,40):''].join('|');
  return {i,type,title,s,seq,key,link:url(i,anchor,type==='o'||(type==='p'&&['czarne','gwiezdzin'].includes(places[i].id))),ft:fold(title),fc:fold(s),aliases:fold(places[i].name+' '+places[i].de+' '+german(places[i].de))};
@@ -78,7 +123,7 @@ const crossPages=[
  ['rysopisy.html','Rysopisy','Kilkanaście osób z naszych wsi opisanych w listach gończych i ogłoszeniach z lat 1805–1879.','list gonczy rysopis steckbrief signalement zbieg wiezienie uciekinier wyglad ubranie wzrost blizny lutcke krause bieber schroder mappes steindorf viereck muller dickmann redmann kanthak'],
  ['mieszkancy.html','Ilu nas było','Mieszkańcy pięćdziesięciu sześciu wsi w 1871, 1939 i 2021 roku oraz mieszkania w spisie z 2002 roku.','ludnosc mieszkancy spis powszechny liczba ludzi demografia einwohner wodociag lazienka ogrzewanie'],
  ['gazety.html','W gazetach','Listy czytelników, nagrody, niespodzianki i życie po pracy. Wiadomości prasowe z Czarnego i okolicznych wsi z lat 1965–2010.','gazeta prasa glos koszalinski slupski pomorza dziennik czluchowski list skarga pgr autobus klub konkurs zawody'],
- ['porownania.html','Wsie obok siebie','Nadania, szkoły, mieszkańcy, kościoły, mleczarnie, prąd i telefony. Dziewiętnaście zestawień.','porownania porownanie tabela ludnosc wykres liczby'],
+ ['porownania.html','Wsie obok siebie','Nadania, szkoły, mieszkańcy, kościoły, mleczarnie, prąd i telefony. Dwadzieścia trzy zestawienia.','porownania porownanie tabela ludnosc wykres liczby'],
  ['cztery-mapy.html','Cztery mapy','Ta sama wieś na mapach z 1800, 1874 i lat trzydziestych oraz na zdjęciu z góry.','mapa wiatrak cegielnia huta schroetter messtischblatt'],
  ['okolica-1800.html','Okolica w 1800 roku','Mapa Schroettera na dzisiejszym zdjęciu: młyny, smolarnie, wiatraki i folwarki.','mapa schroetter mlyn smolarnia wapiennik folwark'],
  ['wtedy-i-dzis.html','Wtedy i dziś','Mapa z lat trzydziestych, zdjęcie lotnicze i rzeźba terenu w jednym kadrze.','mapa zdjecie lotnicze satelita teren messtischblatt'],
@@ -217,23 +262,27 @@ function toggleSaved(btn){
    savedList();
    const target=$$('#results .heart')[n]||$$('#results .heart').at(-1)||$('#close');
    target.focus({preventScroll:true});
- }else $('#hitcount').textContent=msg+' · '+countText();
+ }else status(msg);
 }
 paintSaved();
 function openModal(label,what){
- mode=what;$('#dialogTitle').textContent=label;loadTexts();
+ mode=what;$('#dialogTitle').textContent=label;if(what!=='info')loadTexts();
  $('#searchBox').hidden=what!=='search';
  $('#moreHits').hidden=true;
  $('#results').innerHTML='';
  if(!modal.open){
+  if(!isSearch(location.hash))before=location.hash;
   returnFocus=menu.contains(document.activeElement)&&burger.offsetWidth?burger:document.activeElement;
   modal.showModal();
  }
  $('#scroll').scrollTop=0;
  if(what==='search')$('#term').focus({preventScroll:true});else $('#close').focus({preventScroll:true});
 }
+// Wyszukiwarka zapisuje w adresie zapytanie. Po zamknięciu wraca fragment, który był tam wcześniej, na przykład #mapa.
+const isSearch=h=>/^#szukaj(?:[?]|$)/.test(h);
+let before='';
 function clearLink(){
- if(location.hash.startsWith('#szukaj'))history.replaceState(null,'',location.href.split('#')[0]);
+ if(isSearch(location.hash))history.replaceState(null,'',location.href.split('#')[0]+before);
 }
 function dismiss(){clearLink();modal.close()}
 $('#close').onclick=dismiss;
@@ -250,7 +299,12 @@ modal.addEventListener('close',()=>{
 // Jedna wyszukiwarka dla obu formatów kronik, kalendarza i katalogu.
 let found=[],shown=0,terms=[];
 // Na start wystarczą tytuły. Pełne teksty kronik pobieramy dopiero wtedy, gdy ktoś szuka.
-let texts='';
+let texts='',noTexts=false;
+function status(msg=''){
+ $('#hitcount').textContent=(msg?msg+' · ':'')+countText()+(texts==='wait'?' · wczytuję teksty kronik…':noTexts&&texts!=='ok'?' · szukam tylko w tytułach, bo nie udało się pobrać tekstów kronik':'');
+ $('#retry').hidden=!noTexts||texts!=='';
+}
+$('#retry').onclick=()=>{loadTexts();status();$('#term').focus({preventScroll:true})};
 function loadTexts(){
  if(texts)return;
  texts='wait';
@@ -260,11 +314,11 @@ function loadTexts(){
   const full=window.KRONIKI.rows;
   if(full.length!==rows.length||full.some((r,n)=>r[2]!==rows[n][2])){tag.onerror();return}
   full.forEach((r,n)=>{data[n].s=r[4];data[n].fc=fold(r[4])});
-  texts='ok';
+  texts='ok';noTexts=false;
   if(modal.open&&mode==='search')refresh();
   if(modal.open&&mode==='saved')savedList();
  };
- tag.onerror=()=>{texts='';tag.remove();if(modal.open)$('#hitcount').textContent='Szukam tylko w tytułach. Nie udało się pobrać tekstów kronik.'};
+ tag.onerror=()=>{texts='';noTexts=true;tag.remove();if(modal.open&&mode==='search')status();if(modal.open&&mode==='saved')savedList()};
  document.head.append(tag);
 }
 $('#query').addEventListener('focus',loadTexts,{once:true});
@@ -316,7 +370,7 @@ $('#moreHits').onclick=showMore;
 function savedList(){
  terms=[];found=[...saved].reverse().map(k=>lookup.get(k)).filter(Boolean);shown=0;
  $('#dialogTitle').textContent='Zapisane ('+found.length+')';
- $('#results').innerHTML=found.length?'<div class="status">'+(persistent?'Zakładki w tej przeglądarce':'Zakładki na czas tej sesji')+'</div>':'<div class="empty"><h3>Tu trafią Twoje zakładki</h3><p>Przy miejscowości lub wyniku wyszukiwania wybierz ikonę zakładki. Wrócisz tu do dokumentu, nazwiska lub rozdziału.</p><button class="outline" data-archive="d">Przejrzyj dokumenty</button></div>';
+ $('#results').innerHTML=found.length?'<div class="status">'+(persistent?'Zakładki w tej przeglądarce':'Zakładki na czas tej sesji')+(noTexts&&texts!=='ok'?'. Opisy pojawią się po odzyskaniu połączenia':'')+(found.some(r=>r.type==='z')?'<a class="textlink" href="bibliografia.html?zapisane=1#szukaj">Pobierz zapisane źródła i cytowania</a>':'')+'</div>':'<div class="empty"><h3>Tu trafią Twoje zakładki</h3><p>Przy miejscowości lub wyniku wyszukiwania wybierz ikonę zakładki. Wrócisz tu do dokumentu, nazwiska lub rozdziału.</p><button class="outline" data-archive="d">Przejrzyj dokumenty</button></div>';
  showMore();
 }
 $('#savedButton').onclick=()=>{openModal('Zapisane','saved');savedList()};
@@ -325,17 +379,24 @@ function refresh(){
  const words=q.split(/[\s,;.?!„”"()]+/).filter(Boolean),main=words.filter(t=>!small.has(t));
  terms=[...new Set((main.length?main:words).map(t=>variants.get(t)||t))].slice(0,16);
  const scored=[];
+ // W obrębie jednego zapytania każdy wpis danej miejscowości ma takie same aliasy.
+ const matchesByTerm=new Map(terms.map(t=>[t,new Map()]));
+ function matchesPlace(r,t){
+  const cache=matchesByTerm.get(t);
+  if(!cache.has(r.aliases))cache.set(r.aliases,inPlace(r,t));
+  return cache.get(r.aliases);
+ }
  for(const r of data){
   if(place!==''&&r.i!==+place || kind&&r.type!==kind)continue;
   let points=0,ok=true,own=false,other=false;
   for(const t of terms){
    const a=hit(r.ft,t);
-   if(r.i!==null&&r.type!=='w'&&inPlace(r,t))own=true;else other=true;
+   if(r.i!==null&&r.type!=='w'&&matchesPlace(r,t))own=true;else other=true;
    if(a===2)points+=10;
    else if(a===1)points+=8;
    else if(locate(r.fc,t)>=0)points+=4;
    else if(hit(r.fc,t))points+=3;
-   else if(inPlace(r,t))points+=1;
+   else if(matchesPlace(r,t))points+=1;
    else {ok=false;break}
   }
   if(!ok)continue;
@@ -354,7 +415,7 @@ function refresh(){
  }
  scored.sort((a,b)=>b.points-a.points||a.r.seq-b.r.seq);
  found=scored.map(a=>a.r);shown=0;
- $('#hitcount').textContent=countText()+(texts==='wait'?' · wczytuję teksty kronik…':'');
+ status();
  if(canShare){
    const h=searchHash();
    if(location.hash!==h)history.replaceState(null,'',h);
@@ -391,7 +452,7 @@ function searchHash(){
  return '#szukaj'+(args.size?'?'+args.toString():'');
 }
 function openLink(){
- if(!/^#szukaj(?:[?]|$)/.test(location.hash))return;
+ if(!isSearch(location.hash))return;
  const args=new URLSearchParams(location.hash.split('?')[1]||'');
  const i=places.findIndex(x=>x.id===args.get('wies')),kind=args.get('typ');
  search((args.get('q')||'').slice(0,160),Object.keys(types).includes(kind)?kind:'',i<0?'':String(i));
@@ -583,8 +644,13 @@ function displayView(which,scroll=true){
  if(map)applyMap();
  if(scroll)$('#kroniki').scrollIntoView({block:'start'});
 }
-function hashChanged(){
+function hashChanged(e){
  const h=location.hash;
+ if(!isSearch(h)){
+  // Wstecz przy otwartej wyszukiwarce zamyka ją i zostawia adres, do którego wrócono.
+  if(modal.open&&mode==='search')modal.close();
+  if(h===''&&!$('#mapa').hidden)displayView('cards',false);
+ }else if(e?.oldURL){const old=new URL(e.oldURL).hash;if(!isSearch(old))before=old}
  if(h==='#mapa'||h==='#kroniki')displayView(h==='#mapa'?'map':'cards');
 }
 function route(which){
@@ -625,4 +691,6 @@ $$('[data-cover]').forEach(b=>b.onclick=()=>info('Ilustracje i licencje',
  credits.map(([i,by,link,lic])=>'<li>'+nameOf(i)+' · '+by+' · <a href="'+esc(link)+'">materiał źródłowy</a> · '+(lic?'<a href="https://creativecommons.org/licenses/by-sa/'+lic+'/">CC BY-SA '+lic.replace('/pl',' PL')+'</a> (także ilustracja)':'fotografia w domenie publicznej')+'</li>').join('')+
  '</ul><!--ok:start--><h3>Okładki dalszego sąsiedztwa</h3><p>Zdjęcia z Wikimedia Commons, przycięte: <a href="https://commons.wikimedia.org/wiki/File:Holy_Cross_church_in_Biskupnica,_Poland.jpg">Biskupnica</a> (Gdaniec, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Holy_Trinity_church_in_Barkowo,_Poland.jpg">Barkowo</a> (Gdaniec, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Zajazd_Fenix_w_Rzeczenicy_-_panoramio.jpg">Rzeczenica</a> (geo573, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Drzonowo_2.jpg">Drzonowo</a> (Torrosbak, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Rzeka_Gwda_w_miejscowosci_Gwda_Wielka_-_panoramio.jpg">Gwda Wielka</a> (geo573, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Gwda_River_in_Gwda_Mala)_(98).JPG">Gwda Mała</a> (MOs810, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Uniechow_church.jpg">Uniechów</a> (Przemysław Jahr, domena publiczna), <a href="https://commons.wikimedia.org/wiki/File:Nad_Gwd%C4%85_w_L%C4%99dyczku_-_panoramio.jpg">Lędyczek</a> (geo573, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:MOs810,_WG_2015_54_Okonecczyzna_(Saints_Peter_and_Paul_church_in_Cierznie)_(11).JPG">Cierznie</a> (MOs810, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Pieni%C4%99%C5%BCnica_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Marcina_Biskupa.jpg">Pieniężnica</a> (Maciej Orłowski, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/">CC BY-SA 3.0 PL</a>), <a href="https://commons.wikimedia.org/wiki/File:Bre%C5%84sk2.jpg">Breńsk</a> (Majonez truskawkowy, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Ko%C5%9Bci%C3%B3%C5%82_%C5%9Aw._Wawrzy%C5%84ca_M%C4%99czennika_-_panoramio.jpg">Brzezie</a> (geo573, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Saint_James_church_in_Kr%C4%99psk,_Poland.jpg">Krępsk</a> (Gdaniec, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Polnica,_ko%C5%9Bci%C3%B3%C5%82_parafialny_pw._%C5%9Awi%C4%99tej_Tr%C3%B3jcy_1427.jpg">Polnica</a> (Gdaniec, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Wierzchowo.jpg">Wierzchowo</a> (GCZ94CA, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Wie%C5%9B_My%C5%9Bligoszcz_-_panoramio.jpg">Myśligoszcz</a> (geo573, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Przechlewo_-_Saint_Anne_church.jpg">Przechlewo</a> (Gdaniec, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:BukowoCz%C5%82uchowskieTrainStop.jpg">Bukowo</a> (Jaqbpl, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Church_january_2021_(1).jpg">Rychnowy</a> (PiotrPiotrPl, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:BrzeznoCzluchowskieTrainStop.jpg">Brzeźno</a> (Jaqbpl, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Most_kolejowy_w_S%C4%85p%C3%B3lnie.jpg">Sąpolno</a> (YazJazz, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Czarnoszyce_1429.jpg">Czarnoszyce</a> (Gdaniec, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Starzno,_ko%C5%9Bci%C3%B3%C5%82_fil._p.w._%C5%9Bw._Miko%C5%82aja_Biskupa,_po%C5%82._XVII,_XVIII.jpg">Starzno</a> (Agata.Jung, <a href="https://creativecommons.org/licenses/by-sa/3.0/pl/">CC BY-SA 3.0 PL</a>), <a href="https://commons.wikimedia.org/wiki/File:%C5%81%C4%99kinia_-_jezioro_%C5%81%C4%99ki%C5%84skie.JPG">Łękinia</a> (Adam-dalekie-pole, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:BukowoCz%C5%82uchowskieTrainStop.jpg">Nowe Gronowo</a> (Jaqbpl, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Na_ulicy_Parkowej_w_Konarzynach_-_panoramio.jpg">Konarzyny</a> (geo573, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Szczytno_Wielkie_2022_aerial.jpg">Szczytno</a> (Emptywords, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Skowarnki_Jezioro.jpg">Skowarnki</a> (Saszka89, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Jezioro_Szczytno_-_panoramio.jpg">Pakotulsko</a> (nocnalunatyczka, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Kapliczka_Nowa_Wies_Czluchowska.JPG">Nowa Wieś</a> (S. Czachorowski, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Pietrzykowo,_ko%C5%9Bci%C3%B3%C5%82_1426.jpg">Pietrzykowo</a> (Gdaniec, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Zamek_w_Cz%C5%82uchowie_-_widok_od_strony_jeziora.jpg">Człuchów</a> (YazJazz, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Debrzno,_mury_miejskie_2025_08_24_018.jpg">Debrzno</a> (Pko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Bia%C5%82y_B%C3%B3r,_cerkiew_2025_08_31_005.jpg">Biały Bór</a> (Pko, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Borowy_M%C5%82yn,_ko%C5%9Bci%C3%B3%C5%82_1374.jpg">Borowy Młyn</a> (Gdaniec, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Jezioro_Glina_-_panoramio.jpg">Dąbrowa Człuchowska</a> (geo573, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Ma%C5%82y_zbiornik_wodny_w_pobli%C5%BCu_wsi_Brze%C5%BAno_Szlacheckie_-_panoramio.jpg">Łąkie</a> (geo573, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Rozlewisko_Brdy_-_panoramio.jpg">Rudniki</a> (nocnalunatyczka, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>), <a href="https://commons.wikimedia.org/wiki/File:Brze%C5%BAno_Szlacheckie_-_Aleja_Lipowa.jpg">Brzeźno Szlacheckie</a> (YazJazz, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>). Na okładkach pozostałych miejscowości są wycinki map 1∶25 000 z lat 1935–1938: Gockowo, Chrząstowo, Grodzisko, Strzeczona, Międzybórz, Prusinowo, Rozwory, Stołczno, Słupia, Dębnica, Stare Gronowo, Mosiny, Nieżywięć, Jęczniki, Ględowo, Kiełpin, Koczała, Kołdowo, Pawłówko, Sieroczyn, Bielsko, Żychce, Płonica.</p><!--ok:end--><h3>Mapa</h3><p>Archiwum Map WIG, seria Meßtischblatt 1∶25 000. Po lewej <a href="'+mapSource+'2367_Hammerstein_1935_300dpi_AMPG.jpg">2367 Hammerstein</a>, AMPG, z poprawkami z 1935 roku. Po prawej <a href="'+mapSource+'2368_(976)_Ruthenberg_1934_IfL.jpg">2368 Ruthenberg</a>, wydanie 1934 z uzupełnieniami z 1935 r., Leibniz-Institut für Länderkunde w Lipsku. Zestawiono i dopasowano wycinki dwóch skanów. Kolor papieru i czytelność obu arkuszy różnią się. Dla Gwieździna osobno pokazano fragment arkusza Förstenau 2269 z 1935 r. ze zbiorów w Berkeley (MapyWIG).<!--mp:start--> Arkusz „Dalsze sąsiedztwo” to złożone wycinki kilkunastu map 1∶25 000 z lat 1928–1944, od Neustettin po Preußisch Friedland i Rummelsburg, z tego samego archiwum. Tak samo powstały arkusze „Okolice Debrzna” i „Okolice Człuchowa”. Skany różnią się kolorem, dlatego odcienie wyrównano.<!--mp:end--> Współczesne etykiety są orientacyjne.</p>'+
  '<h3>Dokumenty</h3><p>Fragmenty w dziale odkryć prowadzą do reprodukcji w kronikach. Obok wycinków prasowych są wśród nich strona z wydania przywilejów Paula Panskego z 1921 roku, mapa okolic Sokola i popielnica z leksykonu Maxa Eberta. Oryginały są opisane przy skanach.</p>'));
+}
+if(window.KRONIKI)start();else noIndex();
 })();

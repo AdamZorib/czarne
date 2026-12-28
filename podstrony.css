@@ -144,3 +144,4 @@
 
 /* odnosniki z kronik do wiersza wsi */
 [id^="w-"]{scroll-margin-top:7rem}tr[id^="w-"]:target>*,a[id^="w-"]:target{background:#f3e8cd}
+/* 28 XII 2026: szerokie tabele przewijają się we własnym obszarze, długie słowa łamią się na telefonie */main{overflow-wrap:break-word}.tablewrap{max-width:100%;overflow-x:auto}.tablewrap:focus-visible{outline-offset:-3px}@media print{.tablewrap{overflow:visible}}

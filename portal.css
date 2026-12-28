@@ -268,3 +268,10 @@ mark{background:#f4dfae;color:inherit;border-radius:2px}
 @media(max-width:580px){.pin:is([data-id="gwda-wielka"],[data-id="polnica"],[data-id="nowa-wies"],[data-id="dabrowa"],[data-id="pakotulsko"],[data-id="pienieznica"]) span{bottom:20px}}
 
 .older{margin-top:34px}.older>summary{cursor:pointer;display:inline-block;padding:11px 20px;border:1px solid #cfc8b4;border-radius:8px;font-weight:700;color:var(--ink)}.older>summary:hover{background:#efedde}.older[open]>summary{margin-bottom:28px}@media print{.older>summary{display:none}}
+/* 28 XII 2026: szybki wybór miejscowości, ostatnio czytane, brak indeksu */
+.wybor{display:flex;align-items:center;flex-wrap:wrap;gap:10px 16px;margin:0 0 26px}.wybor label{font-weight:700}.wybor .insearch{flex:0 1 380px;min-width:0;margin:0}.wybor #wyborIle{font-size:15px;color:var(--muted)}
+.lektura{display:flex;align-items:center;flex-wrap:wrap;gap:12px 22px;margin:0 0 24px;padding:16px 20px;border:1px solid var(--line);border-radius:11px;background:#fffdf7}.lektura h3{font-size:26px}.lektura ul{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none;min-width:0}.lektura li{min-width:0}.lektura li a{display:block;padding:8px 14px;border:1px solid #cfcbbd;border-radius:8px;line-height:1.35;overflow-wrap:anywhere}.lektura li a:hover{background:#efedde}.lektura li span{display:block;font-size:14px;color:var(--muted)}.lektura>button{font-size:14px;text-decoration:underline;text-underline-offset:4px;min-height:32px}
+.awaria{margin-top:24px;padding:16px 20px;border:1px solid #b18748;border-radius:10px;background:#fffef9;max-width:592px;font-size:16px}.awaria .outline{margin:12px 14px 0 0}.intro .awaria p{font:16px/1.55 DM,Arial,sans-serif;width:auto}
+.bezindeksu :is(#heroSearch,.hints,.switch,.heart,#savedButton,#czas,#dzis,.imageInfo,[data-about],[data-cover],[data-archive],#menu a[href="#mapa"],#menu a[href="#czas"]){display:none!important}
+#retry{font-weight:700;text-decoration:underline;text-underline-offset:3px;flex:none}
+@media print{.wybor,.lektura,.awaria{display:none!important}}

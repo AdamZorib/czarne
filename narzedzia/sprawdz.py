@@ -93,6 +93,19 @@ def verify(cache=None):
             # #szukaj obsługuje portal.js, nie ma takiego elementu na stronie
             if ref.fragment and linked in anchors and ref.fragment.split('?')[0] != 'szukaj':
                 check(unquote(ref.fragment) in anchors[linked], f'{path.name} → {dest}')
+    # Adresy zestawień w wyszukiwarce powstają w portal.js, więc nie ma ich w HTML.
+    script = (ROOT / 'portal.js').read_text(encoding='utf-8')
+    cross = re.findall(r"^\s*\['([^']+)','", script[script.index('const crossPages=['):script.index('\n];', script.index('const crossPages=['))], re.M)
+    check(len(cross) > 100 and len(cross) == len(set(cross)), 'lista crossPages w portal.js')
+    for dest in cross:
+        ref = urlsplit(dest)
+        linked = (ROOT / unquote(ref.path)).resolve()
+        check(linked in anchors, f'portal.js crossPages → {dest}')
+        check(not ref.fragment or unquote(ref.fragment) in anchors[linked], f'portal.js crossPages → {dest}')
+    # Liczba skanów w kronice miasta ma się zgadzać z galerią.
+    town = (ROOT / 'miasto' / 'index.html').read_text(encoding='utf-8')
+    count = len(re.findall(r'data-scan\b', town[town.index('id="czytelnia"'):]))
+    check([int(n) for n in re.findall(r'(\d+) skan(?:y|ów)?</(?:a|div)>', town)] == [count] * 2, f'liczba skanów w miasto/index.html, w galerii {count}')
     for name in set(files):
         path = ROOT / name
         check(path.is_file() and path.stat().st_size, name)

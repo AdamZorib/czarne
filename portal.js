@@ -236,7 +236,13 @@ const crossPages=[
 ];
 for(const [link,title,s,extra] of crossPages)data.push({i:null,type:'s',title,s,seq:data.length,key:'s-'+link,link,ft:fold(title),fc:fold(s+' '+extra),aliases:''});
 const lookup=new Map(data.map(r=>[r.key,r]));
-saved=new Set([...saved].filter(k=>lookup.has(k)));
+// Zapis w drugiej karcie zmienia wspólny zbiór, dlatego przed każdą zmianą czytamy go od nowa.
+function readSaved(){
+ if(!persistent)return;
+ try{saved=new Set(JSON.parse(localStorage.getItem(storageKey)||'[]'))}catch{persistent=false}
+ saved=new Set([...saved].filter(k=>lookup.has(k)));
+}
+readSaved();
 function notify(msg){
  const tag=$('#toast');tag.textContent=msg;clearTimeout(toastTimer);
  toastTimer=setTimeout(()=>{tag.textContent=''},2400);
@@ -251,8 +257,9 @@ function paintSaved(){
  }
 }
 function toggleSaved(btn){
- const k=btn.dataset.fav;
- if(saved.has(k))saved.delete(k);else saved.add(k);
+ const k=btn.dataset.fav,remove=btn.getAttribute('aria-pressed')==='true';
+ readSaved();
+ if(remove)saved.delete(k);else saved.add(k);
  try{localStorage.setItem(storageKey,JSON.stringify([...saved]));persistent=true}catch{persistent=false}
  paintSaved();
  const msg=saved.has(k)?(persistent?'Dodano do zapisanych':'Zapisano na czas tej sesji'):'Usunięto z zapisanych';
@@ -265,6 +272,19 @@ function toggleSaved(btn){
  }else status(msg);
 }
 paintSaved();
+function syncSaved(){
+ const old=[...saved].join('\n');readSaved();
+ if([...saved].join('\n')===old)return;
+ paintSaved();
+ if(!modal.open||mode!=='saved')return;
+ const hearts=$$('#results .heart'),n=hearts.indexOf(document.activeElement),key=hearts[n]?.dataset.fav,inside=$('#results').contains(document.activeElement);
+ savedList();
+ if(!inside)return;
+ const now=$$('#results .heart');
+ (now.find(b=>b.dataset.fav===key)||now[n]||now.at(-1)||$('#close')).focus({preventScroll:true});
+}
+addEventListener('storage',e=>{if(e.key===storageKey||e.key===null)syncSaved()});
+addEventListener('pageshow',e=>{if(e.persisted)syncSaved()});
 function openModal(label,what){
  mode=what;$('#dialogTitle').textContent=label;if(what!=='info')loadTexts();
  $('#searchBox').hidden=what!=='search';
